@@ -8,619 +8,475 @@
 @font-face{font-family:NRM;src:url(f/nrm-num.woff2) format('woff2');font-weight:400 900;font-display:swap;unicode-range:U+0020-007E}
 @font-face{font-family:NRM;src:url(f/nrm-med.woff2) format('woff2');font-weight:400 600;font-display:swap;unicode-range:U+00A0-10FFFF}
 @font-face{font-family:NRM;src:url(f/nrm-bold.woff2) format('woff2');font-weight:700 900;font-display:swap;unicode-range:U+00A0-10FFFF}
-:root{--w:#fff;--red:#c55353;--cream:#efead9;--ink:#231f20;--mut:#7d756c;--bd:#e7e1d5;--soft:#faf8f4}
+:root{--w:#fff;--red:#c55353;--cream:#efead9;--ink:#231f20;--mut:#7d756c;--bd:#e7e1d5;--soft:#faf8f4;--ok:#2e7d32}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
-body{background:var(--w);color:var(--ink);font-family:NRM,sans-serif;line-height:1.75;font-size:16px}
-.wrap{max-width:780px;margin:0 auto;padding:0 18px 90px}
-header.top{background:var(--ink);color:var(--cream);padding:34px 18px 30px;text-align:center}
-header.top img{width:230px;display:block;margin:0 auto 18px}
-header.top h1{font-weight:800;font-size:27px;margin:0;line-height:1.4;color:var(--w)}
-header.top p{margin:10px 0 0;font-size:14.5px;color:#bdb5a8}
-h2{font-weight:800;font-size:23px;margin:46px 0 0;line-height:1.4}
+body{background:var(--w);color:var(--ink);font-family:NRM,sans-serif;line-height:1.75;font-size:16px;overflow-x:hidden}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px 90px}
+header.top{background:var(--ink);color:var(--cream);padding:30px 18px 26px;text-align:center}
+header.top img{width:210px;display:block;margin:0 auto 16px}
+header.top h1{font-weight:800;font-size:25px;margin:0;line-height:1.4;color:var(--w)}
+header.top p{margin:8px 0 0;font-size:14px;color:#bdb5a8}
+h2{font-weight:800;font-size:22px;margin:44px 0 0;line-height:1.4}
 h2 + .rule{height:7px;width:76px;background:var(--red);border-radius:4px;margin-top:12px}
-h3{font-weight:700;font-size:18.5px;margin:30px 0 0}
+h3{font-weight:700;font-size:18px;margin:28px 0 0}
 p{margin:14px 0 0}
-.lead{font-size:16.5px;color:#4a4541}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
-.nums div{background:var(--soft);border:1px solid var(--bd);border-radius:16px;padding:16px}
-.nums b{display:block;font-weight:800;font-size:30px;color:var(--red);line-height:1.1}
-.nums span{display:block;font-size:13px;color:var(--mut);margin-top:5px}
-.big{background:var(--ink);color:var(--cream);border-radius:20px;padding:22px;margin-top:22px}
-.big b{display:block;font-weight:800;font-size:21px;color:var(--w);line-height:1.5}
+.lead{font-size:16px;color:#4a4541}
+.big{background:var(--ink);color:var(--cream);border-radius:20px;padding:20px;margin-top:20px}
+.big b{display:block;font-weight:800;font-size:20px;color:var(--w);line-height:1.5}
 .big p{color:#c9c1b6;font-size:15px;margin-top:10px}
-.day{border:1px solid var(--bd);border-radius:20px;padding:0;margin-top:16px;overflow:hidden;background:#fff}
-.day .h{background:var(--red);color:var(--cream);padding:14px 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.day .h b{font-weight:800;font-size:17px;color:#fff}
-.day .h span{font-size:13.5px;opacity:.9}
-.day .b{padding:18px}
-.day .why{font-size:14.5px;color:#4a4541;margin:0}
-.day .why b{color:var(--ink)}
-.cap{background:var(--soft);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-top:14px;
- font-size:15px;white-space:pre-line;line-height:1.9}
-.cpbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:48px;margin-top:10px;
- border:0;border-radius:24px;background:var(--ink);color:var(--cream);font:inherit;font-weight:700;font-size:14.5px;cursor:pointer}
-.cpbtn.ok{background:#2f6b3a}
-.lcp{border:0;background:var(--cream);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;
- padding:7px 13px;border-radius:99px;cursor:pointer;white-space:nowrap}
-.lcp.ok{background:#2f6b3a;color:#fff}
-.lnk{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;height:56px;margin-top:18px;
- border-radius:28px;background:var(--red);color:#fff;font-weight:800;font-size:16px;text-decoration:none}
-.dl{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid var(--bd);border-radius:16px;
- margin-top:10px;text-decoration:none;color:inherit;background:#fff}
-.dl b{display:block;font-weight:700;font-size:15.5px}
-.dl span{display:block;font-size:13px;color:var(--mut);margin-top:2px}
-.dl i{margin-inline-start:auto;font-style:normal;color:var(--red);font-weight:700;font-size:14px}
+.big p b{display:inline;font-size:inherit}
+.note{background:var(--cream);border-radius:14px;padding:14px 16px;margin-top:16px;font-size:14.5px}
+.warn{background:#fdf2f0;border:1px solid #f0d6d0;border-radius:14px;padding:14px 16px;margin-top:16px;font-size:14.5px}
 table{width:100%;border-collapse:collapse;margin-top:16px;font-size:13.5px}
 th,td{text-align:start;padding:9px 8px;border-bottom:1px solid var(--bd);vertical-align:top}
 th{font-weight:700;font-size:12.5px;color:var(--mut);background:var(--soft)}
 td.p{white-space:nowrap;font-weight:700}
 td.p s{color:#a79e92;font-weight:400;margin-inline-start:6px}
-.no{background:#fdf2f0;border:1px solid #f0d6d0;border-radius:16px;padding:18px;margin-top:16px}
-.no ul{margin:10px 0 0;padding-inline-start:20px}
-.no li{margin-bottom:9px}
-.note{background:var(--cream);border-radius:14px;padding:14px 16px;margin-top:16px;font-size:14.5px}
+.no{background:#fdf2f0;border:1px solid #f0d6d0;border-radius:16px;padding:16px 18px;margin-top:16px}
+.no ul{margin:6px 0 0;padding-inline-start:20px}
+.no li{margin-bottom:8px}
+.dl{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--bd);border-radius:16px;
+ margin-top:10px;text-decoration:none;color:inherit;background:#fff}
+.dl b{display:block;font-weight:700;font-size:15px}
+.dl span{display:block;font-size:13px;color:var(--mut);margin-top:2px}
+.dl i{margin-inline-start:auto;font-style:normal;color:var(--red);font-weight:700;font-size:14px;white-space:nowrap}
 footer{border-top:1px solid var(--bd);margin-top:54px;padding-top:20px;font-size:13px;color:var(--mut);text-align:center}
-.sticky{position:sticky;bottom:0;background:linear-gradient(to top,#fff 60%,rgba(255,255,255,0));
- padding:12px 0 14px;margin-top:0}
-@media(min-width:620px){.nums{grid-template-columns:repeat(4,1fr)}}
+button{font:inherit}
+.cp{border:0;background:var(--ink);color:var(--cream);font-weight:700;font-size:14px;cursor:pointer;
+ padding:10px 16px;border-radius:999px;white-space:nowrap}
+.cp.lt{background:var(--cream);color:var(--ink)}
+.cp.ok{background:var(--ok)!important;color:#fff!important}
 
-.who{margin:26px 0 8px;background:#fff;border:1px solid #e7e1d4;border-radius:20px;padding:18px 16px}
-.who>p{margin:0 0 12px;font-weight:700;color:var(--mut);font-size:14.5px}
-.whob{display:flex;flex-direction:column;gap:9px}
-.whob button{font:inherit;font-weight:700;font-size:15px;text-align:right;cursor:pointer;
- border:1.5px solid #e7e1d4;background:#faf8f3;color:var(--ink);border-radius:14px;padding:14px 16px}
+/* who */
+.who{margin:22px 0 6px;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:16px}
+.who>p{margin:0 0 10px;font-weight:700;color:var(--mut);font-size:14px}
+.whob{display:flex;flex-direction:column;gap:8px}
+.whob button{font-weight:700;font-size:15px;text-align:right;cursor:pointer;
+ border:1.5px solid var(--bd);background:var(--soft);color:var(--ink);border-radius:14px;padding:13px 15px}
 .whob button.on{background:var(--red);border-color:var(--red);color:#fff}
-.alltog{font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;background:none;border:none;
- color:var(--mut);text-decoration:underline;padding:12px 2px 2px}
+.alltog{font-size:13.5px;font-weight:700;cursor:pointer;background:none;border:none;color:var(--mut);text-decoration:underline;padding:10px 2px 0}
 .alltog.on{color:var(--red)}
-.idx{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px;padding-top:14px;border-top:1px solid #efe9dc}
-.idx a{font-size:12.5px;font-weight:700;text-decoration:none;color:#5c544e;background:#f4f0e7;
- border-radius:999px;padding:7px 12px}
-.cpset{margin-top:12px}
-.cph{margin:0 0 10px;font-size:13px;line-height:1.7;color:var(--mut)}
-.cpset .cpbtn{display:block;width:100%;margin:0 0 8px;text-align:right}
-.cpset .cpbtn.alt{background:#f4f0e7;color:#5c544e;box-shadow:inset 0 0 0 1.5px #e3dcca}
-.tcard .tb button.ok,.cpset .cpbtn.ok{background:#2e7d32;color:#fff;box-shadow:none}
-#today{margin-top:24px}
-.tcard{background:var(--red);color:#fff;border-radius:22px;padding:20px 18px}
-.tcard .tl{font-size:13px;opacity:.85;font-weight:700;letter-spacing:.3px}
-.tcard .tm{font-size:27px;font-weight:800;margin:6px 0 2px;line-height:1.25}
-.tcard .tp{font-size:16px;font-weight:700;opacity:.95}
-.tcard .tp s{opacity:.6;font-weight:400}
-.tcard .tb{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
-.tcard .tb button,.tcard .tb a{font:inherit;font-weight:700;font-size:14.5px;cursor:pointer;
- border:none;border-radius:999px;padding:12px 18px;text-decoration:none;background:#fff;color:var(--red)}
-.tcard .tb a.gh{background:rgba(255,255,255,.18);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
-.tcard .ta{margin-top:14px;padding-top:13px;border-top:1px solid rgba(255,255,255,.3);font-size:14px;line-height:1.75}
-.tcard .ta a{color:#fff;font-weight:800}
+
+/* day tabs */
+.dtabs{display:flex;gap:8px;margin-top:18px;overflow-x:auto;padding-bottom:4px}
+.dtabs button{flex:1 0 auto;min-width:96px;border:1.5px solid var(--bd);background:#fff;border-radius:16px;padding:10px 12px;cursor:pointer;text-align:center;line-height:1.35}
+.dtabs button b{display:block;font-size:15px;font-weight:800}
+.dtabs button small{display:block;font-size:12px;color:var(--mut)}
+.dtabs button em{display:inline-block;font-style:normal;font-size:11px;font-weight:800;background:var(--red);color:#fff;border-radius:99px;padding:1px 8px;margin-top:4px}
+.dtabs button.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.dtabs button.on small{color:#cfc7bb}
+.prog{margin-top:14px;background:var(--soft);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;font-size:14px;font-weight:700}
+.prog .bar{height:8px;background:#ebe5d8;border-radius:99px;margin-top:8px;overflow:hidden}
+.prog .bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .3s}
+
+/* a block in the day */
+.blk{border:1px solid var(--bd);border-radius:20px;margin-top:16px;overflow:hidden;background:#fff}
+.blk>.h{display:flex;align-items:center;gap:10px;padding:13px 16px;background:var(--c,var(--ink));color:#fff;flex-wrap:wrap}
+.blk>.h .t{background:rgba(255,255,255,.2);border-radius:99px;padding:3px 12px;font-weight:800;font-size:14px;white-space:nowrap}
+.blk>.h b{font-weight:800;font-size:18px}
+.blk>.h span{font-size:13.5px;opacity:.92}
+.blk>.b{padding:14px 16px 16px}
+.stk{font-size:13.5px;color:#4a4541;margin:0}
+.stk.bad{color:#b23b2e;font-weight:700}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.thumbs figure{margin:0;background:var(--soft);border:1px solid var(--bd);border-radius:14px;padding:8px;text-align:center}
+.thumbs img{width:100%;display:block;border-radius:8px;background:#fff}
+.thumbs .r45 img{aspect-ratio:4/5;object-fit:cover}
+.thumbs .r916 img{aspect-ratio:9/16;object-fit:cover;max-height:260px;width:auto;margin:0 auto}
+.thumbs figcaption{font-size:12.5px;color:var(--mut);margin-top:6px;line-height:1.4}
+.thumbs a{display:block;margin-top:7px;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:700;font-size:13.5px;border-radius:99px;padding:8px}
+.step{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-top:1px dashed var(--bd)}
+.step:first-of-type{border-top:0}
+.step .ck{flex:0 0 30px;height:30px;border-radius:50%;border:2px solid #cfc6b6;background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:var(--mut);padding:0}
+.step.done .ck{background:var(--ok);border-color:var(--ok);color:#fff}
+.step .tx{flex:1;min-width:0}
+.step .tx b{display:block;font-size:15.5px;font-weight:800}
+.step .tx p{margin:3px 0 0;font-size:14px;color:#4a4541;line-height:1.7}
+.step .tx .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.step.done .tx b{color:var(--ok)}
+.step .pl{display:inline-block;font-size:12px;font-weight:800;border-radius:99px;padding:1px 9px;margin-inline-end:6px;vertical-align:2px;color:#fff}
+.pl.fb{background:#1877f2}.pl.ig{background:#c13584}.pl.tt{background:#111}
+.prev{white-space:pre-line;background:var(--soft);border:1px solid var(--bd);border-radius:12px;padding:10px 12px;margin-top:8px;font-size:14px;line-height:1.85}
+details{margin-top:10px}
+details summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--mut)}
+.ln{direction:ltr;text-align:left;font-size:12px;color:#6b635b;word-break:break-all;background:var(--soft);border-radius:10px;padding:6px 10px;margin-top:6px;font-family:NRM,monospace}
+
+/* links */
+.lk{display:flex;align-items:center;gap:10px;padding:13px 0;border-top:1px solid var(--bd)}
+.lk:first-child{border-top:0}
+.lk .tx{flex:1;min-width:0}
+.lk .tx b{display:block;font-size:15px}
+.lk .tx span{display:block;font-size:13px;color:var(--mut);line-height:1.6}
+.lk .btns{display:flex;gap:6px;flex-shrink:0}
+.lk a.op{background:var(--cream);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;padding:10px 14px;border-radius:999px}
+.card{border:1px solid var(--bd);border-radius:20px;padding:6px 16px 10px;margin-top:16px;background:#fff}
+.fix{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--bd);align-items:flex-start}
+.fix:first-child{border-top:0}
+.fix img{width:64px;border-radius:8px;border:1px solid var(--bd);flex-shrink:0}
+.fix b{display:block;font-size:15px}
+.fix p{margin:2px 0 0;font-size:13.5px;color:#4a4541}
+.chip{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-inline-end:4px;border:2px solid #fff;box-shadow:0 0 0 1px #0002}
+@media(max-width:420px){.lk{flex-wrap:wrap}.lk .btns{width:100%}.lk .btns>*{flex:1;text-align:center}}
 </style></head>
 <body>
 
 <header class="top">
  <img src="hafla.svg" alt="الحفلة">
  <h1>خطة محتوى الحفلة</h1>
- <p>الصفحة دي للفريق · آخر تحديث 25 نوفمبر 2026</p>
+ <p>للفريق · آخر تحديث 28 نوفمبر 2026 — كروت أستاذ أحمد الجديدة</p>
 </header>
 
 <div class="wrap">
 
-<div id="today"></div>
-
 <div class="who">
  <p>إنت مين؟ دوس عشان تشوف بتاعك بس:</p>
  <div class="whob">
-  <button data-role="m" class="on">أستاذ محمود — النشر</button>
-  <button data-role="b">أستاذ أحمد وأستاذ مصطفى — الفروع</button>
-  <button data-role="a">الإدارة — الصورة الكبيرة</button>
+  <button data-role="m">أستاذ محمود — النشر</button>
+  <button data-role="b">أستاذ أحمد وأستاذ مصطفى — الفروع والكروت</button>
+  <button data-role="a">الإدارة — المتابعة والصورة الكبيرة</button>
  </div>
  <button id="allbtn" class="alltog">أو اعرض كل الأقسام</button>
- <div id="idx" class="idx"></div>
 </div>
 
-<section data-r="a">
-<p class="lead">الورقة دي مش اقتراح. دي اللي هننفّذه. كل رقم فيها متاخد من نظام الفروع، مش تقدير، ولو رقم اتغيّر الصفحة دي بتتحدّث.</p>
-<div class="big" style="margin-top:20px">
- <b>الحفلة صفحة دائمة. اللي بيخلص هو العرض، مش الصفحة.</b>
- <p>صفحة الحفلة مفتوحة طول السنة، وبتشتغل أول ما يبقى فيه عرض على أي موديلات. فلما نقول «آخر يوم» إحنا بنتكلم عن <b>عروض نوفمبر</b> — الصفحة نفسها فاضلة مكانها، والناس تتعوّد ترجعلها.</p>
-</div>
-<div class="note"><b>الأرقام دي للكتالوج كله — مش لفرع ولا مقاس.</b> العدّادات اللي على صفحة الحفلة نفسها بتتغيّر مع الفلتر: لو اخترت فرع ومقاس، بتوريك المتاح <b>ليك إنت</b> وبس. أرقام الورقة دي متاخدة من نظام الفروع من غير أي فلتر، يوم 25 نوفمبر.</div>
-
-
-</section>
-<section data-r="a">
-<h2>الوضع بالأرقام</h2><div class="rule"></div>
-<div class="nums">
- <div><b>28</b><span>موديل عليه خصم مباشر</span></div>
- <div><b>551</b><span>مقاس متاح دلوقتي</span></div>
- <div><b>338</b><span>موديل في الكتالوج كله داخل الحفلة</span></div>
- <div><b>310</b><span>موديل على عرض القطعة التانية والتالتة</span></div>
-</div>
-
-<div class="big">
- <b>الكتالوج كله داخل الحفلة. واللي العميل شايفه: صفر.</b>
- <p>338 موديل عندهم رصيد دلوقتي. منهم <b>28 سعرهم نزل على طول</b>، و<b>310 داخلين عرض القطعة التانية 25% والتالتة 50%</b>. يعني مفيش موديل واحد في الكتالوج بره الحفلة.</p>
- <p>المشكلة مش إن العروض قليلة. المشكلة إن محدش فتح عليها الضوء. الخطة دي بتحل ده.</p>
-</div>
-
-</section>
-<section data-r="a">
-<h2>القاعدة</h2><div class="rule"></div>
-<h3>موديل واحد في اليوم، ومعاه رابطه. مفيش ألبوم.</h3>
-<p><b>والعدد ثابت</b> — سواء الحفلة وقفت آخر نوفمبر أو اتمدّت. اللي بيتغيّر هو <b>أنهي موديل</b> و<b>الزاوية</b>، مش العدد. وده مقصود: الفريق بيعرف شغله من غير نقاش كل يوم، والناس بتتعوّد على الإيقاع.</p>
-<p>وعندنا 28 موديل. موديل في اليوم يعني <b>28 يوم محتوى</b> — شهر كامل من غير ما نكرر موديل واحد.</p>
-<p><b>وليه مش ألبوم؟</b> الألبوم بيموت في ساعتين: 28 موديل في بوست واحد يساوي محتوى يوم واحد، وبعده رجعنا لنقطة الصفر. وكمان اللي بيشوف 28 جزمة مرة واحدة مابيختارش — بيتفرّج ويعدّي. واللي بيشوف جزمة واحدة بسعرها وسبب ليه هي النهارده، بيقرر.</p>
-
-<a class="lnk" href="https://normandyshoes.com/pages/elhafla" target="_blank" rel="noopener">
- افتح صفحة الحفلة
- <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-</a>
-
-</section>
-<section data-r="m a">
-<h2>سيناريو أ — الحفلة تقف 30 نوفمبر</h2><div class="rule"></div>
-<p class="lead">فاضل خمس أيام. مفيش وقت تسخين — كل يوم لازم يشتغل لوحده. اضغط «انسخ الكابشن» وهو بينسخ النص والرابط مع بعض، جاهز تلزقه.</p>
-<div id="days"></div>
-
-</section>
-<section data-r="a">
-<h2>سيناريو ب — الحفلة اتمدّت</h2><div class="rule"></div>
-<p>نفس القاعدة: <b>موديل واحد في اليوم</b>. اللي بيتغيّر إننا بنبطّل نتكلم بإلحاح ونمشي بإيقاع أسبوعي ثابت:</p>
-<table>
- <tr><th>اليوم</th><th>الزاوية</th></tr>
- <tr><td><b>السبت</b></td><td>موديل الأسبوع — أعلى رصيد متاح</td></tr>
- <tr><td><b>الاتنين</b></td><td>كلاسيك أو شغل — لبس الشغل</td></tr>
- <tr><td><b>الثلاث</b></td><td>تذكير بعرض «قطعة والتانية 25% والتالتة 50%»</td></tr>
- <tr><td><b>الأربع</b></td><td>رياضي أو مقاسات كبيرة</td></tr>
- <tr><td><b>الخميس</b></td><td>آخر القطع · وركن Lucky Sizes</td></tr>
- <tr><td><b>الجمعة</b></td><td>خروجة وعيلة — كاجوال أو هافان</td></tr>
-</table>
-<p><b>قاعدة التدوير:</b> مينفعش ينزل نوعين متشابهين ورا بعض. الترتيب: كلاسيك ← رياضي ← كاجوال ← بوت/هافان ← ويعيد. كده الفيد بيبان مختلف من غير ما نغيّر التصميم.</p>
-
-</section>
+<!-- ================= محمود: يوم بيوم ================= -->
 <section data-r="m">
-<h2>حارس الرصيد</h2><div class="rule"></div>
-<div class="big">
- <b>الصفحة دي بتحدّث نفسها كل يوم الساعة 7:41 الصبح.</b>
- <p>فيه مهمة بتقرا الرصيد الحقيقي من نظام الفروع قبل ما حد يصحى، وبتحدّث كارت «النهارده» وجدول الـ28 موديل. فاللي أستاذ محمود بيشوفه الصبح هو <b>الرصيد الحقيقي</b>، مش رقم مكتوب من يومين.</p>
- <p>ولو موديل النهارده رصيده وقع تحت تلات فروع، <b>الكارت بيتبدّل لوحده بالبديل</b> وبيظهر تنبيه أصفر في الكارت. يعني أستاذ محمود مش محتاج يحسب ولا يقارن — بيفتح الصفحة، ياخد اللي قدامه، وينشر.</p>
-</div>
-<div class="note"><b>وبرضه راجع بعينك قبل ما تنزل.</b> المهمة بتشتغل مرة واحدة الصبح، ولو اتباع كتير من موديل بين 7:41 والوقت اللي هتنشر فيه، الرقم ممكن يكون اتغيّر. دوسة واحدة على «افتح الموديل» بتوريك الرصيد في اللحظة دي.</div>
-<p class="lead">دي أهم قاعدة في الورقة كلها. قبل أي بوست بيوم، الرصيد يتراجع من <a href="https://normandyshoes.com/pages/elhafla" target="_blank" style="color:var(--red);font-weight:700">صفحة الحفلة</a> نفسها:</p>
-<table>
- <tr><th>الحالة</th><th>التصرّف</th></tr>
- <tr><td><b>الموديل بقى في أقل من 3 فروع</b></td><td>يخرج من دور الموديل اليومي، وينزل في بوست «آخر القطع» وفي الكابشن تتكتب أسماء الفروع اللي لسه فيها</td></tr>
- <tr><td><b>الموديل خلص خالص</b></td><td>يتشال من الدور فوراً، وييجي مكانه اللي تحته في الجدول</td></tr>
- <tr><td><b>السعر اتغيّر</b></td><td>الكارت يتعاد من ملف الفوتوشوب. مينزلش بسعر قديم</td></tr>
-</table>
-<div class="note"><b>ليه الصرامة دي؟</b> أسوأ حاجة ممكن تحصل للحفلة إن حد يشوف بوست، يسيب شغله، يروح الفرع، ويلاقي الموديل خلص. دي بتحرق الثقة في كل بوست بعدها، ومش هنكسبها تاني بسهولة.</div>
-
+<h2>يوم بيوم — اللي بينزل النهارده</h2><div class="rule"></div>
+<p class="lead">كل يوم <b>3 موديلات</b>، كل موديل بكارت لونه مختلف، وكل موديل بينزل على <b>كل المنصات</b> في ميعاده. امشي على الخطوات بالترتيب، وكل ما تخلّص خطوة دوس على الدايرة جنبها ✓ — الصفحة بتفتكر لوحدها.</p>
+<div class="dtabs" id="dtabs"></div>
+<div id="dayv"></div>
 </section>
-<section data-r="b a">
-<h2>الخصم المباشر موزّع إزاي على الفروع</h2><div class="rule"></div>
-<p class="lead">عدد المقاسات المتاحة من الـ28 موديل في كل فرع — ده اللي بيحكم أنهي فرع نقدر نضغط عليه أكتر.</p>
-<table>
- <tr><th>الفرع</th><th>مقاسات متاحة من الحفلة</th></tr>
- <tr><td>المحلة الكبرى</td><td class="p">80</td></tr>
- <tr><td>أكتوبر</td><td class="p">78</td></tr>
- <tr><td>طنطا</td><td class="p">75</td></tr>
- <tr><td>الزقازيق</td><td class="p">69</td></tr>
- <tr><td>المنصورة</td><td class="p">56</td></tr>
- <tr><td>الدقي</td><td class="p">48</td></tr>
- <tr><td>مدينة نصر</td><td class="p">45</td></tr>
- <tr><td>العاشر من رمضان</td><td class="p">44</td></tr>
- <tr><td>دمنهور</td><td class="p">31</td></tr>
- <tr><td>سموحة</td><td class="p">25</td></tr>
-</table>
 
-</section>
 <section data-r="m">
-<h2>لينك كل موديل — وده أهم تغيير</h2><div class="rule"></div>
-<p class="lead">كل موديل في الحفلة ليه لينك بيفتح عليه هو شخصياً، مش على الصفحة كلها. يعني اللي بيدوس من البوست بيلاقي نفسه قدام الجزمة اللي شافها بالظبط — من غير ما يدوّر فيها وسط 338 موديل.</p>
-<div class="note"><b>الشكل:</b> <span dir="ltr" style="font-family:NRM">normandyshoes.com/pages/elhafla?m=الكود</span><br>
-واللينكات جاهزة في الجدول تحت — دوسة واحدة تنسخ لينك أي موديل.</div>
-<p><b>وفي كل بوست بيبقى فيه لينكين بترتيب:</b></p>
+<h2>اللينك بيتحط فين — مرة واحدة وللأبد</h2><div class="rule"></div>
 <table>
- <tr><th>اللينك</th><th>بيعمل إيه</th></tr>
- <tr><td><b>لينك الموديل</b> — الأول</td><td>ده اللي بيشتري. بيفتح على الجزمة نفسها على طول</td></tr>
- <tr><td><b>لينك الحفلة</b> — التاني</td><td>ده للي الموديل ده مش نوعه أو مش مقاسه — يشوف الباقي</td></tr>
+ <tr><th>المكان</th><th>اللينك</th><th>ليه</th></tr>
+ <tr><td><b>بوست فيسبوك</b></td><td><b>مفيش لينك في الكابشن.</b> لينك الموديل + لينك الحفلة في <b>أول كومنت</b></td><td>فيسبوك بيحوّل اللينك لكارت معاينة بياخد مكان الصورة</td></tr>
+ <tr><td><b>بوست انستجرام</b></td><td>مفيش لينك. آخر سطر «اللينك في البايو»</td><td>اللينك في كابشن انستجرام مابيتدسش أصلًا</td></tr>
+ <tr><td><b>بايو انستجرام</b></td><td><b>لينك الحفلة — ثابت طول الحفلة</b></td><td>3 موديلات في اليوم، فمش هنغيّر البايو 3 مرات. الصفحة نفسها بتوري كل الموديلات</td></tr>
+ <tr><td><b>بايو تيك توك</b></td><td>لينك الحفلة — ثابت</td><td>نفس السبب</td></tr>
+ <tr><td><b>ستوري انستجرام وفيسبوك</b></td><td><b>ستيكر Link</b> على <b>لينك الموديل نفسه</b></td><td>ده المكان الوحيد اللي العميل بيدوس فيه ويوصل للجزمة على طول</td></tr>
+ <tr><td><b>زرار صفحة فيسبوك</b></td><td>Shop Now ← لينك الحفلة</td><td>زرار دايم مابيتكلفش حاجة</td></tr>
 </table>
-<div class="note">وصفحة الموديل نفسها فيها زرار <b>«← رجوع للعروض»</b> فوق، فحد مش هيعلق في صفحة واحدة.</div>
-
+<div class="note"><b>كل لينك في الصفحة دي فيه علامة المنصة</b> (فيسبوك / انستجرام / تيك توك — بوست ولا ستوري ولا بايو). يعني <b>انسخ من الزرار بتاعه بالظبط</b> ومتنقلش لينك من مكان لمكان — كده الإدارة بتعرف كل زيارة جت منين.</div>
 </section>
+
 <section data-r="m">
-<h2>اللي بينزل كل يوم — بالظبط</h2><div class="rule"></div>
-<table>
- <tr><th>الملف</th><th>بينزل فين</th></tr>
- <tr><td><b>كارت 4:5</b></td><td>بوست فيسبوك + بوست انستجرام</td></tr>
- <tr><td><b>كارت 9:16</b></td><td>ستوري انستجرام + ستوري فيسبوك + تيك توك فوتو مود</td></tr>
- <tr><td><b>كارت 1:1</b></td><td>احتياطي — لو البوست محتاج مربّع</td></tr>
- <tr><td><b>الرابط</b></td><td>أول كومنت على فيسبوك · ستيكر اللينك على الستوري · البايو على انستجرام</td></tr>
-</table>
-
-</section>
-<section data-r="b m">
-<h2>قبل أي بوست — الفروع تفهم الأول</h2><div class="rule"></div>
-<div class="big">
- <b>مفيش بوست ينزل قبل ما العشر فروع تكون فاهمة.</b>
- <p>الحملة دي كلها بتبعت ناس للفروع. لو العميل وصل الفرع ولقى البايع مش عارف إيه الحفلة، أو مش عارف السعر الجديد، أو مش عارف إن العرض بيتحسب على الكاشير — <b>الحملة بتموت عند الكاشير مهما كان المحتوى حلو</b>. والفلوس اللي اتصرفت على الإعلان بتروح.</p>
-</div>
-<h3>مين بيعمل إيه</h3>
-<table>
- <tr><th>مين</th><th>بيعمل إيه</th><th>إمتى</th></tr>
- <tr><td><b>أستاذ أحمد سعيد</b> و<b>أستاذ مصطفى</b></td>
-     <td>يشرحوا للعشر فروع: إيه الحفلة، والأسعار الجديدة، وشاشة الفرع، وإزاي العميل هييجي</td>
-     <td><b>صباح يوم الافتتاح، قبل أول بوست</b></td></tr>
- <tr><td><b>كل فرع</b></td>
-     <td>يرد بتأكيد مكتوب إنه فهم — مش «تمام» شفهي. تأكيد باسم الفرع واسم اللي استلم</td>
-     <td>نفس الصباح</td></tr>
- <tr><td><b>أستاذ أحمد سعيد</b></td>
-     <td>يجمّع ردود الفروع، ويبعت <b>رسالة واحدة في جروب الإدارة</b> فيها أسماء العشر فروع واللي استلم في كل فرع</td>
-     <td>أول ما تكتمل العشرة</td></tr>
- <tr><td><b>أستاذ محمود</b></td>
-     <td>يشوف الرسالة دي في الجروب ويبدأ النشر. <b>ما ينزلش أول بوست قبلها</b></td>
-     <td>بعدها على طول</td></tr>
-</table>
-<div class="note"><b>يعني أستاذ محمود هيعرف منين إن الفروع أكدت؟</b> مش هيجري ورا عشر فروع ولا هيسأل حد. <b>أستاذ أحمد سعيد هو اللي بيجمّع ويبعت رسالة واحدة في الجروب</b>، والرسالة دي هي إشارة البدء. ده بيخلّي حد واحد بس مسؤول عن التجميع، وأستاذ محمود شغله النشر مش المتابعة.
-<br><br>وشكل الرسالة بسيط: <span style="background:#f3efe6;padding:3px 8px;border-radius:8px">الفروع العشرة أكدت — طنطا: فلان · المحلة: فلان · …</span></div>
-<h3>اللي الفروع لازم تعرفه بالظبط</h3>
-<table>
- <tr><th>#</th><th>المعلومة</th></tr>
- <tr><td class="p">1</td><td><b>إيه الحفلة أصلاً</b> — صفحة عروض دائمة، دلوقتي فيها 28 موديل سعرهم نزل، وباقي الكتالوج عليه عرض القطعة التانية والتالتة</td></tr>
- <tr><td class="p">2</td><td><b>الأسعار الجديدة للـ28 موديل</b> — الجدول اللي تحت في الصفحة دي، مطبوع ومعلّق عند الكاشير</td></tr>
- <tr><td class="p">3</td><td><b>عرض القطعة التانية والتالتة بيتحسب على الكاشير</b> — مش مكتوب على التيكيت. ده أكتر سؤال هيتسأل</td></tr>
- <tr><td class="p">4</td><td><b>العميل هييجي وهو عارف</b> — شايف الموديل والسعر على موبايله، وساعات معاه كارت الزيارة. البايع يجيبله اللي طلبه بدل ما يبدأ يشرح من الأول</td></tr>
- <tr><td class="p">5</td><td><b>شاشة الفرع</b> — إزاي يفتحها ويشوف المتاح ويرد على السؤال من غير ما يقوم من مكانه</td></tr>
-</table>
-<div class="note" style="background:#fdf2f0;border:1px solid #f0d6d0">
- <b>🔗 شرح شاشة الفرع — كامل بالصور:</b><br>
- <a href="https://hub.wisemo.shop/guides/?r=branch" target="_blank" rel="noopener"
-  style="display:inline-block;margin-top:8px;background:var(--red);color:#fff;text-decoration:none;padding:11px 20px;border-radius:999px;font-weight:700">افتح الشرح ←</a>
- <br><br><b>ده الرابط اللي أستاذ أحمد سعيد وأستاذ مصطفى يبعتوه للفروع</b> عشان كل بايع يشوفه بنفسه قبل ما يبدأ يومه — الدخول على الشاشة، العميل اللي جاي بكارت الحفلة، موديلات الخصم المباشر، وحساب عرض القطعة التانية والتالتة خطوة بخطوة.
-</div>
-
-</section>
-<section data-r="m">
-<h2>إزاي بينزل — خطوة بخطوة</h2><div class="rule"></div>
-<p class="lead">ده روتين اليوم الواحد. نفسه كل يوم، ومش محتاج قرار.</p>
-<table>
- <tr><th>#</th><th>الخطوة</th></tr>
- <tr><td class="p">0</td><td><b>يوم الافتتاح بس:</b> أستاذ أحمد سعيد وأستاذ مصطفى يكونوا خلّصوا شرح الفروع ووصلهم تأكيد من العشرة. <b>قبل التأكيد مفيش بوست</b></td></tr>
- <tr><td class="p">1</td><td><b>الصبح، قبل ما ينزل أي حاجة:</b> أستاذ محمود يفتح صفحة الحفلة ويتأكد إن موديل النهارده لسه موجود وفي كام فرع. لو خلص أو نزل تحت 3 فروع، يعدّي للموديل اللي بعده في الجدول</td></tr>
- <tr><td class="p">2</td><td><b>فيسبوك:</b> الكارت 4:5 ينزل كبوست صورة، والكابشن من غير لينك. <b>واللينكين ينزلوا في أول كومنت.</b></td></tr>
- <tr><td class="p">3</td><td><b>انستجرام:</b> نفس الكارت 4:5، والكابشن من غير لينك (انستجرام مابيخليش اللينك في الكابشن شغّال)، وآخر سطر «الرابط في البايو» — <b>والبايو يتغيّر لـلينك موديل النهارده</b></td></tr>
- <tr><td class="p">4</td><td><b>الستوري (انستجرام وفيسبوك):</b> الكارت 9:16 + <b>ستيكر اللينك على لينك الموديل</b>، مش على لينك الحفلة</td></tr>
- <tr><td class="p">5</td><td><b>تيك توك:</b> الكارت 9:16 في فوتو مود، واللينك في البايو</td></tr>
- <tr><td class="p">6</td><td><b>آخر اليوم:</b> أستاذ محمود يرد على كل كومنت فيه سؤال عن مقاس أو فرع. ده مش رفاهية — ده اللي بيحوّل البوست لبيعة</td></tr>
-</table>
-<div class="note"><b>ليه اللينك في الكومنت مش في البوست؟</b> لأن فيسبوك لما يلاقي لينك في نص البوست بيحوّله لكارت معاينة، والكارت ده بياخد مكان الصورة بتاعتنا. فالصورة تفضل هي البطل، واللينك يتحط في أول كومنت فوراً بعد النشر.</div>
-<div class="note"><b>والفيديو التعليمي ينزل إمتى؟</b> <b>يوم الافتتاح، وقبل كارت أول موديل بساعتين على الأقل.</b> ترتيبه كده مش عشوائي: الفيديو بيعلّم الناس يستخدموا الصفحة، فلما كارت الموديل ينزل بعده يبقوا عارفين يعملوا إيه باللينك. ولو نزل بعد الكروت، الناس تكون دخلت الصفحة وهي مش فاهمة وخرجت. والفيديو <b>يتثبّت (pin) فوق البروفايل</b> طول مدة الحفلة، عشان أي حد جديد يلاقيه أول حاجة.
-<br><br>والمقاسين الاتنين جاهزين: <b>الرأسي</b> لتيك توك والريلز والستوري، و<b>الشبه مربع</b> لبوست فيسبوك وانستجرام.</div>
-<div class="note"><b>ميعاد النشر:</b> اختار ميعاد واحد وثبّت عليه الخمس أيام. <b>الثبات أهم من الميعاد نفسه</b> — الناس بتتعوّد، والأرقام بتبقى قابلة للمقارنة. وبعد أسبوع لو جرّبنا ميعاد تاني نعرف فرّق ولا لأ.</div>
-
-</section>
-<section data-r="m a">
-<h2>الحفلة والخطة العادية — إيه اللي بيحصل للاتنين</h2><div class="rule"></div>
-<div class="big">
- <b>الخطة العادية ما بتقفش.</b>
- <p>اللي بيحصل إن <b>خانة الموديل اليومي</b> فيها تتملى بموديل الحفلة بدل الموديل العادي — مش بوستين في اليوم. والخانات التانية تمشي زي ما هي بالظبط.</p>
-</div>
-<table>
- <tr><th>الخانة في الخطة العادية</th><th>خلال الخمس أيام</th></tr>
- <tr><td><b>الموديل اليومي</b></td><td>يتحوّل لموديل الحفلة بلينكه. <b>نفس الخانة، محتوى مختلف</b></td></tr>
- <tr><td><b>بوست الخدمة</b> (المقاس · العناية · الضمان · الفرع)</td><td>يمشي زي ما هو</td></tr>
- <tr><td><b>نوري</b></td><td>يمشي زي ما هو</td></tr>
- <tr><td><b>الحكاية</b> (كلاسيك أو فرع)</td><td>تمشي زي ما هي</td></tr>
-</table>
-<div class="note"><b>ليه مش نوقّف كل حاجة ونركّز على الحفلة؟</b> لأن اللي بيحصل ساعتها إن الصفحة تتحوّل لخمس أيام خصومات ورا بعض ومفيش غيرهم — والناس بتبدأ تشوفنا «محل بيخفّض» بس. بوست الخدمة وبوست الحكاية هما اللي بيفكّروهم إننا براند له حكاية، وبيخلّوا الخصم يبان كحدث مش كحالة دايمة. والاتنين مش بيزاحموا الموديل لأنهم مش بيبيعوا موديل.</div>
-<div class="note"><b>وليه مش بوستين في اليوم؟</b> على انستجرام وفيسبوك، تاني بوست في نفس اليوم بياخد من وصول الأول — المنصة مابتوزّعش الاتنين بالتساوي. فبدل ما يبقى عندنا بوستين نُص وصول، بوست واحد بوصول كامل.</div>
-
-</section>
-<section data-r="m a">
-<h2>الإعلان المدفوع</h2><div class="rule"></div>
-<h3>إيه اللي هيتعمل بيه الإعلان؟</h3>
-<table>
- <tr><th>الملف</th><th>بيشتغل إعلان إيه</th></tr>
- <tr><td><b>الفيديو — 22 ثانية</b></td><td>إعلان التعريف. بيشرح الصفحة ويجيب جمهور جديد</td></tr>
- <tr><td><b>كارت الموديل اليومي</b></td><td>إعلان البيع. ده اللي بيدوس ويشتري</td></tr>
- <tr><td><b>الكاروسيل — 6 شرايح</b></td><td>إعلان للي شاف الفيديو ومادخلش — بيشرح على مهل</td></tr>
-</table>
-<h3>حملتين، مش واحدة</h3>
-<p><b>الحملة الأولى — تعريف:</b> الفيديو، على جمهور واسع في محافظات الفروع. هدفها إن الناس تعرف إن فيه صفحة بتفرز بالمقاس والفرع.</p>
-<p><b>الحملة التانية — بيع:</b> كارت الموديل اليومي، ولينكه هو لينك الموديل مش الحفلة. وده اللي الفلوس تتحط فيه أكتر.</p>
-<p><b>ومن اليوم التالت:</b> إعلان تالت على <b>اللي شافوا الفيديو ومادخلوش</b> وعلى <b>اللي تفاعلوا مع الصفحة</b> — بالكاروسيل. دول أرخص جمهور عندنا لأنهم عرفونا أصلاً.</p>
-<h3>الاستهداف — الحتة اللي بتفرق</h3>
-<h3>الميزانية والتوقيت — بالترتيب</h3>
-<table>
- <tr><th>إمتى</th><th>اللي بيشتغل</th><th>نصيبه من الميزانية</th></tr>
- <tr><td><b>يوم الافتتاح — الصبح</b></td><td>حملة التعريف بالفيديو، على جمهور واسع في محافظات الفروع</td><td>حوالي الربع</td></tr>
- <tr><td><b>من يوم الافتتاح وكل يوم</b></td><td>كارت الموديل اليومي بلينك الموديل — ده إعلان البيع</td><td><b>حوالي النص</b></td></tr>
- <tr><td><b>من اليوم التالت</b></td><td>الكاروسيل على اللي شافوا الفيديو ومادخلوش، واللي تفاعلوا مع الصفحة</td><td>حوالي الربع</td></tr>
-</table>
-<div class="note"><b>إعلان الموديل اليومي بيقف آخر اليوم.</b> مش بيكمّل لبكرة، لأن بكرة موديل تاني وبلينك تاني — ولو الاتنين شغالين مع بعض، الاتنين بياخدوا نُص الوصول. يعني كل يوم إعلان يفتح الصبح ويقفل بالليل.</div>
-<div class="note"><b>والنسب دي مش مقدّسة.</b> بعد يومين هتبان الحقيقة بنفسها: الموديل اللي إعلانه جايب أسئلة في الكومنتات وبيع في الفرع ياخد أكتر، واللي ساكت يتقفل. <b>ما تستنّاش آخر الحملة عشان تعدّل</b> — خمس أيام مابيستحملوش انتظار.</div>
-<div class="note">إحنا <b>مش متجر أونلاين</b>. البيع في عشر فروع. فالاستهداف الصح مش «مصر كلها» — ده <b>دايرة حوالين كل فرع</b>. اعمل مجموعة إعلانية لكل فرع باستهداف جغرافي حوالين عنوانه، وحطّ في الإعلان اسم الفرع. كده الإعلان اللي بيشوفه اللي في طنطا بيقوله «موجود في طنطا».</div>
-
-</section>
-<section data-r="m">
-<h2>الزرار — لأستاذ محمود</h2><div class="rule"></div>
-<p class="lead">دي أهم حتة عملية في الورقة. الزرار مش موجود في كل حتة، وده الوضع الحقيقي:</p>
-<h3>ميتا — فيسبوك وانستجرام</h3>
-<table>
- <tr><th>الحالة</th><th>فيه زرار؟</th></tr>
- <tr><td>بوست عادي (مش مدفوع)</td><td><b>لأ.</b> مفيش زرار في البوست المجاني. اللينك في أول كومنت</td></tr>
- <tr><td>إعلان مدفوع</td><td><b>أه.</b> الزرار بيتحدّد <b>على مستوى الإعلان نفسه</b> (مش الحملة ولا المجموعة)، من قايمة <span dir="ltr">Call to action</span> اللي فوق خانة الرابط مباشرة</td></tr>
- <tr><td>زرار الصفحة نفسها</td><td><b>أه.</b> الزرار اللي تحت صورة الغلاف — من التلات نقط تحت الغلاف ← <span dir="ltr">Edit action button</span></td></tr>
-</table>
-<p><b>اللي نختاره:</b> على كروت الموديلات <span dir="ltr">Shop Now</span>، وعلى الفيديو <span dir="ltr">Learn More</span>. <b>وزرار الصفحة نفسها</b> يتحط عليه <span dir="ltr">Shop Now</span> ويروح على لينك الحفلة — ده زرار دايم مش بيتكلّف حاجة.</p>
-<h3>انستجرام — قاعدة لازم تتعرف</h3>
-<div class="note"><b>اللينك في كابشن بوست انستجرام مابيشتغلش. خالص.</b> الطرق الشغّالة تلاتة بس: <b>لينك البايو</b>، و<b>ستيكر اللينك في الستوري</b>، و<b>الإعلان المدفوع</b> بزراره. فلازم البايو يتغيّر كل يوم للموديل بتاع اليوم.</div>
-<h3>تيك توك</h3>
-<table>
- <tr><th>الحالة</th><th>فيه زرار؟</th></tr>
- <tr><td>فيديو أو فوتو مود عادي</td><td><b>لأ.</b> واللينك في الكابشن مابيشتغلش. اللينك في البايو</td></tr>
- <tr><td>لينك البايو</td><td>بيحتاج <b>حساب Business</b> — ومعاه مفيش حد أدنى للمتابعين. (الحساب الشخصي بيحتاج ألف متابع)</td></tr>
- <tr><td>إعلان مدفوع</td><td><b>أه.</b> الزرار على مستوى الإعلان، وفيه خيار <span dir="ltr">Dynamic CTA</span> بتختار فيه كذا نص والمنصة بتوزّعهم</td></tr>
-</table>
-<p><b>اللي نختاره:</b> <span dir="ltr">Shop Now</span> على كروت الموديلات، و<span dir="ltr">Learn More</span> على الفيديو.</p>
-<div class="note"><b>ملحوظة أمانة:</b> أسماء الزراير المتاحة بتختلف حسب هدف الحملة والدولة ونوع الوجهة. الأسماء اللي فوق هي اللي بتظهر في أغلب الحالات — <b>بس اللي يحكم هو القايمة اللي بتظهر قدام أستاذ محمود في اللحظة دي</b>. لو مالقاش اسم منهم، أقرب بديل في نفس المعنى يمشي.</div>
-
-</section>
-<section data-r="m b">
 <h2>الممنوعات</h2><div class="rule"></div>
 <div class="no"><ul>
- <li><b>ألبوم.</b> لأي سبب. لو حد طلب ألبوم، الرد إن الـ28 موديل كلهم على الصفحة أصلاً — والصفحة بتفرز بالمقاس والفرع، وده اللي الألبوم مش بيعمله.</li>
- <li><b>موديل من غير ما يتراجع رصيده الصبح.</b></li>
- <li><b>«خصم يصل إلى» من غير رقم.</b> كل بوست بيقول: كان كام وبقى كام.</li>
- <li><b>أي كلام عن شحن أو توصيل.</b> الشحن مش شغّال. البيع في الفروع.</li>
- <li><b>على كروت عرض «قطعة والتانية والتالتة»</b> لازم يتكتب <b>«الخصم بيتحسب في الفرع على الكاشير»</b>. من غير السطر ده، العميل هيروح الفرع متوقّع السعر على التيكيت، والبايع هو اللي هيتحمّل.</li>
+ <li><b>لينك في كابشن فيسبوك أو انستجرام.</b> اللينك مكانه الكومنت والستوري والبايو.</li>
+ <li><b>ألبوم أو كذا موديل في بوست فيد واحد.</b> كل موديل بوست لوحده في ميعاده (تيك توك بس فوتو مود بالتلاتة).</li>
+ <li><b>نسبة مئوية أو «خصم يصل إلى».</b> دايمًا: كان كام وبقى كام.</li>
+ <li><b>أي كلام عن شحن أو توصيل.</b> البيع في الفروع بس.</li>
+ <li><b>كارت مش من الصفحة دي.</b> الكروت القديمة اتلغت — أي كارت مش موجود هنا فيه غلطة لسه بتتصلح.</li>
+ <li><b>موديل الصفحة قالت عليه ⚠️.</b> لو ظهرلك تحذير رصيد على موديل، انزل بالبديل اللي مكتوب جنبه.</li>
 </ul></div>
-
 </section>
-<section data-r="m">
-<h2>الفيديو التعليمي — بمقاسين</h2><div class="rule"></div>
-<p class="lead">ده الفيديو اللي بيشرح صفحة الحفلة بالتعليق الصوتي — العميل يشوفه مرة واحدة ويبقى عارف يستخدم الصفحة لوحده. نفس الفيديو اتعمل بمقاسين، كل واحد متظبّط لشاشة مختلفة.</p>
-<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:18px">
- <div style="flex:1;min-width:215px;max-width:270px">
-  <video src="tut-9x16.mp4" controls playsinline preload="metadata"
-   style="width:100%;display:block;border-radius:18px;background:#000;aspect-ratio:9/16"></video>
-  <p class="hint" style="text-align:center">الرأسي 9:16 · 75 ثانية</p></div>
- <div style="flex:1;min-width:215px;max-width:290px">
-  <video src="tut-4x5.mp4" controls playsinline preload="metadata"
-   style="width:100%;display:block;border-radius:18px;background:#000;aspect-ratio:4/5"></video>
-  <p class="hint" style="text-align:center">الشبه مربع 4:5 · 75 ثانية</p></div>
-</div>
-<h3>كل مقاس بينزل فين</h3>
-<table>
- <tr><th>المقاس</th><th>بينزل فين بالظبط</th></tr>
- <tr><td><b>9:16</b> الرأسي</td><td><b>تيك توك</b> (بوست عادي) · <b>ريلز انستجرام</b> · <b>ريلز فيسبوك</b> · <b>ستوري</b> انستجرام وفيسبوك</td></tr>
- <tr><td><b>4:5</b> الشبه مربع</td><td><b>بوست فيسبوك</b> · <b>بوست انستجرام</b> في الفيد</td></tr>
-</table>
-<div class="note"><b>وياريت محدش يعكسهم.</b> الفيد بيتفرّج عليه الناس وهي بتنزل بإيدها، فالمقاس الشبه مربع بياخد مساحة أكبر في الشاشة وبيوقّفهم. أما تيك توك والريلز والستوري فالشاشة فيهم كلها فيديو واحد — وأي مقاس أقصر من الشاشة بيسيب شرايط سودا من فوق ومن تحت، والمنصة بتقرا ده إن الفيديو مش متعمّل علشانها فبتقلّل انتشاره بنفسها. <b>الشرايط السودا دي هي الفرق بين فيديو بيتفرّجوا عليه لآخره وفيديو بيعدّوه في ثانية.</b></div>
-<div class="note"><b>ينزل إمتى؟</b> <b>يوم الافتتاح، وقبل كارت أول موديل بساعتين على الأقل.</b> الترتيب ده مش عشوائي: الفيديو بيعلّم الناس يستخدموا الصفحة، فلما كارت الموديل ينزل بعده يبقوا عارفين يعملوا إيه باللينك. ولو نزل بعد الكروت، الناس تكون دخلت الصفحة وهي مش فاهمة وخرجت. والفيديو <b>يتثبّت (pin) فوق البروفايل</b> طول مدة الحفلة، عشان أي حد جديد يلاقيه أول حاجة.</div>
 
+<!-- ================= الكل: اللينكات ================= -->
+<section data-r="m b a">
+<h2>كل اللينكات</h2><div class="rule"></div>
+<div class="card" id="links"></div>
 </section>
-<section data-r="m">
-<h2>فيديو الشرح القصير والكاروسيل</h2><div class="rule"></div>
-<p class="lead">الفيديو ده تسجيل حقيقي للصفحة وهي بتتستخدم — مش موشن جرافيك. 22 ثانية، وبيعلّم حاجة واحدة بس: قول فرعك ومقاسك.</p>
-<video src="video.mp4" controls playsinline preload="metadata"
- style="width:100%;max-width:330px;display:block;margin:18px auto 0;border-radius:20px;background:#000;aspect-ratio:9/16"></video>
-<table style="margin-top:20px">
- <tr><th>الملف</th><th>بينزل فين</th></tr>
- <tr><td><b>الفيديو — بصوت</b></td><td>ريلز انستجرام · تيك توك · فيسبوك ريلز</td></tr>
- <tr><td><b>الفيديو — بدون صوت</b></td><td>ستوري، ولو الفيديو هيتحط جوّه مونتاج تاني</td></tr>
- <tr><td><b>الكاروسيل — 6 شرايح</b></td><td>بوست فيسبوك + بوست انستجرام</td></tr>
-</table>
-<div class="note"><b>ليه كاروسيل مع إن فيه فيديو؟</b> على فيسبوك وانستجرام الفيد، الفيديو التعليمي بياخد تلات ثواني والناس تعدّي. الكاروسيل بيتقرا على مهل، وبيشتغل من غير صوت، <b>وبيفضل على البروفايل كمرجع</b> — الفيديو بيندفن تحت أول بوست بعديه.</div>
 
-</section>
-<section data-r="b m">
-<h2>لو صورة موديل وحشة — أستاذ أحمد سعيد</h2><div class="rule"></div>
-<p class="lead">الكروت كلها اتعملت من صور الكتالوج زي ما هي. وفيه صور قديمة أو زاويتها مش مظبوطة — ودي شغلانة أستاذ أحمد سعيد، مش شغلانة أستاذ محمود الصبح وهو بينشر.</p>
+<!-- ================= الفروع ================= -->
+<section data-r="b">
+<h2>الفروع — المطلوب منهم بسيط</h2><div class="rule"></div>
 <div class="big">
- <b>حمّل الاتنين من دلوقتي، قبل الافتتاح.</b>
- <p>ملف الفوتوشوب والكروت الـ84. شوفهم مرة واحدة، وأي كارت صورته وحشة اتصلح النهارده — مش يوم ما ييجي دوره.</p>
+ <b>امسح الكود · جهّز المقاس · سجّل اشترى ولا لأ.</b>
+ <p>ده كل المطلوب من الفرع دلوقتي. البيع والكاشير زي ما هم متعودين بالظبط. صفحة الفروع فيها كل حاجة بالصور والفيديو — ابعتوها للعشر فروع وخلاص.</p>
 </div>
-<table>
- <tr><th>#</th><th>الخطوة</th></tr>
- <tr><td class="p">1</td><td>حمّل <b>ملفات الفوتوشوب</b> و<b>كروت الحفلة</b> من قسم التحميلات تحت</td></tr>
- <tr><td class="p">2</td><td>اتفرّج على الـ84 كارت بسرعة، وعلّم اللي صورته وحشة أو زاويتها مقلوبة</td></tr>
- <tr><td class="p">3</td><td>افتح الـPSD بتاع المقاس المطلوب، غيّر <b>طبقة «صورة المنتج»</b> بس، واحفظ بنفس اسم الكارت</td></tr>
- <tr><td class="p">4</td><td>ابعت الكارت المعدّل لأستاذ محمود، وقوله ده بديل لكارت كذا</td></tr>
-</table>
-<div class="note"><b>الـPSD مفتوح بـ12 طبقة مسمّاة بالعربي</b> — الخلفية، صورة المنتج، كعب التذكرة، تذكرة الحفلة، اسم الموديل، الكود والألوان، السعر الجديد، السعر القديم، شعار نورماندي، والسطر تحت. يعني لو السعر اتغيّر كمان، تغيّره من غير ما تعيد التصميم.</div>
-<div class="note"><b>وفيه تلات مقاسات لكل موديل:</b> 4:5 لبوست فيسبوك وانستجرام، و9:16 للستوري وتيك توك، و1:1. لو صلّحت صورة موديل، <b>صلّحها في التلاتة</b> — عشان ما ينزلش بصورة حلوة على الفيد ووحشة على الستوري.</div>
-<div class="note" style="background:#fdf2f0;border:1px solid #f0d6d0"><b>وياريت قبل الافتتاح.</b> أول خمس موديلات في الخطة هما: <b>702 هافان · 3187 جراي · 426006 أسود · 2025 أسود · S102 بني</b> — ودول اللي لازم صورهم تتشاف الأول، لأنهم اللي بينزلوا في الخمس أيام.</div>
+<a class="dl" href="branch/" target="_blank" rel="noopener"><span style="font-size:26px">🏬</span>
+ <span><b>صفحة الفروع — الحفلة يوم بيوم</b><span>لكل بايع: إيه الحفلة، وإزاي يمسح الكود، وإزاي يسجّل</span></span><i>افتح ←</i></a>
+<h3>الرسالة اللي تتبعت لجروب الفروع</h3>
+<div class="prev" id="brmsg"></div>
+<div style="margin-top:10px"><button class="cp" data-copy="brmsg">انسخ الرسالة</button></div>
 </section>
 
+<section data-r="b a">
+<h2>الكروت — اللي جاهز واللي محتاج تصليح</h2><div class="rule"></div>
+<p class="lead">راجعنا كل كارت من كروت أستاذ أحمد على السيستم: الصورة، واللون، والسعر قبل وبعد، والرصيد. <b>8 موديلات جاهزين ونازلين في الخطة</b>، والباقي فيه غلطة لازم تتصلح قبل ما ينزل.</p>
+<h3>✅ جاهزين — في الخطة</h3>
+<div class="card" id="okcards"></div>
+<h3>✏️ محتاجين تصليح — أستاذ أحمد</h3>
+<div class="card" id="fixcards"></div>
+<div class="note">أول ما أي كارت يتصلح ابعته، وهيدخل الخطة في أول يوم فاضي — بنفس الترتيب: كل يوم 3 ألوان مختلفة.</div>
+</section>
+
+<!-- ================= الإدارة ================= -->
+<section data-r="a">
+<h2>الصورة الكبيرة</h2><div class="rule"></div>
+<div class="big">
+ <b>3 موديلات في اليوم، كل واحد في ميعاده، على كل المنصات.</b>
+ <p>الضهر والعصر وبالليل — كل موديل بكارت لونه مختلف عشان اللي بيقلّب يحس إن فيه جديد كل مرة. وكل لينك متعلّم باسم المنصة، فرابط المتابعة بيوري الزيارات جت منين بالظبط.</p>
+</div>
+<div class="note" id="livenum">الرصيد الحي بيتحمّل…</div>
+<h3>المتابعة من الهب</h3>
+<p>رابط المتابعة بيوري لحظة بلحظة: كام واحد فتح الصفحة، وكام اختار موديل، وكام طلّع تذكرة، وكام وصل الفرع، وكام اشترى — ولكل فرع لوحده، ولكل موديل، ولكل منصة.</p>
+<div class="note"><b>لو لسه معملتش الرابط:</b> من الهب ← <b>صفحات العروض</b> ← الحفلة ← كارت <b>«📈 رابط متابعة للإدارة»</b> ← اعمل رابط ← انسخه. وابعتهولي يتحط هنا في كارت اللينكات عشان الإدارة تلاقيه.</div>
+<h3>الخطة العادية خلال الحفلة</h3>
+<p>3 بوستات فيد في اليوم كفاية جدًا. فبوست الخدمة ونوري والحكاية <b>بيتأجلوا لحد ما الحفلة تقف</b> — أو ينزلوا ستوري بس لو فيه حاجة مهمة. بعد الحفلة الخطة العادية ترجع زي ما هي.</p>
+<h3>الإعلان المدفوع</h3>
+<table>
+ <tr><th>الإعلان</th><th>بإيه</th><th>نصيبه</th></tr>
+ <tr><td><b>بيع</b></td><td>كروت اليوم التلاتة — كل كارت لينكه لينك الموديل، وبيقف آخر اليوم</td><td><b>حوالي النص</b></td></tr>
+ <tr><td><b>تعريف</b></td><td>فيديو الشرح، على جمهور واسع حوالين الفروع</td><td>حوالي الربع</td></tr>
+ <tr><td><b>رجوع</b></td><td>الكاروسيل، على اللي شافوا الفيديو أو تفاعلوا ومادخلوش</td><td>حوالي الربع</td></tr>
+</table>
+<div class="note">الاستهداف دايرة حوالين كل فرع، مش مصر كلها — إحنا بنبيع في عشر فروع. وبعد يومين الأرقام بتقول مين ياخد أكتر: الموديل اللي جايب زيارات وتذاكر وبيع ياخد، والساكت يتقفل.</div>
+</section>
+
+<!-- ================= التحميلات ================= -->
 <section data-r="m b">
 <h2>التحميلات</h2><div class="rule"></div>
-<a class="dl" href="tut-9x16.mp4" download><span style="font-size:26px">🎥</span>
- <span><b>الفيديو التعليمي — 9:16</b><span>تيك توك وريلز وستوري · 75 ثانية</span></span><i>حمّل</i></a>
-<a class="dl" href="tut-4x5.mp4" download><span style="font-size:26px">🎥</span>
- <span><b>الفيديو التعليمي — 4:5</b><span>بوست فيسبوك وانستجرام · 75 ثانية</span></span><i>حمّل</i></a>
-<a class="dl" href="video.mp4" download><span style="font-size:26px">🎬</span>
- <span><b>الفيديو — بصوت</b><span>22 ثانية · 1080×1920</span></span><i>حمّل</i></a>
-<a class="dl" href="video-silent.mp4" download><span style="font-size:26px">🔇</span>
- <span><b>الفيديو — بدون صوت</b><span>نفس الفيديو من غير صوت البراند</span></span><i>حمّل</i></a>
-<a class="dl" href="carousel.zip" download><span style="font-size:26px">🖼️</span>
- <span><b>الكاروسيل — 6 شرايح</b><span>مقاس 4:5 · جاهز للنشر</span></span><i>حمّل</i></a>
 <a class="dl" href="cards.zip" download><span style="font-size:26px">🗂️</span>
- <span><b>كروت الحفلة — 84 كارت</b><span>الـ28 موديل × تلات مقاسات، جاهزين للنشر</span></span><i>حمّل</i></a>
+ <span><b>كروت أستاذ أحمد الجاهزة — 24 كارت</b><span>8 موديلات × 3 مقاسات (4:5 · 9:16 · 1:1)</span></span><i>حمّل</i></a>
+<a class="dl" href="tut-9x16.mp4" download><span style="font-size:26px">🎥</span>
+ <span><b>فيديو شرح الصفحة — 9:16</b><span>ريلز وتيك توك وستوري — يفضل متثبّت فوق البروفايل</span></span><i>حمّل</i></a>
+<a class="dl" href="tut-4x5.mp4" download><span style="font-size:26px">🎥</span>
+ <span><b>فيديو شرح الصفحة — 4:5</b><span>بوست فيسبوك وانستجرام</span></span><i>حمّل</i></a>
+<a class="dl" href="video.mp4" download><span style="font-size:26px">🎬</span>
+ <span><b>الفيديو القصير — بصوت</b><span>22 ثانية · 9:16</span></span><i>حمّل</i></a>
+<a class="dl" href="carousel.zip" download><span style="font-size:26px">🖼️</span>
+ <span><b>الكاروسيل — 6 شرايح</b><span>4:5 — بيشرح الصفحة على مهل</span></span><i>حمّل</i></a>
 <a class="dl" href="psd.zip" download><span style="font-size:26px">🧩</span>
- <span><b>ملفات الفوتوشوب — 3 قوالب</b><span>4:5 و1:1 و9:16 · كل عنصر في طبقة لوحده</span></span><i>حمّل</i></a>
-<div class="note"><b>لأستاذ أحمد:</b> الملف مفتوح بـ12 طبقة مسمّاة بالعربي — الخلفية، صورة المنتج، كعب التذكرة، تذكرة الحفلة، اسم الموديل، الكود والألوان، السعر الجديد، السعر القديم، شعار نورماندي، والسطر تحت. غيّر طبقة «صورة المنتج» وبدّل الأرقام وخلاص.
-<br><br><b>ملاحظة واحدة مهمة:</b> الكتابة في الملف <b>مرسومة مش حيّة</b>، لأن الملف اتعمل بره الفوتوشوب. أول مرة تفتحه، اكتب النصوص الأربعة من جديد بخطوط البراند (جي اس اس تو للعربي، فودافون للأرقام) واحفظه كقالب — شغل عشر دقايق مرة واحدة، وبعدها كل موديل بيتعمل في دقيقة.</div>
-
+ <span><b>ملفات الفوتوشوب</b><span>للأستاذ أحمد — 4:5 و1:1 و9:16</span></span><i>حمّل</i></a>
 </section>
+
 <section data-r="m b a">
 <h2>كل موديلات الحفلة — بالرصيد الحالي</h2><div class="rule"></div>
-<p class="lead">ده الجدول اللي أستاذ محمود بيكتب منه الكابشن. أسماء الفروع مكتوبة جاهزة للنسخ.</p>
-<table id="tbl"><tr><th>الموديل</th><th>السعر</th><th>اللينك</th><th>متاح في</th></tr></table>
-
+<p class="lead">لو عميل سأل في الكومنت عن موديل تاني — انسخ لينكه من هنا.</p>
+<div style="overflow-x:auto"><table id="tbl"><tr><th>الموديل</th><th>السعر</th><th>اللينك</th><th>متاح في</th></tr></table></div>
 </section>
+
 <footer>نورماندي شوز — من أول خطوة · الصفحة دي للفريق، مش للنشر.</footer>
 </div>
 
 <script>
-const LINK='https://normandyshoes.com/pages/elhafla';
+const BASE='https://normandyshoes.com/pages/el7fla';
+const MGMT=''; /* رابط متابعة الإدارة — من الهب ← صفحات العروض ← الحفلة ← 📈 */
+const BRANCH_PAGE='https://thewisemo.github.io/nrm-track-2026/hafla/branch/';
+const COL={navy:['#333c59','كحلي'],orange:['#b36630','برتقالي'],red:['#c55353','أحمر'],grey:['#6b6b6b','رمادي']};
+const END='اختار فرعك ومقاسك، والصفحة تقولك متاح فين.';
+const M={
+ '3187-جراي':{f:'3187',n:'3187 جراي',c:'navy',was:3650,now:2250,
+  cap:'3187 جراي — كان 3650، بقى 2250.\nكاجوال جلد بيمشي مع الجينز ومع البنطلون القماش.\nمقاساته من 40 لـ 45. '+END},
+ '6853-بيج':{f:'6853-beige',n:'6853 بيج',c:'orange',was:3450,now:2250,
+  cap:'6853 بيج — كان 3450، بقى 2250.\nلون فاتح يكسر غمقان لبس الشتا.\nمقاساته من 40 لـ 45. '+END},
+ 'F6603-1-White':{f:'f6603-1',n:'F6603-1 أبيض',c:'red',was:3450,now:2250,
+  cap:'F6603-1 أبيض — كان 3450، بقى 2250.\nالأبيض اللي بيلبس مع أي حاجة.\nمقاساته من 40 لـ 45. '+END},
+ '200-Havan':{f:'200',n:'200 هافان',c:'navy',was:2100,now:1525,
+  cap:'200 هافان — كان 2100، بقى 1525.\nكلاسيك من غير رباط، للشغل وللمشاوير.\nمقاساته من 40 لـ 45. '+END},
+ 'S102-Brown-جلد':{f:'s102',n:'S102 بني',c:'orange',was:3800,now:2000,
+  cap:'S102 بني — كان 3800، بقى 2000.\nبوت جلد للشتا، ودي أكبر فلوس بتوفّرها في الحفلة.\nالكمية قليلة — مقاساته من 41 لـ 44 بس. '+END},
+ '3191-جراي':{f:'3191',n:'3191 جراي',c:'grey',was:3650,now:2250,
+  cap:'3191 جراي — كان 3650، بقى 2250.\nرياضي رمادي بيمشي مع الترينج ومع الجينز.\nمقاساته من 40 لـ 45. '+END},
+ '201-Havan':{f:'201',n:'201 هافان',c:'navy',was:2100,now:1525,
+  cap:'201 هافان — كان 2100، بقى 1525.\nكلاسيك هافان من غير رباط، للشغل وللمناسبات.\nمقاساته من 40 لـ 44. '+END},
+ 'J7206-بيج-اورنج':{f:'j7206',n:'J7206 بيج',c:'orange',was:2550,now:1750,fix:true,
+  cap:'J7206 بيج — كان 2550، بقى 1750.\nرياضي خفيف للمشي كل يوم.\nمقاساته من 40 لـ 45. '+END},
+ 'S96-Black':{f:'s96',n:'S96 أسود',c:'red',was:3800,now:2300,
+  cap:'S96 أسود — كان 3800، بقى 2300.\nبوت جلد أسود بإبزيم، للشتا وللبدلة.\nالكمية قليلة جدًا — مقاساته من 41 لـ 43 بس. '+END}
+};
+const SLOTS=[['1:00','الضهر'],['5:00','العصر'],['9:00','بالليل']];
 const DAYS=[
- {d:'الخميس 26 نوفمبر',t:'الافتتاح',code:'702 هافان',m:'702-Havan',
-  alt:'6853 بيج',altm:'6853-بيج',altwhy:'كاجوال · 9 فروع · 33 مقاس · كان 3450 بقى 2250',
-  why:'هو <b>الموديل الوحيد المتاح في العشر فروع</b>، وفيه 30 مقاس. يعني مستحيل حد يقول «مش موجود في فرعي» في أول يوم. أول انطباع ما ينفعش يبقى خيبة.',
-  extra:'معاه: الفيديو الرأسي + كاروسيل الإعلان',
-  cap:'الحفلة فتحت.\n28 موديل نزل سعرهم، وباقي الكتالوج كله داخل عرض القطعة التانية والتالتة.\nوعشان ما تقفش قدام الرف تدوّر — افتح اللينك، قول فرعك ومقاسك، والصفحة تفرزلك اللي متاح ليك إنت.'},
- {d:'الجمعة 27 نوفمبر',t:'3187 جراي',code:'كان 3650 · بقى 2250',m:'3187-جراي',
-  alt:'3191 جراي',altm:'3191-جراي',altwhy:'توأمه بالظبط · 8 فروع · 28 مقاس · نفس السعر',
-  why:'الجمعة يوم خروجة، و3187 كاجوال جلد في 9 فروع بـ38 مقاس — تاني أعلى رصيد في الحفلة. ومقاساته من 40 لـ 45، يعني بيغطي أغلب الناس.',
-  cap:'3187 جراي — كان 3650، بقى 2250.\nكاجوال جلد، في 9 فروع، ومقاساته من 40 لـ 45.\nالجمعة خروجة، ودي بتمشي مع الجينز ومع البنطلون القماش.'},
- {d:'السبت 28 نوفمبر',t:'426006 أسود',code:'كان 2350 · بقى 1645',m:'426006-Black',
-  alt:'426007 أسود',altm:'426007-Black',altwhy:'نفس المقاسات لحد 47 · 8 فروع · 44 مقاس · كان 2150 بقى 1505',
-  why:'أكبر رصيد في الحفلة كلها — <b>54 مقاس</b> في 8 فروع. وأهم من كده: مقاساته بتوصل <b>47</b>، وده واحد من القليلين اللي بيوصلوا للمقاس ده. البوست ده بيكلّم شريحة بتتجاهل عادةً.',
-  cap:'426006 أسود — كان 2350، بقى 1645.\nرياضي، وده أكتر موديل عندنا منه رصيد في الحفلة: 54 مقاس في 8 فروع.\nولو مقاسك 46 أو 47 — ده واحد من القليلين اللي بيوصلوا لحد هناك.'},
- {d:'الحد 29 نوفمبر',t:'2025 أسود',code:'كان 3850 · بقى 2300',m:'2025-Black',
-  alt:'S104 هافان',altm:'S104-Havan',altwhy:'جلد · 8 فروع · 29 مقاس · كان 3800 بقى 2300',
-  why:'أعلى فرق جنيه في الحفلة — <b>1550 جنيه</b>. وبوت جلد نوبك والجو بيبرد، فالتوقيت في صالحه. وموجود في 9 فروع.',
-  cap:'2025 أسود — كان 3850، بقى 2300. يعني وفّرت 1550.\nبوت جلد نوبك، في 9 فروع.\nالجو بيبرد، والبوت ده اللي بيستحمل.'},
- {d:'الاتنين 30 نوفمبر — آخر يوم في عروض نوفمبر',t:'S102 بني جلد',code:'كان 3800 · بقى 2000',m:'S102-Brown-جلد',
-  alt:'S80/1 أسود',altm:'S80-1-Black',altwhy:'فرق كبير زيه · 8 فروع · 23 مقاس · كان 3800 بقى 2300',
-  why:'<b>أكبر فرق سعر في الحفلة كلها.</b> وفاضل منه 5 مقاسات بس في 5 فروع. دي مش ندرة مصنوعة، ده الرقم الحقيقي. وآخر يوم لازم يبقى فيه سبب حقيقي للاستعجال، مش عدّاد متخيّل.',
-  extra:'وفي آخر اليوم: ستوري بتقول إن عروض نوفمبر خلصت — والحفلة فاضلة مفتوحة لأول عرض جديد',
-  cap:'آخر يوم في عروض نوفمبر.\nS102 بني جلد — كان 3800، بقى 2000.\nوفاضل منه 5 مقاسات بس في 5 فروع. مش هنقولك «اتعجّل» — هنقولك الرقم وإنت تحكم.'}];
+ {k:'2026-11-29',d:'الأحد',dd:'29 نوفمبر',m:['3187-جراي','6853-بيج','F6603-1-White'],first:true},
+ {k:'2026-11-30',d:'الاتنين',dd:'30 نوفمبر',m:['200-Havan','S102-Brown-جلد','3191-جراي']},
+ {k:'2026-12-01',d:'التلات',dd:'1 ديسمبر',m:['201-Havan','J7206-بيج-اورنج','S96-Black']}
+];
+/* بديل لو رصيد موديل وقع: نفس لون الكارت الأول، وبعدها أي جاهز */
+const POOL=['3187-جراي','6853-بيج','F6603-1-White','3191-جراي','200-Havan','201-Havan','S102-Brown-جلد','S96-Black'];
 
-const PAY=DAYS.map(x=>({
- fbcap: x.cap+'\n\nاللينك في أول كومنت 👇',
- fbcom: 'الموديل ده: '+LINK+'?m='+encodeURIComponent(x.m)+
-        '\nوباقي موديلات الحفلة: '+LINK,
- igcap: x.cap+'\n\nالرابط في البايو 👆',
- bio:   LINK+'?m='+encodeURIComponent(x.m)
-}));
-function cpset(i){ return `
- <div class="cpset">
-  <p class="cph"><b>الكابشن مفيهوش لينك بقصد</b> — فيسبوك بيحوّل اللينك لكارت معاينة ياخد مكان الصورة، وانستجرام وتيك توك اللينك في الكابشن مابيشتغلش أصلاً. فكل زرار بينسخ حاجة واحدة لمكانها:</p>
-  <button class="cpbtn" data-p="${i}:fbcap">1 · كابشن فيسبوك</button>
-  <button class="cpbtn" data-p="${i}:fbcom">2 · كومنت فيسبوك — اللينكين</button>
-  <button class="cpbtn" data-p="${i}:igcap">3 · كابشن انستجرام وتيك توك</button>
-  <button class="cpbtn alt" data-p="${i}:bio">4 · لينك الموديل — للبايو وستيكر الستوري</button>
- </div>`; }
-
-document.getElementById('days').innerHTML=DAYS.map((x,i)=>`
-<div class="day">
- <div class="h"><b>${x.d}</b><span>${x.t} · ${x.code}</span></div>
- <div class="b">
-  <p class="why">${x.why}</p>
-  ${x.extra?`<p class="why" style="margin-top:10px;color:var(--red);font-weight:700">${x.extra}</p>`:''}
-  <p class="why" style="margin-top:10px;background:#faf6f5;border-radius:12px;padding:10px 12px">
-   <b>لو رصيده وقع الصبح، البديل:</b> ${x.alt} — ${x.altwhy}.
-   <a href="${LINK}?m=${encodeURIComponent(x.altm)}" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">لينك البديل ←</a></p>
-  <p class="why" data-stk="${x.m}" style="margin-top:10px;font-size:13.5px;color:#4a4541"></p>
-  <div class="cap" id="cap${i}">${x.cap}</div>
-  ${cpset(i)}
- </div></div>`).join('');
-
-async function cp(t){ try{await navigator.clipboard.writeText(t);}
- catch(_){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);
- ta.select();document.execCommand('copy');ta.remove();} }
-document.addEventListener('click',async e=>{
- const L=e.target.closest('[data-l]');
- if(L){ await cp(L.dataset.l); const o=L.textContent; L.textContent='اتنسخ ✓'; L.classList.add('ok');
-   setTimeout(()=>{L.textContent=o;L.classList.remove('ok');},1500); return; }
- const P=e.target.closest('[data-p]');
- if(P){ const [i,k]=P.dataset.p.split(':'); await cp(PAY[i][k]);
-   const o=P.textContent; P.textContent='اتنسخ ✓'; P.classList.add('ok');
-   setTimeout(()=>{P.textContent=o;P.classList.remove('ok');},1500); return; }
- const b=e.target.closest('[data-c]'); if(!b)return;
- const t=document.getElementById('cap'+b.dataset.c).innerText;
- try{ await navigator.clipboard.writeText(t); }
- catch(_){ const ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta);
-   ta.select(); document.execCommand('copy'); ta.remove(); }
- const old=b.textContent; b.textContent='اتنسخ ✓'; b.classList.add('ok');
- setTimeout(()=>{b.textContent=old;b.classList.remove('ok');},1600);
-});
-
-/* ===== كارت النهارده — بيتبني من الرصيد الحي ===== */
-const T=document.getElementById('today');
-const plan={}; DAYS.forEach(x=>plan[x.m]=x);
-const nb=k=>k===1?'في فرع واحد':k===2?'في فرعين':k===10?'في العشر فروع':
-          (k>=3&&k<=9)?('في '+k+' فروع'):('في '+k+' فرع');
+const enc=encodeURIComponent;
+const U=(src,med,code)=>BASE+'?'+(code?'m='+enc(code)+'&':'')+'utm_source='+src+'&utm_medium='+med+'&utm_campaign=el7fla';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let ST=null;
+const TXT={}; let TN=0;
+const T=s=>{const id='t'+(TN++); TXT[id]=s; return id;};
+const nb=k=>k===1?'فرع واحد':k===2?'فرعين':(k>=3&&k<=10)?(k+' فروع'):(k+' فرع');
 const nsz=k=>k===1?'مقاس واحد':k===2?'مقاسين':(k>=3&&k<=10)?(k+' مقاسات'):(k+' مقاس');
 
-function card(ST){
- if(!ST||!ST.pick||!ST.models[ST.pick]){
-  T.innerHTML='<div class="tcard"><div class="tl">عروض نوفمبر</div><div class="tm">خلصت</div>'+
-   '<p class="tp" style="margin-top:8px">والحفلة فاضلة مفتوحة لأول عرض جديد.</p>'+
-   '<div class="tb"><a href="'+LINK+'" target="_blank" rel="noopener">افتح صفحة الحفلة</a></div></div>';
-  return; }
- const m=ST.models[ST.pick], d=plan[ST.pick];
- const cap=(d&&d.cap)||m.cap;
- const ml=LINK+'?m='+encodeURIComponent(m.code);
- PAY.today={ fbcap:cap+'\n\nاللينك في أول كومنت 👇',
-   fbcom:'الموديل ده: '+ml+'\nوباقي موديلات الحفلة: '+LINK,
-   igcap:cap+'\n\nالرابط في البايو 👆', bio:ml };
- const sb=ST.sub&&ST.models[ST.sub];
- T.innerHTML='<div class="tcard">'+
-  '<div class="tl">النهارده · يوم '+ST.day+' في الحفلة</div>'+
-  '<div class="tm">'+m.n+' '+m.colar+'</div>'+
-  '<p class="tp">كان <s>'+m.was+'</s> · بقى '+m.now+' — '+nb(m.br.length)+'</p>'+
-  (ST.swapped?'<p class="tp" style="margin-top:8px;background:rgba(255,255,255,.2);border-radius:10px;padding:8px 11px;font-size:13.5px">⚠️ الموديل اللي كان مخطّط النهارده رصيده وقع، وده بديله أوتوماتيك.</p>':'')+
-  '<div class="tb">'+
-  '<button data-p="today:fbcap">كابشن فيسبوك</button>'+
-  '<button data-p="today:fbcom">كومنت فيسبوك</button>'+
-  '<button data-p="today:igcap">كابشن انستجرام وتيك توك</button>'+
-  '<button data-p="today:bio">لينك البايو</button>'+
-  '<a class="gh" href="'+ml+'" target="_blank" rel="noopener">افتح الموديل</a></div>'+
-  (sb?'<div class="ta"><b>لو رصيده وقع قبل ما تنزل:</b> انزل بـ'+sb.n+' '+sb.colar+
-      ' — <a href="'+LINK+'?m='+encodeURIComponent(sb.code)+'" target="_blank" rel="noopener">لينكه</a></div>':'')+
-  '<div class="ta" style="font-size:12.5px;opacity:.85">الرصيد ده محدّث '+ST.at+
-  ' — '+ST.n_offers+' موديل · '+ST.n_sizes+' مقاس متاح</div></div>';
+/* ---------- done marks ---------- */
+let DONE={}; try{DONE=JSON.parse(localStorage.getItem('nrmDone2')||'{}');}catch(e){}
+const saveDone=()=>{try{localStorage.setItem('nrmDone2',JSON.stringify(DONE));}catch(e){}};
+
+function step(id,plat,title,body,btns,prev){
+ return `<div class="step${DONE[id]?' done':''}" data-s="${id}">
+  <button class="ck" data-ck="${id}" aria-label="خلصت">${DONE[id]?'✓':''}</button>
+  <div class="tx"><b>${plat?`<span class="pl ${plat[0]}">${plat[1]}</span>`:''}${title}</b>${body?`<p>${body}</p>`:''}
+  ${prev?`<div class="prev">${esc(prev)}</div>`:''}
+  ${btns&&btns.length?`<div class="row">${btns.map(b=>`<button class="cp${b[2]?' lt':''}" data-t="${T(b[1])}">${b[0]}</button>`).join('')}</div>`:''}</div></div>`;
 }
 
+function stockLine(code){
+ if(!ST) return '';
+ const m=ST.models[code];
+ if(!m) return '<p class="stk bad">⚠️ الموديل ده خرج من الحفلة على السيستم — متنزلوش، وانزل بالبديل: '+altName(code)+'</p>';
+ if(m.br.length<3) return '<p class="stk bad">⚠️ رصيده وقع: '+nsz(m.qty)+' في '+nb(m.br.length)+' بس — انزل بالبديل: '+altName(code)+'</p>';
+ return '<p class="stk">✓ الرصيد دلوقتي: '+nsz(m.qty)+' في '+nb(m.br.length)+' — '+m.br.join('، ')+'</p>';
+}
+function altName(code){
+ const used=new Set(DAYS.flatMap(d=>d.m));
+ const c=M[code]?M[code].c:'';
+ const ok=x=>x!==code&&ST&&ST.models[x]&&ST.models[x].br.length>=3;
+ const a=POOL.filter(ok).sort((x,y)=>(M[y].c===c)-(M[x].c===c))[0];
+ return a?('<b>'+M[a].n+'</b> (كروته فوق في يومه)'):'كلّم أستاذ مؤمن';
+}
+
+function dayHTML(i){
+ const D=DAYS[i], ms=D.m.map(c=>M[c]);
+ let h='';
+ if(D.first){
+  h+=`<div class="blk" style="--c:#231f20"><div class="h"><span class="t">قبل أول بوست</span><b>مرة واحدة بس</b><span>بتتعمل أول يوم وخلاص</span></div><div class="b">
+  ${step('setup-ig',['ig','انستجرام'],'حط لينك الحفلة في البايو','البروفايل ← Edit profile ← Links ← Add external link ← الصق ← Save. <b>يفضل ثابت طول الحفلة.</b>',[['انسخ لينك بايو انستجرام',U('instagram','bio')]])}
+  ${step('setup-tt',['tt','تيك توك'],'حط لينك الحفلة في البايو','البروفايل ← Edit profile ← Website ← الصق ← Save.',[['انسخ لينك بايو تيك توك',U('tiktok','bio')]])}
+  ${step('setup-fb',['fb','فيسبوك'],'زرار الصفحة: Shop Now','تحت صورة الغلاف ← Edit action button ← Shop Now ← الصق اللينك.',[['انسخ لينك زرار الصفحة',U('facebook','button')]])}
+  ${step('setup-pin',null,'فيديو الشرح متثبّت فوق؟','فيديو شرح الصفحة يفضل متثبّت (Pin) فوق البروفايل على انستجرام وتيك توك طول الحفلة. لو مش متثبّت — ثبّته.',[])}
+  </div></div>`;
+ }
+ D.m.forEach((code,j)=>{
+  const x=M[code], c=COL[x.c], id=D.k+':'+j, S=SLOTS[j];
+  const fbc=x.cap+'\n\nاللينك في أول كومنت 👇';
+  const fbk='اللي في البوست: '+U('facebook','comment',code)+'\nوكل موديلات الحفلة: '+U('facebook','comment');
+  const igc=x.cap+'\n\nاللينك في البايو 👆 وهتلاقي '+x.n+' جوّه.';
+  h+=`<div class="blk" style="--c:${c[0]}"><div class="h"><span class="t">${S[0]} ${S[1]}</span><b>${x.n}</b><span>كان ${x.was} · بقى ${x.now} · كارت ${c[1]}</span></div><div class="b">
+   ${x.fix?`<div class="warn" style="margin:0 0 12px"><b>⏳ الكارت ده مستني تصليح من أستاذ أحمد</b> — السعر القديم عليه غلط. لو الكارت المتصلح مانزلش هنا قبل الميعاد، <b>انزل بالبديل:</b> ${altName(code)} — وكابشنه وروابطه من يومه.</div>`:''}
+   <div class="stkw" data-code="${esc(code)}">${stockLine(code)}</div>
+   <div class="thumbs">
+    <figure class="r45"><img loading="lazy" src="c/45/${x.f}.jpg" alt="${esc(x.n)} 4:5"><figcaption>4:5 — للبوست</figcaption><a href="c/45/${x.f}.jpg" download="${x.f}-post-4x5.jpg">حمّل كارت البوست</a></figure>
+    <figure class="r916"><img loading="lazy" src="c/916/${x.f}.jpg" alt="${esc(x.n)} 9:16"><figcaption>9:16 — للستوري</figcaption><a href="c/916/${x.f}.jpg" download="${x.f}-story-9x16.jpg">حمّل كارت الستوري</a></figure>
+   </div>
+   ${step(id+':fb',['fb','فيسبوك'],'بوست: كارت 4:5 + الكابشن','نزّل كارت البوست، والصق الكابشن — <b>من غير أي لينك</b> — وانشر.',[['انسخ كابشن فيسبوك',fbc]],fbc)}
+   ${step(id+':fbc',['fb','فيسبوك'],'أول كومنت — على طول بعد النشر','اكتب أول كومنت على البوست بنفسك، والصق ده (فيه لينك الموديل ولينك الحفلة).',[['انسخ الكومنت',fbk]])}
+   ${step(id+':ig',['ig','انستجرام'],'بوست: نفس كارت 4:5 + الكابشن','نفس الكارت، والكابشن ده آخره «اللينك في البايو». <b>البايو مايتغيّرش</b> — هو لينك الحفلة.',[['انسخ كابشن انستجرام',igc]])}
+   ${step(id+':igs',['ig','انستجرام'],'ستوري: كارت 9:16 + ستيكر لينك','نزّل كارت الستوري ← دوس أيقونة الستيكر ← <b>Link</b> ← الصق ← وفي «نص الستيكر» اكتب: <b>شوف مقاسك</b> ← حط الستيكر تحت الجزمة.',[['انسخ لينك ستوري انستجرام',U('instagram','story',code)],['انسخ «شوف مقاسك»','شوف مقاسك',1]])}
+   ${step(id+':fbs',['fb','فيسبوك'],'ستوري: كارت 9:16 + ستيكر لينك','نفس الكارت على ستوري الصفحة ← ستيكر <b>Link</b> ← الصق.',[['انسخ لينك ستوري فيسبوك',U('facebook','story',code)]])}
+  </div></div>`;
+ });
+ const ttc='3 موديلات من الحفلة النهارده 👟\n'+ms.map(x=>'• '+x.n+' — كان '+x.was+'، بقى '+x.now).join('\n')+'\n\nاللينك في البايو — '+END+'\n#نورماندي #الحفلة';
+ h+=`<div class="blk" style="--c:#111"><div class="h"><span class="t">9:30 بالليل</span><b>تيك توك</b><span>بوست واحد بالتلات كروت</span></div><div class="b">
+  ${step(D.k+':tt',['tt','تيك توك'],'فوتو مود بالتلات كروت 9:16','دوس + ← Upload ← اختار <b>كروت الستوري التلاتة بتوع النهارده بالترتيب</b> ← Photo mode ← الصق الكابشن ← Post. اللينك في البايو.',[['انسخ كابشن تيك توك',ttc]],ttc)}
+  <div class="thumbs" style="grid-template-columns:repeat(3,1fr)">${ms.map(x=>`<figure class="r916"><img loading="lazy" src="c/916/${x.f}.jpg" alt=""><a href="c/916/${x.f}.jpg" download="${x.f}-story-9x16.jpg">حمّل</a></figure>`).join('')}</div>
+ </div></div>`;
+ const rep='متاح في فروع كتير 🙌 افتح اللينك ده، اختار فرعك ومقاسك، والصفحة هتقولك فورًا لو موجود عندك:\n'+U('facebook','reply');
+ h+=`<div class="blk" style="--c:#7d756c"><div class="h"><span class="t">آخر اليوم</span><b>الكومنتات</b></div><div class="b">
+  ${step(D.k+':rep',null,'رد على كل سؤال مقاس أو فرع','الرد ده جاهز — ولو السؤال عن موديل بعينه، انسخ لينكه من جدول الموديلات تحت.',[['انسخ الرد الجاهز',rep]],rep)}
+ </div></div>`;
+ return h;
+}
+
+/* ---------- day tabs ---------- */
+function cairoToday(){ try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo'}).format(new Date());}catch(e){return new Date().toISOString().slice(0,10);} }
+const TODAY=cairoToday();
+let DI=DAYS.findIndex(d=>d.k===TODAY);
+const before=TODAY<DAYS[0].k, after=TODAY>DAYS[DAYS.length-1].k;
+if(DI<0) DI=before?0:DAYS.length-1;
+function tabs(){
+ document.getElementById('dtabs').innerHTML=DAYS.map((d,i)=>{
+  const tag=d.k===TODAY?'النهارده':(before&&i===0)?'بكرة':'';
+  return `<button data-day="${i}" class="${i===DI?'on':''}"><b>${d.d}</b><small>${d.dd}</small>${tag?`<em>${tag}</em>`:''}</button>`;}).join('');
+}
+function prog(){
+ const ids=[...document.querySelectorAll('#dayv [data-s]')].map(e=>e.dataset.s);
+ const n=ids.filter(i=>DONE[i]).length;
+ const p=document.getElementById('prog');
+ if(p) p.innerHTML='خلصت '+n+' من '+ids.length+' خطوة'+(n===ids.length&&n?' — يوم كامل 👏':'')+'<div class="bar"><i style="width:'+(ids.length?n*100/ids.length:0)+'%"></i></div>';
+}
+function showDay(i){
+ DI=i; tabs();
+ const D=DAYS[i];
+ const head=after&&i===DAYS.length-1?'<div class="warn">الأيام المخططة خلصت. لو الحفلة لسه شغالة، الكروت اللي بتتصلح هتنزل هنا أول ما توصل.</div>':'';
+ document.getElementById('dayv').innerHTML=head+'<div class="prog" id="prog"></div>'+dayHTML(i);
+ prog();
+}
+
+/* ---------- links ---------- */
+function links(){
+ const L=[
+  ['🎉 صفحة الحفلة','اللي العميل بيفتحها — كل الموديلات، ويختار فرعه ومقاسه',BASE],
+  ['👞 رجالي','الحفلة على الرجالي بس',BASE+'?g=men'],
+  ['👠 حريمي','الحفلة على الحريمي بس',BASE+'?g=women'],
+  ['🧒 أطفالي','الحفلة على الأطفالي بس',BASE+'?g=kids'],
+  ['👜 إكسسوارات','الشنط والإكسسوارات',BASE+'?g=accessories'],
+  ['📸 بايو انستجرام','ثابت طول الحفلة',U('instagram','bio')],
+  ['🎵 بايو تيك توك','ثابت طول الحفلة',U('tiktok','bio')],
+  ['🏬 صفحة الفروع','للبايعين: امسح الكود وسجّل اشترى ولا لأ',BRANCH_PAGE],
+  ['📚 شرح شاشة الفرع الكامل','الشرح الكبير بالصور في الهب','https://hub.wisemo.shop/guides/?r=branch'],
+ ];
+ let h=L.map(x=>`<div class="lk"><div class="tx"><b>${x[0]}</b><span>${x[1]}</span></div><div class="btns"><button class="cp" data-t="${T(x[2])}">انسخ</button><a class="op" href="${esc(x[2])}" target="_blank" rel="noopener">افتح</a></div></div>`).join('');
+ h+=`<div class="lk"><div class="tx"><b>📈 رابط متابعة الإدارة</b><span>${MGMT?'الأرقام لحظة بلحظة — زيارات، تذاكر، وصول للفرع، بيع — لكل فرع ولكل منصة':'لسه ماتعملش — أستاذ مؤمن يعمله من الهب ← صفحات العروض ← الحفلة ← «📈 رابط متابعة للإدارة» ويبعته'}</span></div>${MGMT?`<div class="btns"><button class="cp" data-t="${T(MGMT)}">انسخ</button><a class="op" href="${esc(MGMT)}" target="_blank" rel="noopener">افتح</a></div>`:''}</div>`;
+ document.getElementById('links').innerHTML=h;
+}
+
+/* ---------- branches message ---------- */
+const BRMSG='صباح الخير يا جماعة 🌟\nالحفلة شغالة على الموقع: العميل بيختار الموديل ومقاسه وفرعه، وبياخد «تذكرة عروض الحفلة» فيها كود.\n\nلو عميل قالك «معايا تذكرة» أو «معايا كارت»:\n1- افتح شاشة الفرع وادخل باسمك ورقمك السري\n2- امسح الكود من موبايله (أو اكتبه — 6 حروف)\n3- هتشوف اسمه والموديل والمقاس — جهّزهوله\n4- لما يخلص سجّل: ✅ اشترى · 📦 غير متاح · ↩️ غيّر رأيه\n\nالبيع والكاشير زي ما إنتو متعودين بالظبط. المطلوب بس: امسح وسجّل.\nكل حاجة بالصور والفيديو هنا:\n'+BRANCH_PAGE;
+
+/* ---------- cards review ---------- */
+const OKC=['3187-جراي','6853-بيج','F6603-1-White','200-Havan','S102-Brown-جلد','3191-جراي','201-Havan','S96-Black'];
+const FIX=[
+ ['j7206','J7206 بيج','<b>السعر القديم غلط في التلات مقاسات:</b> مكتوب 2250 والصح على السيستم <b>2550</b> (السعر الجديد 1750 صح). وكارت 1:1 مكتوب عليه «أسود» والصح بيج. — <b>داخل الخطة يوم 1 ديسمبر، فده أول واحد يتصلح.</b>'],
+ ['f6603-1','F6603-1 أبيض','كارت 9:16 سطر الكود مكتوب <b>F6603-10</b> والصح <b>F6603-1</b>. راجع السطر ده في التلات مقاسات. (الكارت نازل في الخطة لأن الغلطة صغيرة — بس الأحسن يتصلح.)'],
+ ['2025','2025','الكارت عليه بوت <b>بني</b>، والمتاح في الحفلة <b>2025 أسود</b> بصورة تانية. محتاج كارت الأسود بصورته الصح.'],
+ ['s104','S104','الكارت عليه بوت <b>أسود</b>، والمتاح في الحفلة <b>S104 هافان</b> (بوت عالي لونه فاتح). محتاج كارت الهافان.'],
+ ['j12702','J12702','الكارت عليه كوتشي <b>رمادي</b>، والمتاح <b>J12702 أسود</b> (تريكو) — وفاضل منه 7 مقاسات في 3 فروع بس. لو اتعمل، يتعمل بالأسود.'],
+ ['408','408','الكارت <b>أسود</b>، والأسود فاضل منه <b>مقاس واحد</b>. المتاح الحقيقي <b>408 رمادي (VA)</b> — 10 مقاسات في 6 فروع. اعمل كارت الرمادي بداله.'],
+ ['441','441','الكارت <b>هافان</b>، والسيستم فيه <b>441 أسود بس</b> وفاضل منه مقاسين. <b>يتشال</b> — مش هيلحق ينزل.'],
+ ['6853-black','6853 أسود','<b>مش داخل الحفلة على السيستم</b> — مالوش خصم. يتشال، والبيج بتاعه في الخطة.'],
+ ['3011','3011','<b>مالوش خصم على السيستم</b> (الكارت بيقول كان 3350 بقى 2000)، وفاضل منه 3 مقاسات في فرع واحد. يتشال لحد ما الخصم يتسجّل.']
+];
+function review(){
+ document.getElementById('okcards').innerHTML=OKC.map(code=>{const x=M[code],c=COL[x.c];
+  return `<div class="fix"><img loading="lazy" src="c/45/${x.f}.jpg" alt=""><div><b><span class="chip" style="background:${c[0]}"></span>${x.n}</b><p>كان ${x.was} · بقى ${x.now} — الصورة واللون والسعر مطابقين للسيستم. <span data-code2="${esc(code)}"></span></p></div></div>`;}).join('');
+ document.getElementById('fixcards').innerHTML=FIX.map(f=>`<div class="fix"><img loading="lazy" src="c/45/${f[0]}.jpg" alt=""><div><b>${f[1]}</b><p>${f[2]}</p></div></div>`).join('');
+}
+
+/* ---------- copy + clicks ---------- */
+async function cp(t){ try{await navigator.clipboard.writeText(t);}
+ catch(_){const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();} }
+function flash(b){const o=b.textContent;b.textContent='اتنسخ ✓';b.classList.add('ok');setTimeout(()=>{b.textContent=o;b.classList.remove('ok');},1500);}
+document.addEventListener('click',async e=>{
+ const d=e.target.closest('[data-day]'); if(d){showDay(+d.dataset.day);return;}
+ const k=e.target.closest('[data-ck]');
+ if(k){const id=k.dataset.ck; if(DONE[id]) delete DONE[id]; else DONE[id]=Date.now(); saveDone();
+  const s=k.closest('.step'); s.classList.toggle('done',!!DONE[id]); k.textContent=DONE[id]?'✓':''; prog(); return;}
+ const b=e.target.closest('[data-t]');
+ if(b){await cp(TXT[b.dataset.t]); flash(b);
+ return;}
+ const c=e.target.closest('[data-copy]');
+ if(c){await cp(document.getElementById(c.dataset.copy).textContent); flash(c); return;}
+ const l=e.target.closest('[data-l]'); if(l){await cp(l.dataset.l); flash(l);}
+});
+
+/* ---------- roles ---------- */
 (function(){
  const secs=[...document.querySelectorAll('section[data-r]')];
  const btns=[...document.querySelectorAll('.whob button')];
  const all=document.getElementById('allbtn');
- function show(role){
-  if(role==='all'){ secs.forEach(s=>s.style.display=''); btns.forEach(b=>b.classList.remove('on'));
-   all.classList.add('on'); all.textContent='✓ كل الأقسام ظاهرة'; }
-  else { secs.forEach(s=>s.style.display=s.dataset.r.split(' ').includes(role)?'':'none');
-   btns.forEach(b=>b.classList.toggle('on',b.dataset.role===role));
-   all.classList.remove('on'); all.textContent='أو اعرض كل الأقسام'; }
-  buildIdx();
+ function show(role,scroll){
+  if(role==='all'){secs.forEach(s=>s.style.display='');btns.forEach(b=>b.classList.remove('on'));all.classList.add('on');all.textContent='✓ كل الأقسام ظاهرة';}
+  else{secs.forEach(s=>s.style.display=s.dataset.r.split(' ').includes(role)?'':'none');btns.forEach(b=>b.classList.toggle('on',b.dataset.role===role));all.classList.remove('on');all.textContent='أو اعرض كل الأقسام';}
   try{localStorage.setItem('nrmRole',role);}catch(e){}
-  window.scrollTo({top:0,behavior:'smooth'});
+  if(scroll) document.querySelector('.who').scrollIntoView({behavior:'smooth'});
  }
- function buildIdx(){
-  const I=document.getElementById('idx');
-  I.innerHTML=secs.filter(s=>s.style.display!=='none').map((s,i)=>{
-   const h=s.querySelector('h2'); if(!h.id) h.id='s'+i;
-   const t=h.textContent.split('—')[0].trim();
-   return '<a href="#'+h.id+'">'+t+'</a>';}).join('');
- }
- btns.forEach(b=>b.addEventListener('click',()=>show(b.dataset.role)));
- all.addEventListener('click',()=>show(all.classList.contains('on')?'m':'all'));
- let r='m'; try{r=localStorage.getItem('nrmRole')||'m';}catch(e){}
- secs.forEach(s=>{ if(r!=='all') s.style.display=s.dataset.r.split(' ').includes(r)?'':'none'; });
- btns.forEach(b=>b.classList.toggle('on',b.dataset.role===r));
- if(r==='all'){ all.classList.add('on'); all.textContent='✓ كل الأقسام ظاهرة'; }
- buildIdx();
+ btns.forEach(b=>b.addEventListener('click',()=>show(b.dataset.role,1)));
+ all.addEventListener('click',()=>show(all.classList.contains('on')?'m':'all',1));
+ let r=new URLSearchParams(location.search).get('r'); if(!r){try{r=localStorage.getItem('nrmRole');}catch(e){}}
+ show(['m','b','a','all'].includes(r)?r:'m');
 })();
 
-fetch('stock.json?v='+Date.now()).then(r=>r.json()).then(ST=>{
- card(ST);
+/* ---------- boot ---------- */
+links(); review(); showDay(DI);
+document.getElementById('brmsg').textContent=BRMSG;
+fetch('stock.json?v='+Date.now()).then(r=>r.json()).then(s=>{
+ ST=s; showDay(DI);
+ document.getElementById('livenum').innerHTML='<b>الرصيد الحي ('+esc(s.at)+'):</b> '+s.n_offers+' موديل عليهم خصم مباشر · '+s.n_sizes+' مقاس متاح في الفروع.';
+ document.querySelectorAll('[data-code2]').forEach(el=>{const m=s.models[el.dataset.code2]; el.textContent=m?('الرصيد: '+nsz(m.qty)+' في '+nb(m.br.length)+'.'):'⚠️ خرج من الحفلة.';});
  const t=document.getElementById('tbl');
- t.innerHTML+=ST.order.map(c=>ST.models[c]).filter(Boolean).map(m=>`<tr>
-  <td><b>${m.n} ${m.colar}</b><span style="display:block;color:var(--mut);font-size:12px">${m.use} · مقاسات ${m.sz[0]}–${m.sz[1]} · ${m.br.length} فرع</span></td>
+ t.innerHTML+=s.order.map(c=>s.models[c]).filter(Boolean).map(m=>`<tr>
+  <td><b>${esc(m.n+' '+m.colar)}</b><span style="display:block;color:var(--mut);font-size:12px">${esc(m.use)}${m.sz.length&&m.sz[0]>=20?' · '+m.sz[0]+'–'+m.sz[1]:''} · ${nb(m.br.length)}</span></td>
   <td class="p">${m.now}&nbsp; <s>${m.was}</s></td>
-  <td><button class="lcp" data-l="${LINK}?m=${encodeURIComponent(m.code)}">انسخ</button></td>
-  <td style="font-size:12.5px;color:#4a4541">${m.br.join('، ')}</td></tr>`).join('');
- document.querySelectorAll('[data-stk]').forEach(el=>{
-  const m=ST.models[el.dataset.stk];
-  el.innerHTML = m
-   ? (m.br.length<3
-      ? '<b style="color:var(--red)">⚠️ رصيده وقع — '+nsz(m.qty)+' '+nb(m.br.length)+' بس. منزلش، خد البديل.</b>'
-      : '<b>الرصيد دلوقتي:</b> '+nsz(m.qty)+' '+nb(m.br.length)+'.')
-   : '<b style="color:var(--red)">⚠️ الموديل ده خلص من الحفلة. خد البديل.</b>';
- });
-}).catch(()=>{ card(null); });
+  <td><button class="cp lt" data-l="${esc(U('facebook','reply',m.code))}">انسخ</button></td>
+  <td style="font-size:12.5px;color:#4a4541">${esc(m.br.join('، '))}</td></tr>`).join('');
+}).catch(()=>{});
 </script>
 </body></html>
