@@ -57,6 +57,9 @@ def auto_cap(m):
     return l1 + '\n' + l2 + '.\nشوف مقاسك متاح فين من اللينك.'
 
 
+EXTRA = ['2025-Brown', 'J12702-جراي']
+
+
 def fetch():
     rows, page = [], 1
     while True:
@@ -95,6 +98,15 @@ def main():
     rows = fetch()
     offers = [shape(r) for r in rows
               if (r.get('sale_price') or 0) > 0 and (r.get('stock') or {})]
+    # ألوان تانية من نفس الموديل كروتها في الخطة (الخصم على كل الألوان) — مش ظاهرة في صفوف الصفحة، فبنقراها لوحدها
+    for code in EXTRA:
+        try:
+            u = API.split('?')[0] + '?t=normandy&a=product&code=' + urllib.parse.quote(code)
+            r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'normandy-hafla/1'}), timeout=40))['m']
+            if (r.get('sale_price') or 0) > 0 and r.get('stock'):
+                offers.append(shape(r))
+        except Exception as e:
+            print('extra', code, e)
     offers = [m for m in offers if m['qty'] > 0]
     for m in offers:
         m['cap'] = auto_cap(m)
