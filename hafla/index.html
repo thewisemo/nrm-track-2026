@@ -365,6 +365,7 @@ const DAYS=[
 const POOL=['3187-جراي','6853-بيج','F6603-1-White','3191-جراي','200-Havan','201-Havan','S102-Brown-جلد','S96-Black'];
 
 const enc=encodeURIComponent;
+const TTBIO=BASE+'?utm_source=tiktok&utm_medium=bio'; /* تيك توك: البايو 80 حرف بالكتير */
 const U=(src,med,code)=>BASE+'?'+(code?'m='+enc(code)+'&':'')+'utm_source='+src+'&utm_medium='+med+'&utm_campaign=el7fla';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ST=null;
@@ -406,7 +407,7 @@ function dayHTML(i){
  if(D.first){
   h+=`<div class="blk" style="--c:#231f20"><div class="h"><span class="t">قبل أول بوست</span><b>مرة واحدة بس</b><span>بتتعمل أول يوم وخلاص</span></div><div class="b">
   ${step('setup-ig',['ig','انستجرام'],'حط لينك الحفلة في البايو','البروفايل ← Edit profile ← Links ← Add external link ← الصق ← Save. <b>يفضل ثابت طول الحفلة.</b>',[['انسخ لينك بايو انستجرام',U('instagram','bio')]])}
-  ${step('setup-tt',['tt','تيك توك'],'حط لينك الحفلة في البايو','البروفايل ← Edit profile ← Website ← الصق ← Save.',[['انسخ لينك بايو تيك توك',U('tiktok','bio')]])}
+  ${step('setup-tt',['tt','تيك توك'],'حط لينك الحفلة في البايو','البروفايل ← Edit profile ← <b>Website</b> ← الصق ← Save. اللينك ده مختصر عشان تيك توك مايقبلش أكتر من 80 حرف. <b>لو خانة Website مش ظاهرة</b> (بتظهر للحسابات البيزنس) — اكتب في البايو: <b>normandyshoes.com/pages/el7fla</b>',[['انسخ لينك بايو تيك توك',TTBIO]])}
   ${step('setup-fb',['fb','فيسبوك'],'زرار الصفحة: Shop Now','تحت صورة الغلاف ← Edit action button ← Shop Now ← الصق اللينك.',[['انسخ لينك زرار الصفحة',U('facebook','button')]])}
   ${step('setup-pin',null,'فيديو الشرح متثبّت فوق؟','فيديو شرح الصفحة يفضل متثبّت (Pin) فوق البروفايل على انستجرام وتيك توك طول الحفلة. لو مش متثبّت — ثبّته.',[])}
   </div></div>`;
@@ -476,7 +477,7 @@ function links(){
   ['🧒 أطفالي','الحفلة على الأطفالي بس',BASE+'?g=kids'],
   ['👜 إكسسوارات','الشنط والإكسسوارات',BASE+'?g=accessories'],
   ['📸 بايو انستجرام','ثابت طول الحفلة',U('instagram','bio')],
-  ['🎵 بايو تيك توك','ثابت طول الحفلة',U('tiktok','bio')],
+  ['🎵 بايو تيك توك','ثابت طول الحفلة',TTBIO],
   ['🏬 صفحة الفروع','للبايعين: امسح الكود وسجّل اشترى ولا لأ',BRANCH_PAGE],
   ['📚 شرح شاشة الفرع الكامل','الشرح الكبير بالصور في الهب','https://hub.wisemo.shop/guides/?r=branch'],
  ];
