@@ -57,7 +57,7 @@ def auto_cap(m):
     return l1 + '\n' + l2 + '.\nشوف مقاسك متاح فين من اللينك.'
 
 
-EXTRA = ['2025-Brown', 'J12702-جراي']
+EXTRA = ['2025-Brown', 'J12702-جراي', 'S104-Black']
 
 
 def fetch():
