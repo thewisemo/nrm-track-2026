@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>نورماندي شوز · الإصدار 3</title>
+<style>
+/* VOICE: هادي وواثق، زي بايع قديم بيعرض قطعة واحدة في إيده
+   IDEA: فاترينة نورماندي بالليل — حيطة غامقة، وكل موديل في خانة منوّرة لوحده
+   PICTURE: الخانات المنوّرة بصور زوايا الموديل نفسه (الجنب، النعل، من فوق)، مش صورة الكتالوج
+   COLOUR and TYPE: بني ليل دافي، كريمي الخانة، برتقالي نورماندي للفعل؛ GE SS Two + VodafoneRg للأرقام — نفس الألوان في الوضعين
+   LAYOUT: صفحة واحدة تنزل فيها: البراند، مقاسك، الفاترينة، نوري، الفروع، الحكاية — والشنطة ثابتة تحت */
+@font-face{font-family:NRM;src:url(f/nrm-num.woff2) format('woff2');font-weight:400 900;unicode-range:U+0020-007E}
+@font-face{font-family:NRM;src:url(f/nrm-med.woff2) format('woff2');font-weight:400 600;unicode-range:U+00A0-10FFFF}
+@font-face{font-family:NRM;src:url(f/nrm-bold.woff2) format('woff2');font-weight:700 900;unicode-range:U+00A0-10FFFF}
+:root{color-scheme:dark;--bg:#17110c;--wall:#211812;--ink:#f4ece2;--mut:#bfae9c;--line:#3a2c21;--or:#ee9637;--niche:#f3ede4;--niche2:#e2d6c6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 NRM,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,7vw,40px)}h3{font-size:18px}
+p{margin:0}.mut{color:var(--mut)}
+button,a{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:8px}
+.w{max-width:760px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px 18px;background:#17110ce6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top img{height:20px}
+.top .ver{margin-inline-start:auto;font-size:13px;border:1px solid var(--line);border-radius:99px;padding:6px 12px;min-height:36px;display:flex;align-items:center;gap:6px}
+.top .ver i{width:8px;height:8px;border-radius:50%;background:var(--or)}
+.top .mz{font-size:13px;background:var(--or);color:#1d1a17;font-weight:800;border-radius:99px;padding:6px 12px;min-height:36px}
+/* افتتاحية البراند */
+.open{position:relative;padding:34px 0 40px;overflow:hidden}
+.open .yr{position:absolute;inset:auto 0 -2vw 0;text-align:center;font-size:clamp(120px,40vw,300px);font-weight:900;line-height:.8;color:transparent;-webkit-text-stroke:1.5px #4a3828;letter-spacing:-.02em;pointer-events:none;direction:ltr}
+.open .w{position:relative}
+.open .lg{height:28px;margin-bottom:22px}
+.open h1{font-size:clamp(50px,15vw,92px);line-height:1}
+.open h1 span{color:var(--or)}
+.open .lead{font-size:18px;color:var(--mut);margin:14px 0 22px;max-width:26em}
+.shelf{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:10px}
+.nc{background:radial-gradient(120% 90% at 50% 0%,#fffaf2 0%,var(--niche) 45%,var(--niche2) 100%);border-radius:6px;overflow:hidden;position:relative;box-shadow:inset 0 -18px 30px -20px #6b4a2a66,0 20px 40px -24px #000}
+.nc::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(#fff,transparent);opacity:.8}
+.nc img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;display:block}
+.shelf .nc:first-child{grid-row:span 2}
+.shelf .nc:first-child img{object-fit:cover}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:var(--mut);font-size:15px}
+.facts b{color:var(--ink);font-size:20px;margin-inline-end:4px}
+/* المقاس */
+.sz{background:var(--wall);border-block:1px solid var(--line);padding:26px 0}
+.dial{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 0 4px;scrollbar-width:none}
+.dial button{flex:none;scroll-snap-align:center;width:64px;height:76px;border-radius:8px;border:1.5px solid var(--line);font-size:28px;font-weight:900;display:grid;place-items:center;transition:all .2s}
+.dial button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#1d1a17;transform:translateY(-4px)}
+.cnt{margin-top:10px;color:var(--mut);font-size:15px}.cnt b{color:var(--or);font-size:20px}
+/* الفاترينة */
+.sec{padding:40px 0 10px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px 0 18px}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);font-size:14px;font-weight:700;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.vit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
+@media(min-width:640px){.vit{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.it{text-align:start;display:grid;gap:8px}
+.it .nc{aspect-ratio:4/5}
+.it .nc img{padding:10px;transition:transform .5s}
+.it:hover .nc img{transform:scale(1.06)}
+.it .dots{position:absolute;bottom:8px;inset-inline-start:8px;display:flex;gap:3px}.it .dots i{width:5px;height:5px;border-radius:50%;background:#1d1a1755}
+.it .off{position:absolute;top:8px;inset-inline-end:8px;background:var(--or);color:#1d1a17;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px}
+.it .t{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.it .t b{font-size:20px;font-weight:900}.it .t span{font-size:14px;color:var(--mut)}
+.pr{font-weight:800;white-space:nowrap}.pr s{color:var(--mut);font-weight:500;font-size:13px;margin-inline-start:6px}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:30px}
+/* نوري */
+.nouri{margin:44px 0 0;background:var(--or);color:#1d1a17;padding:30px 0}
+.nouri .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+@media(max-width:560px){.nouri .row{grid-template-columns:1fr}}
+.nouri p{font-size:17px;margin-top:8px}
+.bm{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;background:#1d1a17;color:#fff;font-weight:800;text-decoration:none;white-space:nowrap}
+.bo{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:12px;background:var(--or);color:#1d1a17;font-weight:800;white-space:nowrap}
+.bg{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 18px;border-radius:12px;border:1.5px solid var(--line);font-weight:800;white-space:nowrap;text-decoration:none}
+/* الفروع */
+.gov{border-top:1px solid var(--line);padding:16px 0}
+.gov>small{color:var(--or);font-weight:800;font-size:13px}
+.brow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 0}
+.brow b{font-size:22px}.brow p{grid-column:1;color:var(--mut);font-size:14px}
+.brow .n{grid-row:1/3;grid-column:2;text-align:center;font-size:13px;color:var(--mut)}
+.brow .n strong{display:block;font-size:24px;color:var(--ink);line-height:1}
+.brow a{grid-column:1;font-size:14px;color:var(--or);font-weight:800;text-decoration:none}
+/* الحكاية */
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px}
+.big div{background:var(--bg);padding:18px 14px}.big b{display:block;font-size:clamp(40px,11vw,64px);line-height:1;color:var(--or);font-weight:900}
+.big p{color:var(--mut);font-size:14.5px;margin-top:8px}
+.fd{margin-top:18px;color:var(--mut);font-size:15px}.fd b{color:var(--ink)}
+.pol{display:grid;gap:8px;margin-top:30px}
+details{border:1px solid var(--line);border-radius:10px}
+summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:800;display:flex;justify-content:space-between;min-height:52px;align-items:center}
+summary::after{content:"+";color:var(--or);font-size:22px}details[open] summary::after{content:"–"}
+details div{padding:0 16px 14px;color:var(--mut);font-size:15px;display:grid;gap:8px}
+details .q{color:var(--ink);background:var(--wall);padding:10px 12px;border-radius:8px}
+footer{margin-top:40px;padding:24px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13px;text-align:center}
+/* الشنطة الثابتة */
+.bag{position:fixed;z-index:30;inset:auto 12px calc(12px + env(safe-area-inset-bottom)) 12px;max-width:736px;margin:0 auto;background:var(--niche);color:#1d1a17;border-radius:14px;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 12px;box-shadow:0 14px 40px -12px #000;min-height:64px;text-align:start}
+.bag .th{display:flex;flex:none}.bag .th span{width:44px;height:44px;border-radius:8px;background:#fff;border:2px solid var(--niche);margin-inline-start:-14px;overflow:hidden;display:grid;place-items:center}
+.bag .th span:first-child{margin-inline-start:0}.bag .th img{width:100%;height:100%;object-fit:contain}
+.bag .th .e{background:#1d1a17;color:var(--or);font-weight:900}
+.bag .tx{flex:1;line-height:1.3;font-size:13px}.bag .tx b{display:block;font-size:15px}
+.bag .go{background:#1d1a17;color:#fff;border-radius:10px;padding:12px 14px;font-weight:800;font-size:14px;white-space:nowrap}
+.bag.bump{animation:bp .5s}@keyframes bp{40%{transform:translateY(-6px)}}
+/* العارض */
+.ov{position:fixed;inset:0;z-index:40;background:#0c0805f2;display:none;flex-direction:column}
+.ov.on{display:flex;animation:fi .25s}@keyframes fi{from{opacity:0}}
+.ovh{display:flex;justify-content:space-between;align-items:center;padding:10px 14px}
+.x{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);font-size:24px}
+.ovb{flex:1;overflow:auto;padding:0 0 24px}
+.ang{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:10px;padding:0 18px}
+.ang .nc{flex:0 0 86%;scroll-snap-align:center;aspect-ratio:1;max-width:560px}
+.ang .nc img{padding:14px}
+.ang .nc.zoom img{transform:scale(1.9);transform-origin:40% 60%;padding:0}
+.ang .nc small{position:absolute;bottom:8px;inset-inline-end:10px;font-size:12px;color:#6a5a48;mix-blend-mode:normal}
+.nav2{display:flex;justify-content:center;gap:10px;margin:12px 0}
+.nav2 button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);font-size:20px}
+.info{display:grid;gap:12px}
+.szs{display:flex;flex-wrap:wrap;gap:8px}.szs span{min-width:44px;min-height:40px;display:grid;place-items:center;border-radius:8px;border:1.5px solid var(--line);font-weight:800}
+.szs span.me{background:var(--or);color:#1d1a17;border-color:var(--or)}
+.where{display:flex;flex-wrap:wrap;gap:6px}.where span{background:var(--wall);border-radius:99px;padding:4px 12px;font-size:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.pass{background:var(--niche);color:#1d1a17;border-radius:14px;padding:20px;text-align:center;display:grid;gap:6px}
+.pass .code{font-size:46px;font-weight:900;color:#1d1a17;direction:ltr;letter-spacing:.06em}
+.pl{display:grid;gap:8px;margin-top:12px}
+.pl div{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+.pl .nc{width:60px;height:60px;border-radius:6px}.pl button{color:var(--mut);font-size:13px;min-height:44px;padding:0 8px}
+.vs{display:grid;gap:10px}.vs .v{border:1px solid var(--line);border-radius:12px;padding:14px}.vs .v.now{border-color:var(--or)}
+.vs ul{margin:8px 0 0;padding-inline-start:18px;color:var(--mut);font-size:14.5px}
+.note{font-size:12.5px;color:var(--mut);text-align:center;margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+ <img src="logo.svg" alt="نورماندي شوز">
+ <button class="ver" id="verBtn"><i></i>الإصدار 3</button>
+ <button class="mz" id="mz">مقاسك؟</button>
+</header>
+
+<section class="open" aria-label="نورماندي شوز">
+ <div class="yr" aria-hidden="true">1999</div>
+ <div class="w">
+  <img class="lg" src="logo.svg" alt="">
+  <h1>من أول <span>خطوة</span></h1>
+  <p class="lead">نورماندي شوز. 27 سنة بنختار الشوز، عشان إنت تختار مرة واحدة — وتلاقيها في أي فرع من العشرة بنفس السعر.</p>
+  <div class="shelf">
+   <div class="nc"><img src="s/h2.webp" alt="شوز أسود لامع رباط"></div>
+   <div class="nc" style="aspect-ratio:4/3"><img src="s/h1.webp" alt="شوز بني سليب أون"></div>
+   <div class="nc" style="aspect-ratio:4/3"><img src="s/h3.webp" alt="موكاسين بني"></div>
+  </div>
+  <div class="facts"><span><b>1999</b>من طنطا</span><span><b>10</b>فروع</span><span><b>1</b>سعر في كلهم</span><span><b>90</b>يوم ضمان</span></div>
+ </div>
+</section>
+
+<section class="sz" id="size" aria-label="مقاسك">
+ <div class="w">
+  <h2>مقاسك كام؟</h2>
+  <p class="mut" style="margin-top:6px">اختاره مرة، والفاترينة والفروع تحت هيتظبطوا عليه.</p>
+  <div class="dial" id="dial" role="group" aria-label="المقاسات"></div>
+  <p class="cnt" id="cnt" aria-live="polite"></p>
+ </div>
+</section>
+
+<section class="sec" id="vit" aria-label="الفاترينة">
+ <div class="w">
+  <h2>الفاترينة</h2>
+  <p class="mut" style="margin-top:6px">موديلات متصوّرة من كل زاوية — افتح أي واحد ولفّه. الترتيب بيتغيّر كل ما تيجي.</p>
+  <div class="chips" id="chips"></div>
+  <div class="vit" id="grid"></div>
+ </div>
+</section>
+
+<section class="nouri" aria-label="نوري">
+ <div class="w row">
+  <div><h2>محتار؟ اسأل نوري.</h2><p>قوله رايح فين ولابس إيه، وهو يقولك الموديل والمقاس والفرع اللي فيه.</p></div>
+  <a class="bm" href="https://m.me/215159701882793?ref=nouri" target="_blank" rel="noopener">كلّم نوري على ماسنجر</a>
+ </div>
+</section>
+
+<section class="sec" id="branches" aria-label="الفروع">
+ <div class="w">
+  <h2>عشر فروع</h2>
+  <p class="mut" style="margin-top:6px">من 12 الضهر لـ 11 بالليل، كل يوم. والرقم جنب كل فرع = موديلات الفاترينة اللي فيه <span id="bsz">بكل المقاسات</span>.</p>
+  <div id="govs" style="margin-top:16px"></div>
+ </div>
+</section>
+
+<section class="sec" id="story" aria-label="الحكاية">
+ <div class="w">
+  <h2>الحكاية بالأرقام</h2>
+  <div class="big">
+   <div><b>1999</b><p>محل واحد في طنطا، شارع النحاس.</p></div>
+   <div><b>5</b><p>أصحاب فتحوه، والشركة لسه ماشية على اتفاقهم.</p></div>
+   <div><b>10</b><p>فروع، من إسكندرية للقاهرة والدلتا.</p></div>
+   <div><b>2026</b><p>أول سنة فيها حريمي وأطفالي، في فروع مختارة.</p></div>
+  </div>
+  <p class="fd"><b>الخمسة:</b> د. أحمد فؤاد، وأحمد سرحان، ومحمد سمير (1999 – 2020)، ومصطفى كامل، ومحمود موسى. وليه «نورماندي»؟ سايبينها لهم يحكوها.</p>
+  <div class="pol">
+   <details><summary>الضمان</summary><div><p class="q">ضمان 3 شهور ضد عيوب الصناعة فقط — ولا يعني استبدال الحذاء. لو ثبت وجود عيب صناعة بعد عرض المنتج على إدارة الشركة، الشركة تتولى صيانة الحذاء. ولازم الاحتفاظ بورقة الضمان وتقديمها مع الحذاء.</p></div></details>
+   <details><summary>الاستبدال — 14 يوم</summary><div><p>من أي فرع من العشرة. الفاتورة، والشوز بحالتها، والعلبة معاها.</p></div></details>
+   <details><summary>مش عارف مقاسك؟</summary><div><p>قف على ورقة، ارسم حوالين رجلك، وقيس من الكعب لأطول صباع. بين مقاسين؟ خد الأكبر.</p></div></details>
+  </div>
+ </div>
+</section>
+<footer><div class="w">© 1999–2026 نورماندي شوز · جميع الحقوق محفوظة</div></footer>
+
+<button class="bag" id="bag" aria-haspopup="dialog"><span class="th" id="bth"></span><span class="tx"><b>شنطة الزيارة</b><span id="btx">حط فيها اللي عجبك، وورّي الكود في الفرع</span></span><span class="go">افتح</span></button>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true"><div class="ovh"><h3 id="ovt"></h3><button class="x" data-close aria-label="قفل">×</button></div><div class="ovb" id="ovb"></div></div>
+
+<script>
+{
+const IMG={};const ip=u=>IMG[u]||'data:image/gif;base64,R0lGODlhAQABAAAAACw=';
+const loadImgs=(n,cb)=>{for(let i=0;i<n;i++)fetch('img'+i+'.json').then(r=>r.json()).then(d=>{Object.assign(IMG,d);cb()}).catch(()=>{})};
+const MSGR='https://m.me/215159701882793';
+const BR=[['tanta','طنطا','الغربية','33 شارع النحاس','https://g.page/normandy-shoes-tanta?share'],['mahalla','المحلة الكبرى','الغربية','آخر شارع الجيش — أمام مسجد قادوس','https://goo.gl/maps/H6rCNYrnQJk24V4j6'],['mansoura','المنصورة','الدقهلية','أول المشاية السفلية — أمام القاعة الزرقاء','https://goo.gl/maps/bVk18Pn5w1FneTUk8'],['zagazig','الزقازيق','الشرقية','تقاطع شارع سوريا مع طلبة عويضة','https://www.google.com/maps?q=30.5891638,31.4914069'],['tenth','العاشر من رمضان','الشرقية','الصناعية الثانية — أوت ليت مول','https://goo.gl/maps/y2bCyXdCt7AqnNXT9'],['damanhour','دمنهور','البحيرة','شارع عبد السلام الشاذلي، بجوار بنك CIB','https://www.google.com/maps?q=31.0375582,30.4549773'],['smouha','سموحة','الإسكندرية','15 شارع فيكتور عمانويل، أمام نادي سموحة','https://maps.app.goo.gl/2qYvQ5pUfp8DbERZ9'],['nasrcity','مدينة نصر','القاهرة','آخر محمد حسين هيكل، خلف مطعم جاد','https://goo.gl/maps/2ieSBhP2jpUjjpxw9'],['dokki','الدقي','الجيزة','تقاطع محيي الدين أبو العز مع شارع عمان','https://maps.app.goo.gl/atY25UcxFfJycYVu9'],['october','أكتوبر','الجيزة','القطعة 18 — الصناعية الأولى — مول أوت ليت','https://goo.gl/maps/ignHdo6QFhcF2zJv8']].map(([k,n,c,ad,map])=>({k,n,c,ad,map}));
+const BN=Object.fromEntries(BR.map(b=>[b.k,b]));
+const OCC=[['work','شغل',['شغل','مكتب','شغل كاجوال','شغل سمارت كاجوال']],['event','مناسبات',['مناسبات','فرح','خطوبة','سهرة','بدلة','خطوبة وفرح','سهرات','رسمي']],['daily','يومي',['يومي','كاجوال','خروجات','كاجوال شيك']],['walk','مشي وراحة',['مشي','كومفورت','رياضة','سفر']]];
+const SZ=[38,39,40,41,42,43,44,45,46];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('nrm3_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('nrm3_'+k,JSON.stringify(v))}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let P=[],size=store.get('size',null),occ=null,off=false,bag=store.get('bag',[]);
+let code=store.get('code',null);if(!code){code=String(Math.floor(100000+Math.random()*900000));store.set('code',code)}
+const has=(p,z)=>Object.entries(p.s).filter(([,a])=>a.includes(z)).map(([k])=>k);
+const price=p=>`<span class="pr">${p.p} جنيه${p.o?`<s>${p.o}</s>`:''}</span>`;
+function list(){const o=OCC.find(x=>x[0]===occ);return P.filter(p=>(!size||has(p,size).length)&&(!o||p.t.some(t=>o[2].includes(t)))&&(!off||p.o))}
+function draw(){
+ $('dial').innerHTML=SZ.map(z=>`<button aria-pressed="${size===z}" data-z="${z}">${z}</button>`).join('');
+ $('mz').textContent=size?`مقاس ${size}`:'مقاسك؟';
+ const L=list();
+ $('cnt').innerHTML=size?`<b>${L.length}</b> موديل في الفاترينة بمقاس ${size}`:'كل الموديلات ظاهرة لحد ما تختار.';
+ $('chips').innerHTML=`<button class="chip" aria-pressed="${!occ&&!off}" data-o="">الكل</button>`+OCC.map(o=>`<button class="chip" aria-pressed="${occ===o[0]}" data-o="${o[0]}">${o[1]}</button>`).join('')+`<button class="chip" aria-pressed="${off}" data-off>الحفلة</button>`;
+ $('grid').innerHTML=L.length?L.map(p=>`<button class="it" data-p="${p.id}"><div class="nc">${p.o?'<span class="off">الحفلة</span>':''}<img src="${ip(p.imgs[0])}" alt="موديل ${esc(p.n)}" loading="lazy"><span class="dots">${p.imgs.map(()=>'<i></i>').join('')}</span></div><div class="t"><b>${esc(p.n)}</b><span>${esc(p.col)}</span></div>${price(p)}</button>`).join(''):'<div class="empty">مفيش في الفاترينة بالاختيار ده. نوري يدوّرلك في باقي التشكيلة.</div>';
+ $('bsz').textContent=size?`بمقاس ${size}`:'بكل المقاسات';
+ const G=[...new Set(BR.map(b=>b.c))];
+ $('govs').innerHTML=G.map(g=>`<div class="gov"><small>${esc(g)}</small>${BR.filter(b=>b.c===g).map(b=>{const n=P.filter(p=>p.s[b.k]&&(!size||p.s[b.k].includes(size))).length;return `<div class="brow"><b>${esc(b.n)}</b><span class="n"><strong>${n}</strong>موديل</span><p>${esc(b.ad)}</p><a href="${esc(b.map)}" target="_blank" rel="noopener">على الخريطة ←</a></div>`}).join('')}</div>`).join('');
+ drawBag()}
+function drawBag(){const L=bag.map(i=>P.find(p=>p.id===i)).filter(Boolean);
+ $('bth').innerHTML=L.length?L.slice(0,3).map(p=>`<span><img src="${ip(p.imgs[0])}" alt=""></span>`).join('')+(L.length>3?`<span class="e">+${L.length-3}</span>`:''):'<span class="e">0</span>';
+ $('btx').innerHTML=L.length?`${L.length} موديل · الكود <bdi dir="ltr">${code.slice(0,3)} ${code.slice(3)}</bdi>`:'حط فيها اللي عجبك، وورّي الكود في الفرع'}
+function open(t,h){$('ovt').textContent=t;$('ovb').innerHTML=h;$('ov').classList.add('on');document.body.style.overflow='hidden';$('ov').querySelector('.x').focus()}
+function close(){$('ov').classList.remove('on');document.body.style.overflow=''}
+function show(id){const p=P.find(x=>x.id==id),inB=bag.includes(p.id),z=[...new Set(Object.values(p.s).flat())].filter(x=>x>0).sort((a,b)=>a-b);
+ const bs=Object.entries(p.s).filter(([,a])=>!size||a.includes(size)).map(([k])=>BN[k]).filter(Boolean);
+ const angs=p.imgs.map((u,i)=>`<div class="nc"><img src="${ip(u)}" alt="زاوية ${i+1}"><small>${i+1} / ${p.imgs.length+1}</small></div>`).join('')+`<div class="nc zoom"><img src="${ip(p.imgs[0])}" alt="الخامة عن قرب"><small>الخامة عن قرب</small></div>`;
+ open('موديل '+p.n,`<div class="ang" id="angs">${angs}</div><div class="nav2"><button data-a="1" aria-label="الزاوية اللي قبل">→</button><button data-a="-1" aria-label="الزاوية اللي بعد">←</button></div>
+ <div class="w info"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="mut">${esc(p.col)}${p.m?' · '+esc(p.m):''}</span><b style="font-size:22px">${price(p)}</b></div>
+ <div><h3 style="margin-bottom:8px">المقاسات</h3><div class="szs">${z.map(x=>`<span class="${x===size?'me':''}">${x}</span>`).join('')}</div></div>
+ <div><h3 style="margin-bottom:8px">${size?`مقاس ${size} موجود في`:'موجود في'}</h3><div class="where">${bs.length?bs.map(b=>`<span>${esc(b.n)}</span>`).join(''):'<span>مش موجود بمقاسك دلوقتي</span>'}</div></div>
+ <div class="two"><button class="${inB?'bg':'bo'}" data-bag="${p.id}">${inB?'في الشنطة ✓':'حطّه في الشنطة'}</button><a class="bm" style="background:#0866ff" href="${MSGR}?ref=model-${encodeURIComponent(p.code)}" target="_blank" rel="noopener">اسأل نوري</a></div></div>`)}
+function passView(){const L=bag.map(i=>P.find(p=>p.id===i)).filter(Boolean);
+ open('شنطة الزيارة',`<div class="w"><div class="pass"><img src="logo.svg" alt="" style="height:18px;justify-self:center;filter:invert(1) hue-rotate(180deg)"><div class="code">${code.slice(0,3)} ${code.slice(3)}</div><p style="font-size:14px">ورّي الكود ده لفريق الفرع — هيعرفوا اللي حابب تشوفه ويجيبوهولك بمقاسك.</p></div>
+ <div class="pl">${L.length?L.map(p=>`<div><span class="nc"><img src="${ip(p.imgs[0])}" alt=""></span><span><b>${esc(p.n)}</b> <small class="mut">${esc(p.col)}</small><br>${price(p)}</span><button data-rm="${p.id}">شيله</button></div>`).join(''):'<p class="mut" style="text-align:center;padding:18px">الشنطة فاضية. افتح أي موديل في الفاترينة ودوس «حطّه في الشنطة».</p>'}</div>
+ <p class="note">في النسخة الحقيقية الكود بيطلع من الهب، والفرع بيمسحه من شاشته.</p></div>`)}
+function verView(){open('مراحل التصميم',`<div class="w vs">
+ <div class="v"><b>الإصدار 1</b><p class="mut" style="font-size:14.5px;margin-top:4px">صفحة واحدة، 23 قسم، بصور واجهات الفروع.</p><a class="bg" style="margin-top:10px" href="https://thewisemo.github.io/nrm-track-2026/shop/" target="_blank" rel="noopener">افتحه</a></div>
+ <div class="v"><b>الإصدار 2</b><p class="mut" style="font-size:14.5px;margin-top:4px">تطبيق بخمس شاشات، كل التشكيلة (376 موديل)، بصور جوّه الفروع.</p></div>
+ <div class="v now"><b>الإصدار 3 — الفاترينة</b><ul><li>صفحة واحدة بالليل، تبدأ بالبراند وتنزل.</li><li>كل موديل في خانة منوّرة، بصور زواياه — الجنب والنعل ومن فوق — وزوم على الخامة.</li><li>شنطة الزيارة ثابتة تحت، بصور اللي اخترته والكود.</li><li>الفروع بالمحافظة، وجنب كل فرع عدد الموجود بمقاسك.</li><li>ماسنجر ونوري بس — مفيش تليفونات.</li></ul></div></div>`)}
+document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
+ if(d.z){size=size===+d.z?null:+d.z;store.set('size',size);draw()}
+ else if('o' in d){occ=d.o||null;if(!d.o)off=false;draw()}
+ else if('off' in d){off=!off;draw()}
+ else if(d.p)show(d.p);
+ else if(d.a){const s=$('angs');s.scrollBy({left:(+d.a)*s.clientWidth*.86*-1,behavior:'smooth'})}
+ else if(d.bag){const i=+d.bag;bag=bag.includes(i)?bag.filter(x=>x!==i):[...bag,i];store.set('bag',bag);drawBag();$('bag').classList.remove('bump');void $('bag').offsetWidth;$('bag').classList.add('bump');show(i)}
+ else if(d.rm){bag=bag.filter(x=>x!==+d.rm);store.set('bag',bag);drawBag();passView()}
+ else if('close' in d)close();
+ else if(t.id==='bag')passView();
+ else if(t.id==='verBtn')verView();
+ else if(t.id==='mz')$('size').scrollIntoView()});
+$('ov').addEventListener('click',e=>{if(e.target.id==='ov')close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if($('ov').classList.contains('on')&&$('angs')&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){$('angs').scrollBy({left:(e.key==='ArrowLeft'?-1:1)*$('angs').clientWidth*.86,behavior:'smooth'})}});
+draw();
+fetch('products.json').then(r=>r.json()).then(d=>{P=shuffle(d);draw();let t;loadImgs(4,()=>{clearTimeout(t);t=setTimeout(()=>{const y=scrollY;draw();scrollTo(0,y)},120)})}).catch(()=>{$('grid').innerHTML='<div class="empty">الفاترينة مش راضية تحمّل دلوقتي.</div>'});
+}
+</script>
+</body>
+</html>
