@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>نورماندي شوز · الإصدار 2</title>
+<style>
+/* VOICE: دافي وواثق، كلام فرع مش كلام إعلان — جملة واحدة لكل كارت
+   IDEA: الصفحة بتشتغل زي رف نورماندي: البراند الأول، وبعده كل حاجة مترتّبة بالمقاس
+   PICTURE: صورة جوّه فرع حقيقي من صفحة نورماندي على جوجل، وتحتها لوحة المقاسات البرتقالي
+   COLOUR and TYPE: برتقالي نورماندي كمساحة كاملة، حبر غامق، أرضية فاتحة دافية؛ GE SS Two + VodafoneRg للأرقام
+   LAYOUT: تطبيق موبايل بخمس شاشات، شريط سفلي، وكارت الزيارة ثابت فوقه */
+@font-face{font-family:NRM;src:url(f/nrm-num.woff2) format('woff2');font-weight:400 900;unicode-range:U+0020-007E}
+@font-face{font-family:NRM;src:url(f/nrm-med.woff2) format('woff2');font-weight:400 600;unicode-range:U+00A0-10FFFF}
+@font-face{font-family:NRM;src:url(f/nrm-bold.woff2) format('woff2');font-weight:700 900;unicode-range:U+00A0-10FFFF}
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f4ef,#141210);--card:light-dark(#fff,#1f1c19);--ink:light-dark(#1d1a17,#f3eee7);
+--mut:light-dark(#6a625a,#b3aaa0);--line:light-dark(#e6dfd4,#332e29);--or:#ee9637;--ord:light-dark(#9a5410,#f2a654);
+--top:#1d1a17;--soft:light-dark(#fbefe1,#2a2119)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 NRM,system-ui,sans-serif;overflow-x:clip;padding-bottom:150px}
+h1,h2,h3{font-weight:800;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,6vw,32px)}h3{font-size:18px}
+p{margin:0}.mut{color:var(--mut)}.sm{font-size:14px}
+button,a{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px;border-radius:8px}
+.wrap{max-width:720px;margin:0 auto}.band{padding:28px 18px}
+.top{position:sticky;top:0;z-index:20;background:var(--top);color:#fff;display:flex;align-items:center;gap:12px;padding:12px 18px}
+.top img{height:22px;width:auto}
+.ver{margin-inline-start:auto;display:flex;align-items:center;gap:6px;background:#ffffff1a;border:1px solid #ffffff33;border-radius:99px;padding:6px 12px 6px 10px;font-size:13px;min-height:36px;color:#fff}
+.ver i{width:8px;height:8px;border-radius:50%;background:var(--or)}
+/* البراند الأول */
+.brand{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#222}
+.brand>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.brand::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 25%,#000000d9 80%)}
+.brand .in{position:relative;z-index:1;padding:28px 18px 26px;width:100%;max-width:720px;margin:0 auto}
+.brand .since{display:inline-block;background:var(--or);color:#1d1a17;font-weight:800;font-size:14px;padding:4px 12px;border-radius:99px}
+.brand h1{font-size:clamp(44px,13vw,72px);margin:12px 0 8px}
+.brand p{font-size:17px;max-width:28em;opacity:.92}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px;border-top:1px solid #ffffff40}
+.stats div{padding:12px 4px 0;font-size:13px;opacity:.9}.stats b{display:block;font-size:26px;line-height:1.1;color:var(--or)}
+.brand small.cr{position:absolute;z-index:1;top:10px;inset-inline-end:12px;font-size:11px;opacity:.75}
+/* المقاس */
+.hero{background:var(--or);color:#1d1a17;padding:28px 18px 24px}
+.hero h2{font-size:clamp(30px,8vw,44px)}.hero .lead{font-size:16px;margin:8px 0 18px}
+.sizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tk{background:#fff;color:#1d1a17;border-radius:10px;min-height:72px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 2px 0 #c46f14,0 8px 18px -10px #6b3500;position:relative;transition:transform .2s}
+.tk b{font-size:28px;line-height:1;font-weight:900}.tk small{font-size:12px;color:#6a625a}
+.tk::before{content:"";position:absolute;top:6px;left:calc(50% - 4px);width:8px;height:8px;border-radius:50%;border:2px solid #e6dfd4}
+.tk[aria-pressed=true]{background:#1d1a17;color:#fff;transform:translateY(-3px)}.tk[aria-pressed=true] small{color:#f2c08a}
+.res{margin-top:16px;background:#1d1a17;color:#fff;border-radius:14px;padding:16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.res .n{font-size:40px;font-weight:900;line-height:1;color:var(--or)}.res p{flex:1 1 160px;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;font-weight:800;text-decoration:none;white-space:nowrap}
+.b1{background:var(--or);color:#1d1a17}.b2{background:var(--card);border:1.5px solid var(--line)}.b3{background:#fff;color:#1d1a17}
+.bm{background:#0866ff;color:#fff}
+.proofs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line);background:var(--card)}
+.proofs div{padding:16px 10px;text-align:center;font-size:13px;color:var(--mut)}.proofs div+div{border-inline-start:1px solid var(--line)}
+.proofs b{display:block;font-size:22px;color:var(--ink);line-height:1.2}
+.hd{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.hd a,.hd button{color:var(--ord);font-weight:800;font-size:14px;text-decoration:none;white-space:nowrap}
+.occs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.occ{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:start;display:grid;grid-template-columns:minmax(0,1fr) 72px;gap:8px;align-items:center;min-height:96px}
+.occ img{width:72px;height:72px;object-fit:contain;background:#fff;border-radius:10px}
+.occ b{display:block;font-size:16px}.occ small{color:var(--mut);font-size:13px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.rail .pc{flex:0 0 min(44%,190px);scroll-snap-align:start}
+.tease{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;margin-top:12px}
+.tease img{width:110px;height:110px;object-fit:cover;border-radius:10px}.tease p{font-size:14px;color:var(--mut);margin-top:4px}
+/* التشكيلة */
+.fbar{position:sticky;top:58px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 18px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);font-size:14px;font-weight:700;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.sz{min-width:48px}
+.row2{margin-top:8px}
+.gift{margin:14px 18px 0;background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14px}
+.cnt{padding:14px 18px 4px;font-size:14px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:8px 18px 24px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:start;display:flex;flex-direction:column;position:relative}
+.pc .im{aspect-ratio:1;background:#fff;display:grid;place-items:center}.pc .im img{width:100%;height:100%;object-fit:contain}
+.pc .fl{position:absolute;top:8px;inset-inline-start:8px;background:var(--or);color:#1d1a17;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px}
+.lbl{border-top:2px dashed var(--line);padding:10px 12px 12px;display:grid;gap:2px}
+.lbl .mn{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.lbl .mn b{font-size:20px;font-weight:900;line-height:1}
+.pr{font-weight:800;white-space:nowrap}.pr s{color:var(--mut);font-weight:500;font-size:13px;margin-inline-start:6px}
+.av{font-size:12.5px;color:var(--ord);font-weight:700}
+.more{display:block;margin:0 auto 24px}
+.empty{grid-column:1/-1;text-align:center;padding:40px 10px;color:var(--mut)}
+/* الفروع */
+.feat{display:grid;gap:12px}
+.ft{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ft img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.ft div{padding:14px 16px}.ft p{font-size:15px;color:var(--mut);margin-top:6px}
+.ft blockquote{margin:10px 0 0;padding:10px 12px;border-inline-start:3px solid var(--or);background:var(--soft);border-radius:8px;font-size:14px}
+.brs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.br{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1;background:#333}
+.br img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.br span{position:absolute;inset:auto 0 0;padding:30px 12px 10px;background:linear-gradient(transparent,#000d);color:#fff;font-weight:800;text-align:start;line-height:1.25}
+.br span small{display:block;font-weight:500;font-size:12px;opacity:.85}
+.br em{position:absolute;top:8px;inset-inline-start:8px;background:var(--or);color:#1d1a17;font-style:normal;font-size:12px;font-weight:800;padding:3px 8px;border-radius:99px}
+/* الحكاية */
+.tl{list-style:none;margin:0;padding:0;border-inline-start:3px solid var(--or);margin-inline-start:8px}
+.tl li{padding:0 18px 22px;position:relative}
+.tl li::before{content:"";position:absolute;inset-inline-start:-10px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--or)}
+.tl .y{font-size:28px;font-weight:900;color:var(--ord);line-height:1}.tl p{color:var(--mut);margin-top:6px}
+.fd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;text-align:center;font-size:12.5px}
+.fd i{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:var(--soft);font-style:normal;font-size:22px;font-weight:900;color:var(--ord);margin-bottom:6px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.mem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mem div{background:var(--soft);border-radius:12px;padding:12px;font-size:14px}.mem b{display:block}
+/* خدمتي */
+.acc{display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px}
+summary{list-style:none;cursor:pointer;padding:16px;font-weight:800;display:flex;justify-content:space-between;align-items:center;min-height:56px}
+summary::after{content:"+";font-size:24px;color:var(--ord)}details[open] summary::after{content:"–"}
+details>div{padding:0 16px 16px;color:var(--mut);font-size:15px;display:grid;gap:8px}
+details .q{color:var(--ink);background:var(--soft);padding:10px 12px;border-radius:8px}
+/* كارت الزيارة الثابت */
+.vbar{position:fixed;inset:auto 10px calc(70px + env(safe-area-inset-bottom)) 10px;z-index:29;max-width:700px;margin:0 auto;background:var(--top);color:#fff;border-radius:14px;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 14px;box-shadow:0 10px 30px -12px #000a;min-height:58px;text-align:start;width:auto}
+.vbar .ic{width:40px;height:40px;border-radius:10px;background:var(--or);color:#1d1a17;display:grid;place-items:center;font-weight:900;font-size:18px;flex:none}
+.vbar span{flex:1;font-size:14px;line-height:1.3}.vbar span b{display:block;font-size:15px}
+.vbar .go{background:#ffffff1f;border-radius:10px;padding:10px 12px;font-weight:800;font-size:14px;white-space:nowrap}
+.vbar.pulse{animation:pl .5s}@keyframes pl{50%{transform:scale(1.03)}}
+nav.bn{position:fixed;inset:auto 0 0;z-index:30;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom)}
+nav.bn a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 2px 8px;font-size:12px;font-weight:700;text-decoration:none;color:var(--mut);min-height:60px}
+nav.bn svg{width:24px;height:24px}nav.bn a[aria-current=page]{color:var(--ink)}nav.bn a[aria-current=page] svg{color:var(--or)}
+.scr{display:none}.scr.on{display:block;animation:in .3s ease-out}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.ov{position:fixed;inset:0;background:#000a;z-index:40;display:none;align-items:end;justify-content:center}.ov.on{display:flex}
+.sh{background:var(--bg);width:min(720px,100%);max-height:90vh;overflow:auto;border-radius:20px 20px 0 0;padding:10px 18px 28px;animation:up .28s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.grab{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-10px;background:var(--bg);padding:8px 0;z-index:1}
+.x{width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);font-size:22px}
+.pim{background:#fff;border-radius:14px;aspect-ratio:4/3;display:grid;place-items:center;margin-bottom:14px}.pim img{max-width:100%;max-height:100%;object-fit:contain}
+.szs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.szs span{min-width:44px;min-height:40px;display:grid;place-items:center;border-radius:10px;border:1.5px solid var(--line);font-weight:800}
+.szs span.me{background:var(--or);border-color:var(--or);color:#1d1a17}
+.bl{display:grid;gap:8px}.where{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.where span{background:var(--soft);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:700}
+.bl a,.bl div.it{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;min-height:56px}
+.bl small{color:var(--mut);display:block;font-size:13px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:14px}
+.pass{background:var(--top);color:#fff;border-radius:16px;padding:18px;display:grid;gap:8px;text-align:center}
+.pass .code{font-size:44px;font-weight:900;letter-spacing:.06em;color:var(--or);direction:ltr}
+.pl{display:grid;gap:8px;margin-top:14px}
+.pl div{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px}
+.pl img{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:8px}
+.pl button{color:var(--mut);font-size:13px;min-height:44px;padding:0 8px}
+.vs{display:grid;gap:12px}.vs .v{border:1.5px solid var(--line);border-radius:14px;padding:14px;background:var(--card)}.vs .v.now{border-color:var(--or)}
+.vs ul{margin:8px 0 0;padding-inline-start:18px;color:var(--mut);font-size:14.5px}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;background:var(--soft);color:var(--ord);margin-inline-start:6px}
+.note{font-size:12.5px;color:var(--mut);text-align:center;padding:10px 18px 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+ <img src="logo.svg" alt="نورماندي شوز">
+ <button class="ver" id="verBtn" aria-haspopup="dialog"><i></i>الإصدار 2 · مراحل التصميم</button>
+</header>
+
+<main>
+<section class="scr" id="home" aria-label="الرئيسية">
+ <div class="brand">
+  <img src="g/hero.webp" alt="جوّه فرع نورماندي سموحة">
+  <small class="cr">فرع سموحة — إسكندرية</small>
+  <div class="in">
+   <span class="since">من 1999</span>
+   <h1>من أول خطوة</h1>
+   <p>نورماندي شوز. بدأت من محل واحد في طنطا، وبقت عشر فروع من إسكندرية للقاهرة والدلتا — والاتفاق زي ما هو.</p>
+   <div class="stats"><div><b>27</b>سنة</div><div><b>10</b>فروع</div><div><b>واحد</b>السعر في كلهم</div></div>
+  </div>
+ </div>
+ <div class="hero"><div class="wrap">
+  <h2>مقاسك كام؟</h2>
+  <p class="lead">قولّنا مرة واحدة، ونوريك كل اللي موجود بيه — وفي أنهي فرع.</p>
+  <div class="sizes" id="sizes" role="group" aria-label="اختار مقاسك"></div>
+  <div class="res" aria-live="polite"><div class="n" id="resN">—</div><p id="resT">اختار مقاسك فوق</p><a class="btn b3" href="#shop">وريني التشكيلة</a></div>
+ </div></div>
+ <div class="proofs"><div><b>واحد</b>السعر في العشر فروع</div><div><b>3 شهور</b>ضمان ضد عيوب الصناعة</div><div><b>14 يوم</b>استبدال من أي فرع</div></div>
+ <div class="band wrap">
+  <div class="hd"><h2>رايح فين؟</h2><a href="#shop">كل التشكيلة</a></div>
+  <div class="occs" id="occ"></div>
+  <div class="hd" style="margin-top:28px"><h2>الحفلة</h2><button data-hafla>كل العروض</button></div>
+  <div class="rail" id="hafla"></div>
+  <a class="tease" href="#branches"><img src="g/size.webp" alt="رف مقاس 42 في فرع المنصورة"><div><h3>الرف عندنا بالمقاس، مش بالموديل</h3><p>تدخل تروح على رقمك علطول. وفيه ركن Lucky Sizes، ومساج للرجل في فروع مختارة.</p></div></a>
+  <a class="tease" href="#story"><img src="g/damanhour.webp" alt="واجهة فرع دمنهور بالليل"><div><h3>خمس أصحاب ومحل في طنطا</h3><p>الحكاية من 1999 لحد النهارده.</p></div></a>
+ </div>
+</section>
+
+<section class="scr" id="shop" aria-label="التشكيلة">
+ <div class="fbar"><div class="wrap">
+  <div class="chips" id="fSec" role="group" aria-label="القسم"></div>
+  <div class="chips row2" id="fSize" role="group" aria-label="المقاس"></div>
+  <div class="chips row2" id="fOcc" role="group" aria-label="المناسبة"></div>
+ </div></div>
+ <div class="wrap">
+  <div class="gift" id="giftNote" hidden><b>بتشتري هدية؟</b> الاستبدال 14 يوم من أي فرع — خلّي الفاتورة معاه. ومش عارف مقاسه؟ اسأل على رقم الشوز اللي بيلبسها دلوقتي.</div>
+  <div class="cnt" id="cnt" aria-live="polite"></div>
+  <div class="grid" id="grid"></div>
+  <button class="btn b2 more" id="more" hidden>اعرض أكتر</button>
+  <p class="note">الترتيب بيتغيّر كل ما تفتح. الرصيد من الهب، آخر تحديث 28 نوفمبر 2026.</p>
+ </div>
+</section>
+
+<section class="scr" id="branches" aria-label="الفروع">
+ <div class="band wrap">
+  <h2>جوّه الفرع</h2><p class="mut" style="margin:6px 0 16px">تلات حاجات محدش كتبها قبل كده — وبتحصل كل يوم.</p>
+  <div class="feat">
+   <div class="ft"><img src="g/mansoura.webp" alt="حيطة مقاس 41 في فرع المنصورة" loading="lazy"><div><h3>الرف بالمقاس</h3><p>كل رف عليه رقم. تقف قدام رقمك وتختار من كل الموديلات اللي بمقاسك، من غير ما تستنى حد يدخل المخزن.</p></div></div>
+   <div class="ft"><img src="g/corner.webp" alt="عرض شوز في فرع دمنهور" loading="lazy" style="aspect-ratio:4/3"><div><h3>ركن Lucky Sizes</h3><p>آخر قطعة من الموديل — مقاس واحد، بسعر أقل. اللي فاضل هو اللي فيه.</p><blockquote>«لو محظوظ، هتلاقي لنفسك شوز.» — جملة كانت على بانر في الفروع زمان</blockquote></div></div>
+   <div class="ft"><div><h3>مساج للرجل. ببلاش.</h3><p>في فروع مختارة فيه جهاز مساج، أي حد يستخدمه من غير ما يشتري.</p><blockquote><span dir="ltr">“available for any customer for FREE”</span><br><small class="mut">— مراجعة عميل على جوجل · فرع المحلة</small></blockquote></div></div>
+  </div>
+  <div class="hd" style="margin-top:28px"><h2>العشر فروع</h2></div>
+  <div class="brs" id="brs"></div>
+  <p class="note">كل الفروع من 12 الضهر لـ 11 بالليل. الصور من صفحة نورماندي على جوجل.</p>
+ </div>
+</section>
+
+<section class="scr" id="story" aria-label="الحكاية">
+ <div class="band wrap">
+  <h2>الحكاية</h2><p class="mut" style="margin:6px 0 20px">تلات محطات، وكلها تقدر تتأكد منها بنفسك.</p>
+  <ol class="tl">
+   <li><div class="y">1999</div><h3>خمس أصحاب ومحل واحد في طنطا</h3><p>فتحوا محل شوز إيطالي في وقت كان اللي عايز حاجة محترمة لازم يسافر عشانها.</p></li>
+   <li><div class="y">بعدها</div><h3>من طنطا للدلتا، وبعدين القاهرة</h3><p>المحلة والمنصورة والزقازيق ودمنهور، وبعدين سموحة ومدينة نصر والدقي وأكتوبر والعاشر.</p></li>
+   <li><div class="y">2026</div><h3>عشر فروع، ونفس المعيار</h3><p>السعر واحد، والضمان واحد. ودلوقتي حريمي وأطفالي في فروع مختارة.</p></li>
+  </ol>
+  <h3 style="margin:8px 0 12px">الخمسة اللي بدأوا</h3>
+  <div class="fd"><div><i>أ</i>د. أحمد فؤاد</div><div><i>س</i>أحمد سرحان</div><div><i>م</i>محمد سمير<br><small class="mut">1999 – 2020</small></div><div><i>ك</i>مصطفى كامل</div><div><i>و</i>محمود موسى</div></div>
+  <div class="box" style="margin-top:20px"><h3>وليه اسمها «نورماندي»؟</h3><p class="mut" style="margin-top:6px">دي الحتة الوحيدة اللي مش هنكتبها إحنا. سايبينها للخمسة يحكوها بكلامهم.</p></div>
+  <h3 style="margin:24px 0 6px">الأرشيف اللي بنجمّعه</h3><p class="mut sm" style="margin-bottom:12px">لو عندك حاجة منهم، صوّرها وابعتها لنا على ماسنجر.</p>
+  <div class="mem"><div><b>إعلانات الجرنال</b>أول إعلان وأي إعلان بعده</div><div><b>كارت نورماندي كلوب</b>اللي كان بيتحط في المحفظة</div><div><b>لافتات قديمة</b>من واجهات اتغيّرت</div><div><b>أول فاتورة وكارت ضمان</b>الورقتين اللي بدأ بيهم كل حاجة</div></div>
+  <a class="btn bm" style="margin-top:14px;width:100%" href="https://m.me/215159701882793?ref=archive" target="_blank" rel="noopener">ابعتها على ماسنجر</a>
+ </div>
+</section>
+
+<section class="scr" id="me" aria-label="خدمتي">
+ <div class="band wrap" style="display:grid;gap:18px">
+  <h2>خدمتي</h2>
+  <div class="acc">
+   <details><summary>الضمان — 3 شهور</summary><div><p class="q">ضمان 3 شهور ضد عيوب الصناعة فقط — ولا يعني استبدال الحذاء. لو ثبت وجود عيب صناعة بعد عرض المنتج على إدارة الشركة، الشركة تتولى صيانة الحذاء. ولازم الاحتفاظ بورقة الضمان وتقديمها مع الحذاء.</p><p>يعني بالبلدي: لو طلع عيب صناعة، بنصلّحه ونرجّعهالك. بيغطي النعل والخامة. مابيغطيش الاستهلاك الطبيعي ولا الخدوش ولا اختيار المقاس.</p></div></details>
+   <details><summary>الاستبدال — 14 يوم</summary><div><p>14 يوم من الشراء، من أي فرع من العشرة. تلات شروط: الفاتورة، والشوز بحالتها، والعلبة معاها.</p></div></details>
+   <details><summary>قيس رجلك في دقيقة</summary><div><p>قف على ورقة بيضا، وخلّي حد يرسم حوالين رجلك. قيس من الكعب لأطول صباع، للرجلين، وخد الأكبر. وقيس بالليل.</p><p>رقمك بين مقاسين؟ خد الأكبر. ورجلك عريضة؟ قول للبايع يرشّحلك قالب أوسع.</p></div></details>
+  </div>
+  <div class="box"><h3>فيه مشكلة في الشوز، أو عندك سؤال؟</h3><p class="mut sm" style="margin:4px 0 14px">كلّمنا على ماسنجر — صوّر المشكلة وقول اشتريت من أنهي فرع.</p>
+   <a class="btn bm" style="width:100%" href="https://m.me/215159701882793?ref=support" target="_blank" rel="noopener">كلّمنا على ماسنجر</a></div>
+ </div>
+</section>
+</main>
+
+<button class="vbar" id="vbar" aria-haspopup="dialog"><span class="ic" id="vN">0</span><span><b>اختياراتك للزيارة</b><small id="vS">ضيف أي موديل، وورّي الكود في الفرع</small></span><span class="go">افتح الكارت</span></button>
+
+<nav class="bn" aria-label="الأقسام">
+ <a href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a>
+ <a href="#shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16c4 0 6-2 8-5l2 1c1 2 3 3 6 3a2 2 0 0 1 2 2v1H3z"/><path d="M3 20h18"/></svg>التشكيلة</a>
+ <a href="#branches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>الفروع</a>
+ <a href="#story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>الحكاية</a>
+ <a href="#me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>خدمتي</a>
+</nav>
+<div class="ov" id="ov" role="dialog" aria-modal="true"><div class="sh" id="sh"></div></div>
+
+<script>
+{
+const IMG={};const ip=u=>IMG[u]||'data:image/gif;base64,R0lGODlhAQABAAAAACw=';
+const loadImgs=(n,cb)=>{for(let i=0;i<n;i++)fetch('img'+i+'.json').then(r=>r.json()).then(d=>{Object.assign(IMG,d);cb()}).catch(()=>{})};
+const MSGR='https://m.me/215159701882793';
+const BR=[
+ {k:'tanta',n:'طنطا',c:'الغربية',ad:'33 شارع النحاس',map:'https://g.page/normandy-shoes-tanta?share',first:1},
+ {k:'mahalla',n:'المحلة الكبرى',c:'الغربية',ad:'آخر شارع الجيش — أمام مسجد قادوس',map:'https://goo.gl/maps/H6rCNYrnQJk24V4j6'},
+ {k:'mansoura',n:'المنصورة',c:'الدقهلية',ad:'أول المشاية السفلية — أمام القاعة الزرقاء',map:'https://goo.gl/maps/bVk18Pn5w1FneTUk8'},
+ {k:'zagazig',n:'الزقازيق',c:'الشرقية',ad:'تقاطع شارع سوريا مع طلبة عويضة، بجوار بكري',map:'https://www.google.com/maps?q=30.5891638,31.4914069'},
+ {k:'damanhour',n:'دمنهور',c:'البحيرة',ad:'شارع عبد السلام الشاذلي، بجوار بنك CIB',map:'https://www.google.com/maps?q=31.0375582,30.4549773'},
+ {k:'smouha',n:'سموحة',c:'الإسكندرية',ad:'15 شارع فيكتور عمانويل، أمام بوابة نادي سموحة',map:'https://maps.app.goo.gl/2qYvQ5pUfp8DbERZ9'},
+ {k:'nasrcity',n:'مدينة نصر',c:'القاهرة',ad:'آخر محمد حسين هيكل، خلف مطعم جاد — عباس العقاد',map:'https://goo.gl/maps/2ieSBhP2jpUjjpxw9'},
+ {k:'dokki',n:'الدقي',c:'الجيزة',ad:'تقاطع محيي الدين أبو العز مع شارع عمان',map:'https://maps.app.goo.gl/atY25UcxFfJycYVu9'},
+ {k:'october',n:'أكتوبر',c:'الجيزة',ad:'القطعة 18 — الصناعية الأولى — مول أوت ليت',map:'https://goo.gl/maps/ignHdo6QFhcF2zJv8'},
+ {k:'tenth',n:'العاشر من رمضان',c:'الشرقية',ad:'الصناعية الثانية — أوت ليت مول بجوار بم بم',map:'https://goo.gl/maps/y2bCyXdCt7AqnNXT9'}];
+const BN=Object.fromEntries(BR.map(b=>[b.k,b]));
+const OCC=[
+ {id:'work',t:'شغل ومكتب',d:'من أول اجتماع لآخر اليوم',tags:['شغل','مكتب','شغل كاجوال','شغل سمارت كاجوال']},
+ {id:'event',t:'فرح ومناسبة',d:'عشان تدخل واثق',tags:['مناسبات','فرح','خطوبة','سهرة','بدلة','خطوبة وفرح','سهرات','حفلات','مناسبات رسمية','رسمي']},
+ {id:'daily',t:'يومي وكاجوال',d:'للخروجة واللفة',tags:['يومي','كاجوال','خروجات','كاجوال شيك','ستريت وير','جامعة']},
+ {id:'walk',t:'مشي ورياضة',d:'عشان رجلك تكمّل',tags:['مشي','رياضة','جيم','جري','سفر']}];
+const SEC=[['men','رجالي'],['women','حريمي'],['kids','أطفالي'],['acc','شنط وعناية']];
+const SZ=[39,40,41,42,43,44,45,46];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('nrm2_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('nrm2_'+k,JSON.stringify(v))}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let P=[],st={size:store.get('size',null),occ:null,gift:false,hafla:false,sec:'men',branch:null},saved=store.get('saved',[]),shown=24;
+let code=store.get('code',null);if(!code){code=String(Math.floor(100000+Math.random()*900000));store.set('code',code)}
+const sized=()=>st.sec!=='acc';
+const has=(p,z)=>Object.entries(p.s).filter(([,a])=>a.includes(z)).map(([k])=>k);
+const allSz=p=>[...new Set(Object.values(p.s).flat())].filter(z=>z>0).sort((a,b)=>a-b);
+const price=p=>`<span class="pr">${p.p} جنيه${p.o?`<s>${p.o}</s>`:''}</span>`;
+function list(){const o=OCC.find(x=>x.id===st.occ);return P.filter(p=>{
+ if(p.g!==st.sec)return false;
+ if(sized()&&st.size&&!has(p,st.size).length)return false;
+ if(st.branch&&!(p.s[st.branch]||[]).some(z=>!sized()||!st.size||z===st.size))return false;
+ if(o&&!p.t.some(t=>o.tags.includes(t)))return false;
+ if(st.hafla&&!p.o)return false;
+ if(st.gift&&p.p>2500)return false;return true})}
+function card(p){const n=st.size&&sized()?has(p,st.size).length:Object.keys(p.s).length;
+ return `<button class="pc" data-p="${p.id}">${p.o?'<span class="fl">الحفلة</span>':''}<div class="im"><img src="${ip(p.img)}" alt="موديل ${esc(p.n)}" loading="lazy"></div><div class="lbl"><div class="mn"><b>${esc(p.n)}</b><span class="mut sm">${esc(p.col)}</span></div>${price(p)}<span class="av">في ${n} فروع${st.size&&sized()?' بمقاسك':''}</span></div></button>`}
+function renderHome(){
+ $('sizes').innerHTML=SZ.map(z=>`<button class="tk" aria-pressed="${st.size===z}" data-z="${z}"><b>${z}</b><small>مقاس</small></button>`).join('');
+ if(!st.size){$('resN').textContent='—';$('resT').textContent='اختار مقاسك فوق، والرقم ده هيتغيّر.'}
+ else{const L=P.filter(p=>p.g==='men'&&has(p,st.size).length),B=new Set(L.flatMap(p=>has(p,st.size)));
+  $('resN').textContent=L.length;$('resT').textContent=`موديل رجالي بمقاس ${st.size} موجودين دلوقتي، في ${B.size} فروع.`}
+ $('occ').innerHTML=OCC.map(o=>{const ex=P.find(p=>p.g==='men'&&p.t.some(t=>o.tags.includes(t)));return `<button class="occ" data-go-occ="${o.id}"><span><b>${o.t}</b><small>${o.d}</small></span>${ex?`<img src="${ip(ex.img)}" alt="">`:''}</button>`}).join('');
+ $('hafla').innerHTML=P.filter(p=>p.o).slice(0,10).map(card).join('')}
+function renderShop(){
+ $('fSec').innerHTML=SEC.map(([k,t])=>`<button class="chip" aria-pressed="${st.sec===k}" data-fs="${k}">${t}</button>`).join('')+(st.branch?`<button class="chip" aria-pressed="true" data-fb>فرع ${esc(BN[st.branch].n)} ✕</button>`:'');
+ $('fSize').hidden=!sized();
+ $('fSize').innerHTML=`<button class="chip sz" aria-pressed="${!st.size}" data-fz="">كل المقاسات</button>`+SZ.map(z=>`<button class="chip sz" aria-pressed="${st.size===z}" data-fz="${z}">${z}</button>`).join('');
+ $('fOcc').innerHTML=`<button class="chip" aria-pressed="${!st.occ&&!st.gift&&!st.hafla}" data-fo="">الكل</button>`+`<button class="chip" aria-pressed="${st.hafla}" data-hf>الحفلة</button><button class="chip" aria-pressed="${st.gift}" data-gift>هدية لحد بتحبه</button>`+OCC.map(o=>`<button class="chip" aria-pressed="${st.occ===o.id}" data-fo="${o.id}">${o.t}</button>`).join('');
+ $('giftNote').hidden=!st.gift;
+ const L=list();
+ $('cnt').textContent=`${L.length} موديل`+(st.size&&sized()?` بمقاس ${st.size}`:'');
+ $('grid').innerHTML=L.length?L.slice(0,shown).map(card).join(''):`<div class="empty">مفيش موديل بالاختيار ده دلوقتي. جرّب مقاس أو قسم تاني.</div>`;
+ $('more').hidden=L.length<=shown}
+function renderRest(){
+ $('brs').innerHTML=BR.map(b=>`<button class="br" data-b="${b.k}"><img src="g/${b.k}.webp" alt="فرع ${esc(b.n)}" loading="lazy">${b.first?'<em>الأول</em>':''}<span>${esc(b.n)}<small>${esc(b.c)}</small></span></button>`).join('');
+ renderPass()}
+function renderPass(){$('vN').textContent=saved.length;$('vS').innerHTML=saved.length?`الكود <bdi dir="ltr">${code.slice(0,3)} ${code.slice(3)}</bdi> — ورّيه في الفرع`:'ضيف أي موديل، وورّي الكود في الفرع'}
+function sheet(h){$('sh').innerHTML=h;$('ov').classList.add('on');$('sh').querySelector('.x')?.focus()}
+function close(){$('ov').classList.remove('on')}
+const head=t=>`<div class="grab"><h3>${t}</h3><button class="x" data-close aria-label="قفل">×</button></div>`;
+function prodSheet(id){const p=P.find(x=>x.id==id),z=allSz(p),isS=saved.includes(p.id);
+ const bs=Object.entries(p.s).filter(([,a])=>!st.size||!sized()||a.includes(st.size)).map(([k])=>BN[k]).filter(Boolean);
+ sheet(head('موديل '+esc(p.n))+`<div class="pim"><img src="${ip(p.img)}" alt=""></div>
+ <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="mut">${esc(p.col)}${p.m?' · '+esc(p.m):''}</span><b style="font-size:22px">${price(p)}</b></div>
+ <p class="sm mut" style="margin-top:4px">نفس السعر في العشر فروع.${p.o?' عرض الحفلة لفترة محدودة.':''}</p>
+ ${sized()?`<h3 style="margin-top:16px">المقاسات الموجودة</h3><div class="szs">${z.map(x=>`<span class="${x===st.size?'me':''}">${x}</span>`).join('')}</div>`:''}
+ <h3 style="margin-top:12px">${st.size&&sized()?`فيه مقاس ${st.size} في`:'موجود في'}</h3>
+ <div class="where">${bs.length?bs.map(b=>`<span>${esc(b.n)}</span>`).join(''):'<span>مش موجود بمقاسك دلوقتي</span>'}</div>
+ <div class="two"><button class="btn ${isS?'b2':'b1'}" data-save="${p.id}">${isS?'في اختياراتك ✓':'ضيفه للزيارة'}</button><a class="btn bm" href="${MSGR}?ref=model-${encodeURIComponent(p.code)}" target="_blank" rel="noopener">اسأل على ماسنجر</a></div>`)}
+function brSheet(k){const b=BN[k],n=P.filter(p=>p.g==='men'&&p.s[k]&&(!st.size||p.s[k].includes(st.size))).length;
+ sheet(head('فرع '+esc(b.n))+`<img src="g/${k}.webp" alt="" style="width:100%;border-radius:14px;aspect-ratio:16/10;object-fit:cover">
+ <div class="bl" style="margin-top:14px"><div class="it"><span><b>العنوان</b><small>${esc(b.ad)} — ${esc(b.c)}</small></span></div>
+ <div class="it"><span><b>المواعيد</b><small>كل يوم من 12 الضهر لـ 11 بالليل</small></span></div>
+ <a href="${esc(b.map)}" target="_blank" rel="noopener"><span><b>افتحه على الخريطة</b><small>جوجل مابس</small></span><span>←</span></a></div>
+ <div class="two"><button class="btn b1" data-shopbr="${k}">شوف ${n} موديل هنا</button><a class="btn bm" href="${MSGR}?ref=branch-${k}" target="_blank" rel="noopener">اسأل على ماسنجر</a></div>`)}
+function passSheet(){const L=saved.map(i=>P.find(p=>p.id===i)).filter(Boolean);
+ sheet(head('اختياراتك للزيارة')+`<div class="pass"><img src="logo.svg" alt="" style="height:18px;justify-self:center"><div class="code">${code.slice(0,3)} ${code.slice(3)}</div><p style="font-size:14px;opacity:.85">ورّي الكود ده لفريق الفرع — هيعرفوا اللي حابب تشوفه ويجيبوهولك بمقاسك.</p></div>
+ <div class="pl">${L.length?L.map(p=>`<div><img src="${ip(p.img)}" alt=""><span><b>${esc(p.n)}</b> <small class="mut">${esc(p.col)}</small><br>${price(p)}</span><button data-rm="${p.id}">شيله</button></div>`).join(''):'<p class="mut" style="text-align:center;padding:16px">لسه مافيش. افتح أي موديل ودوس «ضيفه للزيارة».</p>'}</div>
+ <p class="note">في النسخة الحقيقية الكود بيطلع من الهب، والفرع بيمسحه من شاشته.</p>`)}
+function verSheet(){sheet(head('مراحل التصميم')+`<div class="vs">
+ <div class="v"><b>الإصدار 1</b><p class="sm mut" style="margin-top:6px">صفحة واحدة طويلة، 23 قسم ورا بعض، بصور واجهات الفروع.</p><a class="btn b2" style="margin-top:10px" href="https://thewisemo.github.io/nrm-track-2026/shop/" target="_blank" rel="noopener">افتح الإصدار 1</a></div>
+ <div class="v now"><b>الإصدار 2</b><span class="tag">اللي قدامك · تحديث 2</span><ul>
+ <li>البراند الأول في الرئيسية، وبعده المقاس وكل حاجة.</li>
+ <li>5 شاشات بشريط تحت، وكارت الزيارة ثابت فوقه في كل شاشة.</li>
+ <li>376 موديل من الهب، بترتيب بيتغيّر كل ما تفتح.</li>
+ <li>التواصل على ماسنجر بس — مفيش أرقام تليفونات.</li>
+ <li>صور جوّه الفروع من صفحة نورماندي على جوجل، مش صور الإصدار 1.</li>
+ <li>أسعار الحفلة من جدول الكاشير، مش من أودو.</li></ul></div>
+ <div class="v"><b>الإصدار 3</b><span class="tag">الفاترينة</span><p class="sm mut" style="margin-top:6px">صفحة واحدة بالليل، الموديل فيها هو البطل، بصور زوايا المنتج.</p></div></div>`)}
+function route(){close();const id=(location.hash||'#home').slice(1),ok=['home','shop','branches','story','me'].includes(id)?id:'home';
+ document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id===ok));
+ document.querySelectorAll('nav.bn a').forEach(a=>{if(a.hash==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(ok==='shop'){shown=24;renderShop()}if(ok==='home')renderHome();window.scrollTo(0,0)}
+const re=()=>{shown=24;renderShop()};
+document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
+ if(d.z){st.size=+d.z;store.set('size',st.size);renderHome()}
+ else if('fz' in d){st.size=d.fz?+d.fz:null;store.set('size',st.size);re()}
+ else if('fo' in d){st.occ=d.fo||null;if(!d.fo){st.gift=false;st.hafla=false}re()}
+ else if('gift' in d){st.gift=!st.gift;re()}
+ else if('hf' in d){st.hafla=!st.hafla;re()}
+ else if('hafla' in d){st.hafla=true;st.occ=null;st.sec='men';location.hash='shop'}
+ else if(d.fs){st.sec=d.fs;re()}
+ else if('fb' in d){st.branch=null;re()}
+ else if(d.goOcc){st.occ=d.goOcc;st.sec='men';location.hash='shop'}
+ else if(d.p)prodSheet(d.p);
+ else if(d.b)brSheet(d.b);
+ else if(d.shopbr){st.branch=d.shopbr;st.sec='men';close();location.hash==='#shop'?re():location.hash='shop'}
+ else if(d.save){const i=+d.save;saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];store.set('saved',saved);renderPass();$('vbar').classList.remove('pulse');void $('vbar').offsetWidth;$('vbar').classList.add('pulse');prodSheet(i)}
+ else if(d.rm){saved=saved.filter(x=>x!==+d.rm);store.set('saved',saved);renderPass();passSheet()}
+ else if('close' in d)close();
+ else if(t.id==='verBtn')verSheet();
+ else if(t.id==='vbar')passSheet();
+ else if(t.id==='more'){shown+=24;renderShop()}});
+$('ov').addEventListener('click',e=>{if(e.target.id==='ov')close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+window.addEventListener('hashchange',route);
+renderRest();route();
+fetch('products.json').then(r=>r.json()).then(d=>{P=shuffle(d);renderPass();route();let t;loadImgs(4,()=>{clearTimeout(t);t=setTimeout(()=>{if(!$('ov').classList.contains('on')){const y=scrollY;const id=(location.hash||'#home').slice(1);if(id==='shop')renderShop();else renderHome();scrollTo(0,y)}},120)})}).catch(()=>{$('grid').innerHTML='<div class="empty">التشكيلة مش راضية تحمّل دلوقتي.</div>'});
+}
+</script>
+</body>
+</html>
