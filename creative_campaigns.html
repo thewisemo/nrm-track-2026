@@ -33,6 +33,20 @@ button{margin-top:10px;background:var(--ink);color:var(--cream);border:0;border-
 a{color:#a85a12}
 #zoom{position:fixed;inset:0;background:rgba(20,18,16,.92);display:none;align-items:center;justify-content:center;z-index:9;padding:20px}
 #zoom img{max-width:100%;max-height:100%;border-radius:10px}
+.aud{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;margin:26px 0}
+.aud h3{font-size:23px}
+.aud>p{margin-top:8px;color:var(--grey)}
+.buckets{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.bucket{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.bucket b{font-size:18px}
+.bucket ul{list-style:none;margin:12px 0 10px}
+.bucket li{display:flex;align-items:center;gap:10px;padding:5px 0}
+.bucket li i{width:14px;height:14px;border-radius:4px;flex:none}
+.bucket span{font-size:14px;color:var(--grey)}
+.warn{background:#fdf6ec;border:1px solid #f0dcc0;border-inline-start:5px solid #ee9637;
+ border-radius:14px;padding:16px 18px;margin-top:6px}
+.ok{margin-top:14px;font-size:16px;color:var(--grey)}
+@media(max-width:860px){.buckets{grid-template-columns:1fr}}
 @media(max-width:860px){.grid{grid-template-columns:1fr}}
 </style></head><body>
 <div class="wrap">
@@ -155,7 +169,27 @@ a{color:#a85a12}
     </div>
   </div>
 </section>
- <div class="note" style="border-inline-start-color:#c62828"><b>حاجتين لازم تتاخد في الحسبان:</b> تشكيلة الأطفالي فيها ٦ موديلات بس والهاف فيه ١٥ — دول أضيق مخزون، فميصحّش نحط عليهم نفس ميزانية الرجالي. وصفحات التشكيلة بتعرض نسبة الخصم (‏-٣٠٪) جوه الصفحة، وده مخالف لقاعدتنا إن النسبة متظهرش — محتاج قرار: نسيبها على الصفحة ولا نشيلها؟</div>
+ <section class="aud">
+  <h3>تقسيم الميزانية — بالجمهور، مش بعدد الموديلات</h3>
+  <p>الصرف بيتحدد بالتارجت: رجالة ولا ستات. عدد الموديلات في التشكيلة مش هو اللي بيحرق الميزانية.</p>
+  <div class="buckets">
+   <div class="bucket">
+    <b>جمهور الرجالة</b>
+    <ul><li><i style="background:#2d2a28"></i>رياضي رجالي</li>
+        <li><i style="background:#4a3526"></i>كلاسيك رجالي</li>
+        <li><i style="background:#39414a"></i>هاف رجالي</li></ul>
+    <span>تلات حملات على نفس الجمهور</span>
+   </div>
+   <div class="bucket">
+    <b>جمهور الستات</b>
+    <ul><li><i style="background:#7e4350"></i>رياضي بناتي</li>
+        <li><i style="background:#2d6470"></i>رياضي أطفالي — الأم هي اللي بتشتري</li></ul>
+    <span>حملتين على نفس الجمهور</span>
+   </div>
+  </div>
+  <div class="warn"><b>الحاجة الوحيدة اللي محتاجة قرار:</b> تلات حملات بتتنافس على جمهور الرجالة ونفس المزاد، فهتزوّد تكلفة بعضها لو مشيت كلها في وقت واحد. الحل إما نشغّلها كحملة واحدة بتلات مجموعات إعلانية (الفيسبوك بيوزّع الصرف على أحسنها لوحده)، أو نوزّعها على الأسبوع: الرياضي أول الأسبوع، والكلاسيك والهاف قرب الويك إند — وقت الأفراح والمناسبات. نفس الكلام على جمهور الستات بين البناتي والأطفالي.</div>
+  <p class="ok">نسبة الخصم على صفحات التشكيلة سايبينها زي ما هي — الخصم أداة تمشّي المخزون اللي عليه خصم ونخلص منه. الكروت الإعلانية نفسها ملتزمة بالقاعدة: سعر قبل وبعد من غير نسبة.</p>
+ </section>
 </div>
 <div id="zoom" onclick="this.style.display='none'"><img id="zi" alt=""></div>
 <script>
