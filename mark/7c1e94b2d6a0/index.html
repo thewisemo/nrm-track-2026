@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><title>علامة نورماندي على المنتجات</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23F6921E' d='M46,0H48L73,63V0H89A11,11 0 0 1 100,11V54A46,46 0 0 1 54,100H52L27,37V100H11A11,11 0 0 1 0,89V46A46,46 0 0 1 46,0Z'/%3E%3C/svg%3E">
 <style>
@@ -7,43 +7,64 @@
 @font-face{font-family:NRM;font-weight:400;unicode-range:U+00A0-10FFFF;src:url(nrm-med.woff2)format('woff2')}
 @font-face{font-family:NRM;font-weight:400;unicode-range:U+0020-007E;src:url(nrm-num.woff2)format('woff2')}
 @font-face{font-family:NRM;font-weight:700;unicode-range:U+0020-007E;src:url(nrm-num.woff2)format('woff2')}
-:root{--ink:#151413;--or:#F6921E;--bg:#F4EEE3;--card:#FFFCF6;--mut:#645A4F;--line:#DDD2C0;--leaf:20px 6px 20px 6px}
+:root{--ink:#151413;--or:#F6921E;--bg:#F4EEE3;--card:#FFFCF6;--mut:#5F554A;--line:#DDD2C0;--dp:#8A4B06;--leaf:22px 6px 22px 6px;--l2:15px 5px 15px 5px}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 NRM}
-h1,h2,h3,p,dl,dd{margin:0}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}button:focus-visible,input:focus-visible{outline:3px solid var(--or);outline-offset:2px}
-header{display:flex;align-items:center;gap:12px;padding:12px 16px}header svg{flex:none}header h1{font-size:19px;line-height:1.35}header p{font-size:13px;color:var(--mut)}
-#stage{position:sticky;top:0;z-index:5;background:#333;height:min(58svh,560px);overflow:hidden}
-#cv,#dim,#shot{position:absolute;inset:0;width:100%;height:100%;display:block}#cv{touch-action:none}#dim{pointer-events:none;direction:rtl}
-#dim path{fill:none;stroke-width:2}#dim text{font:700 13.5px NRM;text-anchor:middle}#dim .pr path{stroke:var(--ink)}#dim .pr rect{fill:var(--ink)}#dim .pr text{fill:#fff}#dim .mk path{stroke:var(--or)}#dim .mk rect{fill:var(--or)}#dim .mk text{fill:var(--ink)}#stage.dk #dim .pr path{stroke:#F4EEE3}#stage.dk #dim .pr rect{fill:#F4EEE3}#stage.dk #dim .pr text{fill:var(--ink)}#dim .ed path{stroke:#fff;stroke-dasharray:4 4}#dim .ed rect{fill:#fff}#dim .ed text{fill:var(--ink)}
-#shot{background:#222;margin:0}#shot img{width:100%;height:100%;object-fit:cover}#shot figcaption{position:absolute;bottom:64px;right:12px;background:var(--ink);color:#fff;font-size:13px;padding:4px 12px;border-radius:12px 4px 12px 4px}
-#load{position:absolute;inset:auto 0 50% 0;margin:auto;width:max-content;background:var(--ink);color:#fff;padding:8px 18px;border-radius:var(--leaf)}
-.bar{position:absolute;right:10px;left:10px;bottom:10px;display:flex;gap:8px;flex-wrap:wrap}.bar button{background:rgba(255,252,246,.94);min-height:44px;padding:0 16px;border-radius:16px 5px 16px 5px;font-weight:700;font-size:15px;box-shadow:0 1px 6px #0003}.bar button[aria-pressed=true]{background:var(--or)}
-#panel{padding:18px 16px 40px;display:flex;flex-direction:column;gap:24px}
-.head h2{font-size:26px;line-height:1.3}.head p{color:var(--mut);font-size:15px}.head #kind{font-size:14px;color:#8A4B06;font-weight:700}
-.c>h3,.grp h3{font-size:15px;color:var(--mut);margin-bottom:8px}
-.row{display:flex;flex-wrap:wrap;gap:8px}.row button,.grp button{background:var(--card);border:1.5px solid var(--line);min-height:44px;padding:6px 14px;border-radius:15px 5px 15px 5px;font-size:15px}
-.row button[aria-pressed=true],.grp button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}button:disabled{opacity:.42;cursor:not-allowed}
-#marks{display:grid;grid-template-columns:1fr 1fr;gap:8px}#marks button{display:flex;gap:12px;align-items:center;text-align:right;padding:10px 12px;line-height:1.35;font-size:14px}#marks b{display:block;font-size:18px}
-#looks i{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:10px 4px 10px 4px;margin-left:8px;vertical-align:middle;border:1px solid #0002}#looks u{width:12px;height:12px;border-radius:5px 2px 5px 2px}
-#prods{display:flex;flex-direction:column;gap:14px}.grp>div{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;margin:0 -16px;padding-inline:16px}.grp button{white-space:nowrap;flex:none}
-.sl{display:flex;justify-content:space-between;font-weight:700}.sl span:last-child{color:#8A4B06}input[type=range]{width:100%;height:36px;accent-color:var(--or);margin:0}.lim{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}#why{font-size:14px;color:var(--mut);margin-top:8px}
-#info{display:grid;gap:0;border-top:2px solid var(--or)}#info div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}#info dt{color:var(--mut)}#info dd{font-weight:700;text-align:left}
-.legal{font-size:14px;color:var(--mut);border:1.5px dashed var(--line);border-radius:var(--leaf);padding:12px 16px}
-@media(min-width:900px){body{display:grid;grid-template-columns:440px 1fr;grid-template-rows:auto 1fr;height:100vh;overflow:hidden}header{grid-column:1;padding:20px 24px 12px}#stage{grid-column:2;grid-row:1/3;height:100vh}#panel{grid-column:1;overflow:auto;padding:12px 24px 40px}.grp>div{flex-wrap:wrap;margin:0;padding:0}.bar{right:20px;bottom:20px}}
-@media(max-width:600px){#dim text{font-size:12px}#dim path{stroke-width:1.6}.bar{flex-wrap:nowrap;gap:6px;right:8px;left:8px;bottom:8px}.bar button{flex:1 1 auto;padding:0 8px;font-size:14px;white-space:nowrap}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 NRM;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p,dl,dd,ul,ol{margin:0;padding:0}ul,ol{list-style:none}h1,h2,h3,b,summary{text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;touch-action:manipulation}button:disabled{cursor:not-allowed;opacity:.45}
+button:focus-visible,input:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.pri,.sec{min-height:52px;padding:8px 22px;border-radius:var(--l2);font-weight:700;font-size:17px}.pri{background:var(--or)}.sec{border:2px solid var(--ink)}
+.wrap{max-width:1120px;margin:auto;padding:0 16px}
+/* choose */
+#v-pick{padding:28px 0 48px}#v-pick h1{font-size:32px;line-height:1.3;max-width:15em}#v-pick .lead{color:var(--mut);margin:8px 0 22px;max-width:36em}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card{background:var(--card);border-radius:var(--leaf);border:2px solid var(--line);padding:22px 14px 14px;display:flex;flex-direction:column;gap:16px;text-align:right}.card[aria-pressed=true]{border-color:var(--or)}
+.card .big{display:block;width:62%;margin:auto;aspect-ratio:1;color:var(--ink)}.card .tx{font-weight:700;font-size:16px;line-height:1.5}.card .tx b{display:inline-block;background:var(--ink);color:#fff;border-radius:9px 3px 9px 3px;padding:0 9px;margin-left:4px}.card small{display:block;font-weight:400;font-size:14px;color:var(--mut)}
+#steps{margin-top:26px;display:grid;gap:10px;counter-reset:s}#steps li{counter-increment:s;display:flex;gap:12px;align-items:baseline}#steps li:before{content:counter(s);font-weight:700;color:var(--dp);font-size:20px}
+/* top bar */
+#top{position:sticky;top:0;z-index:20;background:var(--bg);display:flex;align-items:center;gap:8px;padding:8px 12px;min-height:60px;border-bottom:1px solid var(--line)}body[data-v=pick] #top{display:none}
+#bHome{min-height:44px;padding:0 14px;border-radius:var(--l2);border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:15px;white-space:nowrap}
+#sw{display:flex;gap:6px;flex:1;justify-content:flex-end}#sw button{flex:0 1 66px;min-height:44px;display:flex;align-items:center;justify-content:center;gap:5px;border-radius:var(--l2);border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:14px}#sw svg{width:22px;height:22px}#sw button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}body[data-v=item] #sw{display:none}
+#nav{display:none;flex:1;align-items:center;gap:6px}body[data-v=item] #nav{display:flex}#title{flex:1;font-size:18px;line-height:1.35;text-align:center}#nav button{width:44px;height:44px;border-radius:var(--l2);border:1.5px solid var(--line);background:var(--card);display:grid;place-items:center}
+/* gallery */
+#v-all{padding-bottom:110px}#v-all h2{font-size:25px;line-height:1.35;margin:26px 0 4px}#v-all .rule{color:var(--mut);margin-bottom:14px;max-width:40em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pc{position:relative;text-align:right;display:block;background:var(--card);border-radius:var(--leaf);overflow:hidden;border:1.5px solid var(--line);padding-bottom:10px}.pc img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#cfc8bb}.pc b,.pc small{display:block;padding:0 12px;line-height:1.5}.pc b{margin-top:8px;font-size:16px}.pc small{color:var(--mut);font-size:14px}.pc i{position:absolute;top:10px;right:10px;background:var(--or);font-style:normal;font-weight:700;font-size:13px;padding:1px 12px;border-radius:10px 3px 10px 3px}
+#recv{margin-top:16px;background:var(--ink);color:#fff;border-radius:var(--leaf);padding:16px 18px;display:grid;gap:4px}#recv>b{font-size:20px}#recv u{color:var(--or)}#recv ul{border-color:#fff3}
+#dock{position:fixed;inset:auto 0 0 0;z-index:15;background:var(--ink);color:#fff;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;justify-content:space-between}#dock .pri{color:var(--ink);white-space:nowrap}#dockT{font-size:15px;line-height:1.45}body:not([data-v=all]) #dock{display:none}
+ul.ch,dialog ul,#recv ul{display:grid;gap:10px;margin-top:10px;border-top:1px solid var(--line);padding-top:10px}dialog li b,#recv li b,dialog li span,#recv li span{display:block}li u{text-decoration:none;font-weight:700}
+/* editor */
+#stage{position:relative;height:min(50svh,540px);overflow:hidden}#cv,#dim{position:absolute;inset:0;width:100%;height:100%;display:block}#cv{touch-action:none}#dim{pointer-events:none;direction:rtl}
+#dim path{fill:none;stroke-width:1.8}#dim text{font:700 14px NRM;text-anchor:middle}#dim .pr path{stroke:var(--ink)}#dim .pr rect{fill:var(--ink)}#dim .pr text{fill:#fff}#dim .mk path{stroke:var(--or)}#dim .mk rect{fill:var(--or)}#dim .mk text{fill:var(--ink)}#stage.dk #dim .pr path{stroke:#F4EEE3}#stage.dk #dim .pr rect{fill:#F4EEE3}#stage.dk #dim .pr text{fill:var(--ink)}#dim .sf path{stroke:#fff;stroke-dasharray:5 5;filter:drop-shadow(0 0 1px #000)}
+#load{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;background:var(--ink);color:#fff;padding:8px 20px;border-radius:var(--l2)}
+.bar{position:absolute;inset:auto 10px 10px 10px;display:flex;gap:8px;align-items:center}.bar button{background:#FFFCF6f0;min-height:44px;padding:0 18px;border-radius:var(--l2);font-weight:700;font-size:15px}.bar button[aria-pressed=true]{background:var(--or)}#hint{margin-inline-start:auto;background:#151413b8;color:#fff;font-size:13px;padding:3px 12px;border-radius:12px 4px 12px 4px}
+#panel{padding:14px 16px 32px;display:flex;flex-direction:column;gap:18px}
+#tabs{display:flex;background:var(--card);border:1.5px solid var(--line);border-radius:var(--l2);overflow:hidden}#tabs button{flex:1;min-height:46px;font-weight:700;font-size:15px}#tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.pane{min-height:146px;margin-top:14px}.vl{display:flex;justify-content:space-between;align-items:baseline}.vl b{font-size:24px}.sl{display:flex;align-items:center;gap:10px;direction:ltr}.sl button{flex:none;width:48px;height:48px;border-radius:var(--l2);background:var(--card);border:1.5px solid var(--line);font-size:24px;line-height:1;display:grid;place-items:center}input[type=range]{flex:1;width:100%;height:44px;accent-color:var(--or);margin:0}.lim{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);direction:ltr;padding:0 58px}.fine{font-size:14px;color:var(--mut);margin-top:6px}
+#edit.fx .pane{min-height:0;margin-top:0}#p-pos{display:flex;gap:18px;align-items:center}.pad{direction:ltr;display:grid;grid-template-columns:repeat(3,48px);gap:5px;flex:none}.pad button{height:46px;border-radius:12px 4px 12px 4px;background:var(--card);border:1.5px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:14px}.pad button svg{width:20px}#xy{font-size:18px;font-weight:700;line-height:1.5}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row button{background:var(--card);border:1.5px solid var(--line);min-height:48px;padding:6px 16px;border-radius:var(--l2)}.row button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.row i{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:10px 4px 10px 4px;margin-left:8px;vertical-align:middle;border:1px solid #0003}.row u{width:12px;height:12px;border-radius:5px 2px 5px 2px}
+#save{display:flex;gap:10px;margin-top:14px}#save .pri{flex:1}#save .sec{border-width:1.5px;border-color:var(--line);background:var(--card)}
+#note{font-size:17px}#why{background:var(--card);border-radius:var(--leaf);padding:16px 18px}#why h3{font-size:18px;margin-bottom:6px}#why li{padding:8px 0;border-top:1px solid var(--line)}
+#info div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}#info dt{color:var(--mut)}#info dd{font-weight:700;text-align:left}
+dialog{border:0;background:var(--bg);color:var(--ink);width:100%;max-width:520px;margin:auto auto 0;padding:24px 20px calc(24px + env(safe-area-inset-bottom));border-radius:26px 26px 0 0;max-height:88svh;overflow:auto}dialog::backdrop{background:#1514139c}dialog h2{font-size:24px;line-height:1.35}.col{display:grid;gap:10px;margin-top:18px}.nm{display:block;margin-top:16px;font-weight:700}.nm input{display:block;width:100%;min-height:50px;margin-top:4px;border:1.5px solid var(--line);background:var(--card);border-radius:var(--l2);padding:0 14px;font:400 17px NRM,sans-serif;color:var(--ink)}
+@media(max-width:600px){#dim text{font-size:12px}}
+@media(min-width:900px){#cards{grid-template-columns:repeat(4,1fr);gap:18px}#v-pick{padding-top:56px}#v-pick h1{font-size:44px}#steps{grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px}.grid{grid-template-columns:repeat(4,1fr);gap:18px}#v-all h2{font-size:30px;margin-top:36px}#top{padding:10px 24px}
+#v-item{display:grid;grid-template-columns:430px 1fr;height:calc(100vh - 65px)}#stage{grid-column:2;grid-row:1;height:100%}#panel{grid-column:1;grid-row:1;overflow:auto;padding:22px 24px}dialog{margin:auto;border-radius:var(--leaf)}#title{font-size:22px}}
+@media(min-width:900px){#dock{padding-inline:max(24px,calc(50vw - 544px))}}
 </style></head><body>
-<header><svg viewBox="0 0 100 100" width="44" height="44" aria-hidden="true"><path fill="#F6921E" d="M46,0H48L73,63V0H89A11,11 0 0 1 100,11V54A46,46 0 0 1 54,100H52L27,37V100H11A11,11 0 0 1 0,89V46A46,46 0 0 1 46,0Z"/></svg><div><h1>علامة نورماندي على المنتجات</h1><p>مقترح للمراجعة، ديسمبر 2026</p></div></header>
-<div id="stage"><canvas id="cv" aria-label="معاينة المنتج"></canvas><svg id="dim" aria-hidden="true"></svg><figure id="shot" hidden><img alt="لقطة بليندر للمنتج بالعلامة رقم 2"><figcaption>لقطة بليندر، بالعلامة رقم 2</figcaption></figure><div id="load" role="status">بيحمّل</div>
-<div class="bar"><button id="bDim" aria-pressed="true">المقاسات</button><button id="bFlip" aria-pressed="false" hidden>اقلبه</button><button id="bShot" aria-pressed="false">بليندر</button><button id="bSave">احفظ</button><button id="bReset">رجّع</button></div></div>
-<main id="panel">
-<div class="head"><p id="kind"></p><h2 id="title"></h2><p id="note"></p></div>
-<section class="c" aria-label="المنتج"><div id="prods"></div></section>
-<section class="c" id="cMark"><h3>شكل العلامة</h3><div class="row" id="marks"></div></section>
-<section class="c" id="cType"><h3>اللي يظهر على المنتج</h3><div class="row" id="types"></div><p id="why"></p></section>
-<section class="c" id="cSize"><div class="sl"><label for="rs" id="rsT"></label><span id="rsV"></span></div><input type="range" id="rs"><div class="lim"><span id="rsA"></span><span id="rsB"></span></div>
-<div id="cPos"><div class="sl"><label for="ry">المكان فوق وتحت</label><span id="ryV"></span></div><input type="range" id="ry" step="1"></div></section>
-<section class="c" id="cLook"><h3>الألوان</h3><div class="row" id="looks"></div></section>
-<dl id="info"></dl>
-<p class="legal">نسبة الاسم ثابتة: نص ارتفاع الأيقونة لما يقف جنبها، وتلتها لما يقف تحتها. العلامة لسه مش مسجلة، فمفيش أي قالب يتعمل قبل الفحص القانوني وعينة من المصنع.</p>
-</main><script src="app.js"></script></body></html>
+<div id="top"><button id="bHome">رجوع</button><div id="sw" role="group" aria-label="العلامة"></div><div id="nav"><button id="bPrev" aria-label="المنتج اللي قبله"><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><h1 id="title"></h1><button id="bNext" aria-label="المنتج اللي بعده"><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+<main>
+<section id="v-pick" hidden><div class="wrap"><h1>اختار علامة نورماندي الصغيرة</h1><p class="lead">العلامة اللي هتتحفر وتتكبس وتتنسج على المنتجات. الشعار الكامل مكانه زي ما هو.</p><div id="cards"></div>
+<ol id="steps"><li>اختار واحدة من الأربعة.</li><li>شوفها على كل المنتجات، وعدّل الحجم والمكان.</li><li>احفظ، والتعديلات تتبعت لمؤمن على واتساب.</li></ol></div></section>
+<section id="v-all" hidden><div class="wrap"><div id="recv" hidden></div>
+<h2>على المنتج: الأيقونة</h2><p class="rule">أي حاجة بتتحفر أو تتكبس أو تتنسج في المنتج نفسه. افتح أي منتج، لفّه وعدّل عليه.</p><div class="grid" id="g-icon"></div>
+<h2>على التغليف: روح العلبة</h2><p class="rule">أي حاجة مطبوعة بيتغلف بيها المنتج بتاخد باترن «من أول خطوة» والشعار الكامل. والتيكت بيجمع الاتنين.</p><div class="grid" id="g-pack"></div></div></section>
+<section id="v-item" hidden><div id="stage"><canvas id="cv" aria-label="معاينة المنتج"></canvas><svg id="dim" aria-hidden="true"></svg><div id="load" role="status">بيحمّل</div><div class="bar"><button id="bDim" aria-pressed="true">المقاسات</button><button id="bFlip" aria-pressed="false" hidden>اقلبه</button><span id="hint"></span></div></div>
+<div id="panel"><div id="edit"><div id="tabs" role="tablist"></div>
+<div class="pane" id="p-size"><div class="vl"><label for="rs" id="sT"></label><b id="sV"></b></div><div class="sl"><button data-step="-0.5" aria-label="أصغر"><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><input type="range" id="rs"><button data-step="0.5" aria-label="أكبر"><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="lim"><span id="sA" dir="rtl"></span><span id="sB" dir="rtl"></span></div><p class="fine" id="sW"></p></div>
+<div class="pane" id="p-pos" hidden><div class="pad"><span></span><button data-mv="0,1" aria-label="لفوق"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(0deg)"><path d="M12 5v14M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span></span><button data-mv="-1,0" aria-label="شمال"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(-90deg)"><path d="M12 5v14M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-mv="c">النص</button><button data-mv="1,0" aria-label="يمين"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(90deg)"><path d="M12 5v14M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span></span><button data-mv="0,-1" aria-label="لتحت"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(180deg)"><path d="M12 5v14M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span></span></div><div><p id="xy"></p><p class="fine">أو اسحب العلامة نفسها بصباعك. الخط المنقط هو المساحة المسموحة.</p></div></div>
+<div class="pane" id="p-type" hidden><div class="row" id="types"></div><p class="fine" id="tW"></p></div>
+<div class="pane" id="p-look" hidden><div class="row" id="looks"></div></div>
+<div id="save"><button class="pri" id="bSave">احفظ التعديل</button><button class="sec" id="bBack">رجّعه</button></div></div>
+<p id="note"></p><div id="why" hidden></div><dl id="info"></dl></div></section>
+</main>
+<div id="dock"><span id="dockT"></span><button class="pri" id="bSend"></button></div><dialog id="dlg"></dialog>
+<script src="app.js?v=2"></script></body></html>
